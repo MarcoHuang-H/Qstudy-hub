@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1795964186,
+  "generated_ts": 1795995510,
   "items": [
+    {
+      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+      "link": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Sun, 29 Nov 2026 15:00:01 EST",
+      "published_ts": 1795982401,
+      "summary": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in th…"
+    },
     {
       "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
       "link": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
@@ -208,14 +216,6 @@
       "published": "Fri, 20 Nov 2026 16:00:00 -0500",
       "published_ts": 1795208400,
       "summary": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing."
-    },
-    {
-      "title": "Excitons mimic light in atom-thin material, confirming decade-old quantum prediction",
-      "link": "https://phys.org/news/2026-11-excitons-mimic-atom-thin-material.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 20 Nov 2026 11:40:08 EST",
-      "published_ts": 1795192808,
-      "summary": "Combining their skills in theory and experiment, Yale researchers have observed for the first time a type of energy-carrying composite particle move in a highly unexpected way. It's a finding that could lead to advances in quantum technologies, solar energy, LEDs and other optoelectronic technologie…"
     },
     {
       "title": "Quantum computers are getting too powerful to check. Scientists have a solution",
