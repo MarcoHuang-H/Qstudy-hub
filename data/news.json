@@ -1,6 +1,110 @@
 {
-  "generated_ts": 1796062227,
+  "generated_ts": 1796133401,
   "items": [
+    {
+      "title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+      "link": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+      "published_ts": 1796130613,
+      "summary": "Insider Brief PRESS RELEASE &#8212; The Quantum Computing Grand Challenge is designed to accelerate the transition of breakthrough quantum technologies from the laboratory to the marketplace, supporting the development of the next generation of industrial-scale quantum computing platforms. Through t…"
+    },
+    {
+      "title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
+      "link": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 13:03:41 +0000",
+      "published_ts": 1796130221,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Classiq, a leading quantum computing software company, and Diraq, a leader in silicon-based quantum computing hardware, today announced a collaboration to connect Classiq’s full-stack quantum software development and fault-tolerance capabilities with Diraq’s silic…"
+    },
+    {
+      "title": "Method Cuts Quantum Error Rate More Than 100-Fold in Simulations",
+      "link": "https://thequantuminsider.com/2026/12/01/method-cuts-quantum-error-rate-more-than-100-fold-in-simulations/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 13:03:30 +0000",
+      "published_ts": 1796130210,
+      "summary": "Insider Brief Researchers at MIT and Northeastern University cut the rate of errors that escaped correction by more than 100-fold in quantum computing simulations. As reported in MIT News, the team adapted a technique developed for wireless communications to work with a family of quantum error-corre…"
+    },
+    {
+      "title": "Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum Hardware Development",
+      "link": "https://thequantuminsider.com/2026/12/01/atom-computing-deploys-nvidia-ai-agent-quantum-hardware-development/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 11:28:54 +0000",
+      "published_ts": 1796124534,
+      "summary": "Insider brief PRESS RELEASE &#8212; Atom Computing, a pioneer in scalable neutral-atom quantum computing, today announced the internal deployment of an advanced artificial intelligence (AI) agent designed to enhance innovation across its quantum computing programs and further accelerate its mission…"
+    },
+    {
+      "title": "Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center",
+      "link": "https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 11:19:45 +0000",
+      "published_ts": 1796123985,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Infleqtion (NYSE: INFQ), a global leader in quantum computing powered by neutral atom technology, today announced it will install the first neutral atom quantum computer at the NVIDIA Accelerated Quantum Research Center (NVAQC). The companies will pair Infleqtion&…"
+    },
+    {
+      "title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+      "link": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+      "published_ts": 1796123588,
+      "summary": "Insider Brief PRESS RELEASE &#8212; NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing. American industries need computing infrastructure…"
+    },
+    {
+      "title": "Xanadu Signs Full-Building Lease for Toronto Headquarters",
+      "link": "https://thequantuminsider.com/2026/12/01/xanadu-full-building-lease-toronto-headquarters/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:37:13 +0000",
+      "published_ts": 1796121433,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Hines, a global real assets investment manager, and Hazelview Investments, a global real estate investment firm, today announced that Xanadu Quantum Technologies, the TSX and Nasdaq-listed Canadian quantum computing company, has signed a full-building lease for ap…"
+    },
+    {
+      "title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+      "link": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:29:19 +0000",
+      "published_ts": 1796120959,
+      "summary": "Insider Brief PRESS RELEASE &#8212; A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercompu…"
+    },
+    {
+      "title": "OVHcloud Appoints Three Executives to Senior Leadership Roles",
+      "link": "https://thequantuminsider.com/2026/12/01/ovhcloud-three-senior-leadership-appointments/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:21:11 +0000",
+      "published_ts": 1796120471,
+      "summary": "Insider Brief PRESS RELEASE &#8212; OVH Groupe (Euronext: OVH), European leader in cloud and AI, welcomes three high-profile executives in finance, communications and defense to accelerate its growth. Jean-François Landry appointed Chief Financial Officer. He succeeds Stéphanie Besnier and joins the…"
+    },
+    {
+      "title": "Falqon Systems to Lead €7.5 Million European QKD Project",
+      "link": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:14:35 +0000",
+      "published_ts": 1796120075,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Falqon Systems, the Netherlands-based leader building the infrastructure for Quantum Secure Networks (QSN), announces the official start of the EMPRESS-Q Project (European Market-Ready Platforms for Reliable, Enhanced, Secure Systems of QKD), a €7.5 Million Europe…"
+    },
+    {
+      "title": "New study improves error correction in quantum systems",
+      "link": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+      "source": "MIT News — Quantum Computing",
+      "published": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796101200,
+      "summary": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations."
+    },
+    {
+      "title": "Modeling raindrops of all sizes—a quantum computing approach",
+      "link": "https://phys.org/news/2026-11-raindrops-sizes-quantum-approach.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Mon, 30 Nov 2026 18:20:06 EST",
+      "published_ts": 1796080806,
+      "summary": "Kazumasa Ueno and Hiroaki Miura from the University of Tokyo have developed a quantum computing approach to modeling rain droplet formation that achieves the same level of accuracy as conventional classical methods with lower computational costs. This proof-of-concept study may help reduce the compu…"
+    },
+    {
+      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "source": "MIT News — Quantum Computing",
+      "published": "Mon, 30 Nov 2026 16:00:00 -0500",
+      "published_ts": 1796072400,
+      "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education."
+    },
     {
       "title": "A black hole's singularity may lie forever out of reach for certain quantum probes",
       "link": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
@@ -8,38 +112,6 @@
       "published": "Mon, 30 Nov 2026 13:00:13 EST",
       "published_ts": 1796061613,
       "summary": "At the center of a black hole lives an infinitely dense point, called a singularity, that contains all of the mass that black hole has \"consumed.\" However, physicists do not yet know whether that point is a real physical object or whether our current knowledge of physics is incomplete."
-    },
-    {
-      "title": "Riverlane Raises $140 Million in Series D Funding",
-      "link": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 30 Nov 2026 10:21:20 +0000",
-      "published_ts": 1796034080,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Riverlane, the global leader in quantum error correction (QEC) products and technology, today announced that it has raised $140 million in Series D funding from a consortium of leading investors and strategic technology partners. Following this transaction, Riverl…"
-    },
-    {
-      "title": "French National Quantum Update: November 2026",
-      "link": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 30 Nov 2026 09:25:58 +0000",
-      "published_ts": 1796030758,
-      "summary": "Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice &#38; Bob raising its target for error-corrected qubits and a government-backed consortium taking on the wiring and electronics needed to control them. French compa…"
-    },
-    {
-      "title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
-      "link": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 30 Nov 2026 09:25:36 +0000",
-      "published_ts": 1796030736,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Thales Alenia Space, the joint venture between Thales (67%) and Leonardo (33%), has signed two contract amendments with the European Space Agency (ESA), as prime contractor for the TeQuantS[1] project, aimed at developing quantum communication technologies between…"
-    },
-    {
-      "title": "Laser Heating Reveals Stress in Silicon Nanowires That Could Host Qubits",
-      "link": "https://thequantuminsider.com/2026/11/30/laser-heating-reveals-stress-in-silicon-nanowires-that-could-host-qubits/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 30 Nov 2026 08:22:42 +0000",
-      "published_ts": 1796026962,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Silicon nanowires are promising building blocks for semiconductor quantum devices because of their small dimensions, their compatibility with established silicon manufacturing technologies, and the ability to confine electrical carriers. However, even small residu…"
     },
     {
       "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
@@ -64,62 +136,6 @@
       "published": "Fri, 27 Nov 2026 17:40:04 EST",
       "published_ts": 1795819204,
       "summary": "Quantum circuit optimization is an important research area, as the computational resources required to execute quantum algorithms remain a major challenge. In particular, two-qubit operations are generally associated with higher error rates than single-qubit gates on current quantum hardware, making…"
-    },
-    {
-      "title": "ATLAS finds hints of the hidden structure of the vacuum",
-      "link": "https://phys.org/news/2026-11-atlas-hints-hidden-vacuum.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 27 Nov 2026 13:40:06 EST",
-      "published_ts": 1795804806,
-      "summary": "Researchers at the University of Bonn, together with colleagues from Oxford and Prague, played a leading role in analyzing particle collisions at CERN's Large Hadron Collider. The ATLAS Collaboration observed more proton collisions with the particle pattern it was looking for than expected. This cou…"
-    },
-    {
-      "title": "Quantum Computing 101: Can a Cat be Alive and Dead at The Same Time?",
-      "link": "https://thequantuminsider.com/2026/11/27/quantum-computing-101-can-a-cat-be-alive-and-dead-at-the-same-time/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 27 Nov 2026 16:51:24 +0000",
-      "published_ts": 1795798284,
-      "summary": "What is a qubit, why do quantum computers need to be colder than outer space, and what will they really be able to do? A plain-English guide to quantum computing, from Schrödinger’s cat to post-quantum cryptography."
-    },
-    {
-      "title": "Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation",
-      "link": "https://thequantuminsider.com/2026/11/27/gyeonggi-province-quantum-industry-development-forum/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 27 Nov 2026 16:07:06 +0000",
-      "published_ts": 1795795626,
-      "summary": "Insider Brief PRESS RELEASE &#8212; The ‘Gyeonggi Quantum Innovation Forum and 2026 Gyeonggi Quantum-Semiconductor Convergence Industry Networking Day’, hosted by Gyeonggi Province and the Gyeonggi Business and Science Accelerator and organised by Sungkyunkwan University’s Anchor Project Group and t…"
-    },
-    {
-      "title": "Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million",
-      "link": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 27 Nov 2026 15:13:24 +0000",
-      "published_ts": 1795792404,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Equal1 today announced it has been selected to advance to the due-diligence phase with the European Innovation Council (EIC) Fund under the Strategic Technologies for Europe Platform (STEP) Scale Up program. The selection opens the path for a potential equity inve…"
-    },
-    {
-      "title": "Guest Post: The Encryption Upgrade Needs a Backup Plan",
-      "link": "https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 27 Nov 2026 13:27:38 +0000",
-      "published_ts": 1795786058,
-      "summary": "Guest Post By Companies preparing for quantum computers may have to confront a threat that requires no quantum computer at all. For the operators of critical infrastructure, from electric utilities and water systems to hospitals and telecom networks, the lesson is simple: keep the move to quantum-re…"
-    },
-    {
-      "title": "Wellington Community Foundation Receives $20,000 Quantum Foundation Grant",
-      "link": "https://thequantuminsider.com/2026/11/27/wellington-community-foundation-20000-quantum-foundation-grant/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 27 Nov 2026 11:04:00 +0000",
-      "published_ts": 1795777440,
-      "summary": "Insider Brief The Wellington Community Foundation (WCF) received a $20,000 grant at the sixth annual Quantum in the Community Breakfast on Tuesday, Nov. 17, the Town-Crier reported. The foundation was one of the nonprofit organizations recognized at the event. Nonprofit leaders, community advocates…"
-    },
-    {
-      "title": "Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security",
-      "link": "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 27 Nov 2026 10:51:41 +0000",
-      "published_ts": 1795776701,
-      "summary": "Insider Brief Ethereum&#8217;s core developers are preparing to phase out the elliptic-curve cryptography that secures the network and switch to hash-based signatures, a change meant to protect against attacks powered by quantum computers or by advances in artificial intelligence, Crypto Briefing re…"
     },
     {
       "title": "New quantum network entangles 123 qubits that store information in atoms' positions",
@@ -178,14 +194,6 @@
       "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confide…"
     },
     {
-      "title": "New light-conversion tool could help speed up quantum computing",
-      "link": "https://phys.org/news/2026-11-conversion-tool-quantum.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 23 Nov 2026 22:20:01 EST",
-      "published_ts": 1795490401,
-      "summary": "Want to break down some basics in the world of quantum research over dinner? Researchers at the Cockrell School of Engineering have you covered."
-    },
-    {
       "title": "Local measurements reveal global quantum properties in a constant number of experimental runs",
       "link": "https://phys.org/news/2026-11-local-reveal-global-quantum-properties.html",
       "source": "Phys.org — Quantum Physics",
@@ -194,20 +202,12 @@
       "summary": "A quantum device with more qubits is harder to verify. Describing a general quantum state takes an exponential number of parameters, and reconstructing it in full—a procedure known as state tomography—becomes impractical as the system grows. Yet most experiments do not need the full description. The…"
     },
     {
-      "title": "No magnets needed: Extreme voltage drives completely new kind of Hall effect",
-      "link": "https://phys.org/news/2026-11-magnets-extreme-voltage-kind-hall.html",
+      "title": "Quantum software matches classical benchmark for a molecular interaction",
+      "link": "https://phys.org/news/2026-11-quantum-software-classical-benchmark-molecular.html",
       "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 23 Nov 2026 14:20:07 EST",
-      "published_ts": 1795461607,
-      "summary": "The Hall effect, a physical phenomenon in which a current arises perpendicular to a voltage applied across a material, has been of particular interest to physicists since it was discovered more than a century ago. Over time, physicists have broadened their understanding of the Hall effect, describin…"
-    },
-    {
-      "title": "Theoretical model describes a new type of atomic oscillation with cloverleaf symmetry in altermagnets",
-      "link": "https://phys.org/news/2026-11-theoretical-atomic-oscillation-cloverleaf-symmetry.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 23 Nov 2026 11:20:02 EST",
-      "published_ts": 1795450802,
-      "summary": "A team of researchers at Martin Luther University Halle-Wittenberg (MLU) and the University of Münster has discovered a new type of atomic oscillation in altermagnets, which exhibit a striking cloverleaf symmetry. The findings were published in the journal Physical Review Letters."
+      "published": "Fri, 20 Nov 2026 22:00:01 EST",
+      "published_ts": 1795230001,
+      "summary": "Predicting how molecules interact is central to drug discovery: it offers important information about how a new drug might work in the human body, the side effects it can cause and more. Computationally modeling these interactions can reduce the need for lengthy and expensive lab work, but some inte…"
     },
     {
       "title": "A tiny superconducting sandwich could help computers use less energy",
@@ -216,6 +216,22 @@
       "published": "Fri, 20 Nov 2026 16:00:00 -0500",
       "published_ts": 1795208400,
       "summary": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing."
+    },
+    {
+      "title": "Spiraling spins bring coordinated quantum motion to diamond sensors",
+      "link": "https://phys.org/news/2026-11-spiraling-quantum-motion-diamond-sensors.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Fri, 20 Nov 2026 08:00:04 EST",
+      "published_ts": 1795179604,
+      "summary": "Trapped within diamond's crystal lattice are tiny defects called nitrogen-vacancy (NV) centers, where a nitrogen atom sits beside an empty gap where a carbon atom should be. Because of their quantum spins, electrons trapped at these defects behave like tiny magnets, turning diamond into a highly sen…"
+    },
+    {
+      "title": "Atoms in sync: Superradiance offers a new kind of frequency comb",
+      "link": "https://phys.org/news/2026-11-atoms-sync-superradiance-kind-frequency.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Wed, 18 Nov 2026 19:00:04 EST",
+      "published_ts": 1795046404,
+      "summary": "When scientists shine a laser beam into a crystal, they typically expect a steady glow as the crystal's atoms are energized and begin to emit light. But in early 2024, while searching for something else entirely, researchers in the lab of Caltech's Andrei Faraon saw a crystal flash in a regular rhyt…"
     },
     {
       "title": "Quantum computers are getting too powerful to check. Scientists have a solution",
@@ -424,22 +440,6 @@
       "published": "Thu, 25 Jun 2026 12:00:00 -0400",
       "published_ts": 1782403200,
       "summary": "“Scientific American” showcases the history and future of America’s scientific engine, highlighting promising young scientists and icons at MIT and beyond."
-    },
-    {
-      "title": "MIT in the media: For the future of tech, \"Massachusetts can absolutely lead\"",
-      "link": "https://news.mit.edu/2026/mit-media-future-tech-massachusetts-can-absolutely-lead",
-      "source": "MIT News — Quantum Computing",
-      "published": "Thu, 18 Jun 2026 00:00:00 -0400",
-      "published_ts": 1781755200,
-      "summary": "Leaders, faculty across MIT discuss fostering innovation and talent in Greater Boston in special series of articles published alongside the outlet's annual list of 'Tech Power Players'"
-    },
-    {
-      "title": "Flexible cryogenic cables solve a challenge in quantum system development",
-      "link": "https://news.mit.edu/2026/flexible-cryogenic-cables-solve-challenge-in-quantum-system-development-0617",
-      "source": "MIT News — Quantum Computing",
-      "published": "Wed, 17 Jun 2026 14:35:00 -0400",
-      "published_ts": 1781721300,
-      "summary": "A prototype wiring system for dilution refrigerators could advance the realization of practical quantum computers."
     }
   ]
 }
