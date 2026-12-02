@@ -1,85 +1,109 @@
 {
-  "generated_ts": 1796133401,
+  "generated_ts": 1796222947,
   "items": [
     {
-      "title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
-      "link": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "title": "Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research",
+      "link": "https://thequantuminsider.com/2026/12/02/haiqu-launches-orqid-an-end-to-end-toolkit-for-early-fault-tolerant-quantum-applications-research/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 13:10:13 +0000",
-      "published_ts": 1796130613,
-      "summary": "Insider Brief PRESS RELEASE &#8212; The Quantum Computing Grand Challenge is designed to accelerate the transition of breakthrough quantum technologies from the laboratory to the marketplace, supporting the development of the next generation of industrial-scale quantum computing platforms. Through t…"
+      "published": "Wed, 02 Dec 2026 14:18:46 +0000",
+      "published_ts": 1796221126,
+      "summary": "Insider Brief PRESS RELEASE &#8212; &#160;Haiqu today announced the release of Orqid, a software toolkit that makes it faster and easier for researchers to combine quantum error correction (QEC) codes with algorithms and test how they will perform on near-term quantum hardware. QEC is widely seen as…"
     },
     {
-      "title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
-      "link": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing/",
+      "title": "BTQ CEO Calls for Crypto-Agile Hardware and Networks Following CIRG Assessment",
+      "link": "https://thequantuminsider.com/2026/12/02/btq-crypto-agile-hardware-networks/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 13:03:41 +0000",
-      "published_ts": 1796130221,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Classiq, a leading quantum computing software company, and Diraq, a leader in silicon-based quantum computing hardware, today announced a collaboration to connect Classiq’s full-stack quantum software development and fault-tolerance capabilities with Diraq’s silic…"
+      "published": "Wed, 02 Dec 2026 13:48:44 +0000",
+      "published_ts": 1796219324,
+      "summary": "Insider Brief PRESS RELEASE &#8212; BTQ Technologies Corp. (&#8220;BTQ&#8221; or the &#8220;Company&#8221;) (Nasdaq: BTQ) (Cboe CA: BTQ),  a global technology company building the trust infrastructure for the quantum era, today published an open letter from Co-Founder, Chief Executive Officer, and C…"
     },
     {
-      "title": "Method Cuts Quantum Error Rate More Than 100-Fold in Simulations",
-      "link": "https://thequantuminsider.com/2026/12/01/method-cuts-quantum-error-rate-more-than-100-fold-in-simulations/",
+      "title": "Quantinuum Demonstrates Real-Time GPU Decoding During Quantum Computation",
+      "link": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 13:03:30 +0000",
-      "published_ts": 1796130210,
-      "summary": "Insider Brief Researchers at MIT and Northeastern University cut the rate of errors that escaped correction by more than 100-fold in quantum computing simulations. As reported in MIT News, the team adapted a technique developed for wireless communications to work with a family of quantum error-corre…"
+      "published": "Wed, 02 Dec 2026 13:30:26 +0000",
+      "published_ts": 1796218226,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Quantinuum (NASDAQ: QNT), a leading full-stack quantum computing company, today published a paper detailing what it believes to be the industry&#8217;s first universal, fault-tolerant logical computation guided by real-time GPU decoding. Running on Quantinuum&#821…"
     },
     {
-      "title": "Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum Hardware Development",
-      "link": "https://thequantuminsider.com/2026/12/01/atom-computing-deploys-nvidia-ai-agent-quantum-hardware-development/",
+      "title": "Mitsubishi Electric Develops FPGA System for Neutral-Atom Quantum Computers",
+      "link": "https://thequantuminsider.com/2026/12/02/mitsubishi-electric-fpga-system-neutral-atom-quantum-computers/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 11:28:54 +0000",
-      "published_ts": 1796124534,
-      "summary": "Insider brief PRESS RELEASE &#8212; Atom Computing, a pioneer in scalable neutral-atom quantum computing, today announced the internal deployment of an advanced artificial intelligence (AI) agent designed to enhance innovation across its quantum computing programs and further accelerate its mission…"
+      "published": "Wed, 02 Dec 2026 13:11:25 +0000",
+      "published_ts": 1796217085,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Mitsubishi Electric Corporation (TOKYO: 6503) announced today that it has developed a quantum measurement and control system for neutral-atom quantum computers1 that can efficiently process large numbers of atoms with low latency. This system enables the high-spee…"
     },
     {
-      "title": "Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center",
-      "link": "https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center/",
+      "title": "Kvantify Launches Qrunch 2 to Advance Quantum-Enabled Applications for Drug Discovery",
+      "link": "https://thequantuminsider.com/2026/12/02/kvantify-launches-qrunch-2-nvidia-gpu-acceleration/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 11:19:45 +0000",
-      "published_ts": 1796123985,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Infleqtion (NYSE: INFQ), a global leader in quantum computing powered by neutral atom technology, today announced it will install the first neutral atom quantum computer at the NVIDIA Accelerated Quantum Research Center (NVAQC). The companies will pair Infleqtion&…"
+      "published": "Wed, 02 Dec 2026 12:52:34 +0000",
+      "published_ts": 1796215954,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Kvantify today launched Qrunch 2, the latest version of its software for applying quantum computing to molecular discovery. Qrunch 2 provides GPU-acceleration for quantum algorithms for chemistry, by leveraging the NVIDIA cuQuantum SDK. Kvantify and Servier will u…"
     },
     {
-      "title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
-      "link": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+      "title": "Allianz, Multiverse Computing and IQM Test Quantum Machine Learning for Cybersecurity",
+      "link": "https://thequantuminsider.com/2026/12/02/allianz-multiverse-computing-iqm-quantum-ai-cyber-threat-detection/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 11:13:08 +0000",
-      "published_ts": 1796123588,
-      "summary": "Insider Brief PRESS RELEASE &#8212; NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing. American industries need computing infrastructure…"
+      "published": "Wed, 02 Dec 2026 12:46:48 +0000",
+      "published_ts": 1796215608,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Multiverse Computing, a European leader in artificial intelligence and quantum computing, IQM Quantum Computers, a global leader in superconducting quantum computers, and Allianz Cybersecurity and NextGen IT Think Tank (CXTT) today presented the results of the col…"
     },
     {
-      "title": "Xanadu Signs Full-Building Lease for Toronto Headquarters",
-      "link": "https://thequantuminsider.com/2026/12/01/xanadu-full-building-lease-toronto-headquarters/",
+      "title": "New Proof Shows a Standard Method Falls Short in The Simplest Bell Scenario",
+      "link": "https://thequantuminsider.com/2026/12/02/new-proof-shows-a-standard-method-falls-short-in-the-simplest-bell-scenario/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 10:37:13 +0000",
-      "published_ts": 1796121433,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Hines, a global real assets investment manager, and Hazelview Investments, a global real estate investment firm, today announced that Xanadu Quantum Technologies, the TSX and Nasdaq-listed Canadian quantum computing company, has signed a full-building lease for ap…"
+      "published": "Wed, 02 Dec 2026 12:05:26 +0000",
+      "published_ts": 1796213126,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Two distant observers each choose between two measurements, each with two possible outcomes. This is the simplest Bell scenario, yet a new proof shows that its quantum correlations resist a complete description at every fixed finite level of one of quantum informa…"
     },
     {
-      "title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
-      "link": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+      "title": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
+      "link": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 10:29:19 +0000",
-      "published_ts": 1796120959,
-      "summary": "Insider Brief PRESS RELEASE &#8212; A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercompu…"
+      "published": "Wed, 02 Dec 2026 09:37:42 +0000",
+      "published_ts": 1796204262,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Sparrow Quantum, together with the Niels Bohr Institute and Ruhr-Universität Bochum, has demonstrated a spin-photon interface that delivers entangled light on demand at a quality not previously reached by any solid-state device. It is a key step toward solving one…"
     },
     {
-      "title": "OVHcloud Appoints Three Executives to Senior Leadership Roles",
-      "link": "https://thequantuminsider.com/2026/12/01/ovhcloud-three-senior-leadership-appointments/",
+      "title": "Shining Quantum Light on The Molecule’s Hidden World",
+      "link": "https://thequantuminsider.com/2026/12/02/shining-quantum-light-on-the-molecules-hidden-world/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 10:21:11 +0000",
-      "published_ts": 1796120471,
-      "summary": "Insider Brief PRESS RELEASE &#8212; OVH Groupe (Euronext: OVH), European leader in cloud and AI, welcomes three high-profile executives in finance, communications and defense to accelerate its growth. Jean-François Landry appointed Chief Financial Officer. He succeeds Stéphanie Besnier and joins the…"
+      "published": "Wed, 02 Dec 2026 09:24:44 +0000",
+      "published_ts": 1796203484,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Whether they’re part of a material, a chemical reaction or a biological system, molecules are constantly interacting with their surroundings. Those interactions can change how molecules behave, sometimes on timescales so short that scientists measure them in femto…"
     },
     {
-      "title": "Falqon Systems to Lead €7.5 Million European QKD Project",
-      "link": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+      "title": "Austri­a’s Univer­si­ties Get Access to a Trapped-Ion Quantum Computer",
+      "link": "https://thequantuminsider.com/2026/12/02/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
       "source": "The Quantum Insider",
-      "published": "Tue, 01 Dec 2026 10:14:35 +0000",
-      "published_ts": 1796120075,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Falqon Systems, the Netherlands-based leader building the infrastructure for Quantum Secure Networks (QSN), announces the official start of the EMPRESS-Q Project (European Market-Ready Platforms for Reliable, Enhanced, Secure Systems of QKD), a €7.5 Million Europe…"
+      "published": "Wed, 02 Dec 2026 09:16:07 +0000",
+      "published_ts": 1796202967,
+      "summary": "Insider Brief On November 30, a commer­cial trapped-ion quantum computer was offi­cially put into oper­a­tion at the Univer­sity of Inns­bruck. Researchers and students from all disci­plines and all Austrian univer­si­ties can use the system, devel­oped by the Univer­si­ty´s spin-off AQT, for teachi…"
+    },
+    {
+      "title": "Quantum light technique reveals how a molecule's surroundings affect its behavior",
+      "link": "https://phys.org/news/2026-12-quantum-technique-reveals-molecule-affect.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Tue, 01 Dec 2026 17:00:06 EST",
+      "published_ts": 1796162406,
+      "summary": "Whether they're part of a material, a chemical reaction or a biological system, molecules are constantly interacting with their surroundings. Those interactions can change how molecules behave, sometimes on timescales so short that scientists measure them in femtoseconds, or quadrillionths of a seco…"
+    },
+    {
+      "title": "Wireless communications technique improves quantum error correction in simulations",
+      "link": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Tue, 01 Dec 2026 14:40:07 EST",
+      "published_ts": 1796154007,
+      "summary": "The qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumulate and derail a calculation."
+    },
+    {
+      "title": "Could gravity ever be flipped? New study suggests it could be possible—in the quantum realm",
+      "link": "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Tue, 01 Dec 2026 11:40:01 EST",
+      "published_ts": 1796143201,
+      "summary": "Fundamentally, gravity attracts. But what if it could repel? A new paper published Dec. 1 in Physical Review A suggests this could be possible. The idea relies on the phenomenon of quantum superposition, where a particle can exist in a combination of two different locations at the same time."
     },
     {
       "title": "New study improves error correction in quantum systems",
@@ -202,36 +226,12 @@
       "summary": "A quantum device with more qubits is harder to verify. Describing a general quantum state takes an exponential number of parameters, and reconstructing it in full—a procedure known as state tomography—becomes impractical as the system grows. Yet most experiments do not need the full description. The…"
     },
     {
-      "title": "Quantum software matches classical benchmark for a molecular interaction",
-      "link": "https://phys.org/news/2026-11-quantum-software-classical-benchmark-molecular.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 20 Nov 2026 22:00:01 EST",
-      "published_ts": 1795230001,
-      "summary": "Predicting how molecules interact is central to drug discovery: it offers important information about how a new drug might work in the human body, the side effects it can cause and more. Computationally modeling these interactions can reduce the need for lengthy and expensive lab work, but some inte…"
-    },
-    {
       "title": "A tiny superconducting sandwich could help computers use less energy",
       "link": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
       "source": "MIT News — Quantum Computing",
       "published": "Fri, 20 Nov 2026 16:00:00 -0500",
       "published_ts": 1795208400,
       "summary": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing."
-    },
-    {
-      "title": "Spiraling spins bring coordinated quantum motion to diamond sensors",
-      "link": "https://phys.org/news/2026-11-spiraling-quantum-motion-diamond-sensors.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 20 Nov 2026 08:00:04 EST",
-      "published_ts": 1795179604,
-      "summary": "Trapped within diamond's crystal lattice are tiny defects called nitrogen-vacancy (NV) centers, where a nitrogen atom sits beside an empty gap where a carbon atom should be. Because of their quantum spins, electrons trapped at these defects behave like tiny magnets, turning diamond into a highly sen…"
-    },
-    {
-      "title": "Atoms in sync: Superradiance offers a new kind of frequency comb",
-      "link": "https://phys.org/news/2026-11-atoms-sync-superradiance-kind-frequency.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 18 Nov 2026 19:00:04 EST",
-      "published_ts": 1795046404,
-      "summary": "When scientists shine a laser beam into a crystal, they typically expect a steady glow as the crystal's atoms are energized and begin to emit light. But in early 2024, while searching for something else entirely, researchers in the lab of Caltech's Andrei Faraon saw a crystal flash in a regular rhyt…"
     },
     {
       "title": "Quantum computers are getting too powerful to check. Scientists have a solution",
