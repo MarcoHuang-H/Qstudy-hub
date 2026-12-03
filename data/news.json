@@ -1,85 +1,85 @@
 {
-  "generated_ts": 1796222947,
+  "generated_ts": 1796325317,
   "items": [
     {
-      "title": "Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research",
-      "link": "https://thequantuminsider.com/2026/12/02/haiqu-launches-orqid-an-end-to-end-toolkit-for-early-fault-tolerant-quantum-applications-research/",
+      "title": "Guest Post: Banks Are Already Deciding Which Customer Data Will Remain Private in the Quantum Era",
+      "link": "https://thequantuminsider.com/2026/12/03/banks-prepare-customer-data-quantum-computing-risks/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 14:18:46 +0000",
-      "published_ts": 1796221126,
-      "summary": "Insider Brief PRESS RELEASE &#8212; &#160;Haiqu today announced the release of Orqid, a software toolkit that makes it faster and easier for researchers to combine quantum error correction (QEC) codes with algorithms and test how they will perform on near-term quantum hardware. QEC is widely seen as…"
+      "published": "Thu, 03 Dec 2026 14:35:12 +0000",
+      "published_ts": 1796308512,
+      "summary": "Guest Post by Dr. Jonathan Chang, Director, 0G Foundation A bank deciding how to send a mortgage application to an outside verification firm is making a judgment about quantum computing, even if the subject never comes up in the meeting. The file might include a passport, a credit history, several y…"
     },
     {
-      "title": "BTQ CEO Calls for Crypto-Agile Hardware and Networks Following CIRG Assessment",
-      "link": "https://thequantuminsider.com/2026/12/02/btq-crypto-agile-hardware-networks/",
+      "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck",
+      "link": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 13:48:44 +0000",
-      "published_ts": 1796219324,
-      "summary": "Insider Brief PRESS RELEASE &#8212; BTQ Technologies Corp. (&#8220;BTQ&#8221; or the &#8220;Company&#8221;) (Nasdaq: BTQ) (Cboe CA: BTQ),  a global technology company building the trust infrastructure for the quantum era, today published an open letter from Co-Founder, Chief Executive Officer, and C…"
+      "published": "Thu, 03 Dec 2026 14:02:05 +0000",
+      "published_ts": 1796306525,
+      "summary": "Insider Brief PRESS RELEASE &#8212; With CoPaNA (Concatenated Parity codes on Neutral Atoms), ParityQC, Pasqal and Thales are laying the foundation for a practical quantum computer that is both scalable and fault tolerant. The three-year project, coordinated by Pasqal, combines quantum algorithm arc…"
     },
     {
-      "title": "Quantinuum Demonstrates Real-Time GPU Decoding During Quantum Computation",
-      "link": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+      "title": "IonQ and C-DAC Sign MoU to Explore Quantum Computing in India",
+      "link": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 13:30:26 +0000",
-      "published_ts": 1796218226,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Quantinuum (NASDAQ: QNT), a leading full-stack quantum computing company, today published a paper detailing what it believes to be the industry&#8217;s first universal, fault-tolerant logical computation guided by real-time GPU decoding. Running on Quantinuum&#821…"
+      "published": "Thu, 03 Dec 2026 12:43:28 +0000",
+      "published_ts": 1796301808,
+      "summary": "insider Brief PRESS RELEASE &#8212; IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, and the Centre for Development of Advanced Computing (C-DAC) today announced the signing of a Memorandum of Understanding (MoU) to explore quantum technologies in India. C-DAC is an au…"
     },
     {
-      "title": "Mitsubishi Electric Develops FPGA System for Neutral-Atom Quantum Computers",
-      "link": "https://thequantuminsider.com/2026/12/02/mitsubishi-electric-fpga-system-neutral-atom-quantum-computers/",
+      "title": "Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector",
+      "link": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 13:11:25 +0000",
-      "published_ts": 1796217085,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Mitsubishi Electric Corporation (TOKYO: 6503) announced today that it has developed a quantum measurement and control system for neutral-atom quantum computers1 that can efficiently process large numbers of atoms with low latency. This system enables the high-spee…"
+      "published": "Thu, 03 Dec 2026 12:30:46 +0000",
+      "published_ts": 1796301046,
+      "summary": "Insider Brief PRESS RELEASE &#8212;  Classiq, a leading quantum computing software company, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership. Under the agreement, Carahsoft will serve as Classiq’s Public Sector distributor, making the compa…"
     },
     {
-      "title": "Kvantify Launches Qrunch 2 to Advance Quantum-Enabled Applications for Drug Discovery",
-      "link": "https://thequantuminsider.com/2026/12/02/kvantify-launches-qrunch-2-nvidia-gpu-acceleration/",
+      "title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
+      "link": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 12:52:34 +0000",
-      "published_ts": 1796215954,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Kvantify today launched Qrunch 2, the latest version of its software for applying quantum computing to molecular discovery. Qrunch 2 provides GPU-acceleration for quantum algorithms for chemistry, by leveraging the NVIDIA cuQuantum SDK. Kvantify and Servier will u…"
+      "published": "Thu, 03 Dec 2026 11:13:38 +0000",
+      "published_ts": 1796296418,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecu…"
     },
     {
-      "title": "Allianz, Multiverse Computing and IQM Test Quantum Machine Learning for Cybersecurity",
-      "link": "https://thequantuminsider.com/2026/12/02/allianz-multiverse-computing-iqm-quantum-ai-cyber-threat-detection/",
+      "title": "Equal1 Appoints Kelyn Brannon as Chief Financial Officer",
+      "link": "https://thequantuminsider.com/2026/12/03/equal1-appoints-kelyn-brannon-chief-financial-officer/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 12:46:48 +0000",
-      "published_ts": 1796215608,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Multiverse Computing, a European leader in artificial intelligence and quantum computing, IQM Quantum Computers, a global leader in superconducting quantum computers, and Allianz Cybersecurity and NextGen IT Think Tank (CXTT) today presented the results of the col…"
+      "published": "Thu, 03 Dec 2026 11:02:27 +0000",
+      "published_ts": 1796295747,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Equal1 has announced the appointment of Silicon Valley finance veteran Kelyn Brannon as Chief Financial Officer, bringing on board an executive who has helped take three technology companies public. Her appointment comes as Equal1 strengthens its leadership team t…"
     },
     {
-      "title": "New Proof Shows a Standard Method Falls Short in The Simplest Bell Scenario",
-      "link": "https://thequantuminsider.com/2026/12/02/new-proof-shows-a-standard-method-falls-short-in-the-simplest-bell-scenario/",
+      "title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+      "link": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 12:05:26 +0000",
-      "published_ts": 1796213126,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Two distant observers each choose between two measurements, each with two possible outcomes. This is the simplest Bell scenario, yet a new proof shows that its quantum correlations resist a complete description at every fixed finite level of one of quantum informa…"
+      "published": "Thu, 03 Dec 2026 10:51:51 +0000",
+      "published_ts": 1796295111,
+      "summary": "Insider Brief PRESS RELEASE &#8212; DevCo Partners (“DevCo”) has successfully raised €1.1 billion in a new fund structured as a single-asset continuation vehicle to support the next phase of growth for Bluefors, the global leader in ultra-low temperature cooling systems for quantum computing and adv…"
     },
     {
-      "title": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
-      "link": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+      "title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+      "link": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 09:37:42 +0000",
-      "published_ts": 1796204262,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Sparrow Quantum, together with the Niels Bohr Institute and Ruhr-Universität Bochum, has demonstrated a spin-photon interface that delivers entangled light on demand at a quality not previously reached by any solid-state device. It is a key step toward solving one…"
+      "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+      "published_ts": 1796292511,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Silent Waves, a leading provider of cryogenic amplification and integrated readout solutions for quantum computing, today announces an €8 million funding round to expand its industrial manufacturing capabilities. The round was led by Pléiade Venture and the French…"
     },
     {
-      "title": "Shining Quantum Light on The Molecule’s Hidden World",
-      "link": "https://thequantuminsider.com/2026/12/02/shining-quantum-light-on-the-molecules-hidden-world/",
+      "title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+      "link": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 09:24:44 +0000",
-      "published_ts": 1796203484,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Whether they’re part of a material, a chemical reaction or a biological system, molecules are constantly interacting with their surroundings. Those interactions can change how molecules behave, sometimes on timescales so short that scientists measure them in femto…"
+      "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+      "published_ts": 1796291390,
+      "summary": "Insider Brief Eight technology companies backed a U.S. government call to speed the adoption of quantum-resistant security standards after federal officials warned that advances in artificial intelligence could put some cryptographic protections at risk. Amazon, Anthropic, Apple, Cloudflare, Google,…"
     },
     {
-      "title": "Austri­a’s Univer­si­ties Get Access to a Trapped-Ion Quantum Computer",
-      "link": "https://thequantuminsider.com/2026/12/02/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+      "title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+      "link": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
       "source": "The Quantum Insider",
-      "published": "Wed, 02 Dec 2026 09:16:07 +0000",
-      "published_ts": 1796202967,
-      "summary": "Insider Brief On November 30, a commer­cial trapped-ion quantum computer was offi­cially put into oper­a­tion at the Univer­sity of Inns­bruck. Researchers and students from all disci­plines and all Austrian univer­si­ties can use the system, devel­oped by the Univer­si­ty´s spin-off AQT, for teachi…"
+      "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+      "published_ts": 1796288965,
+      "summary": "Insider Brief An EQT-managed fund is co-leading a financing round for German quantum computing company planqc as it prepares to manufacture its machines at industrial scale and expand overseas. The Scaleup Europe Fund is co-leading the Series B round with Artal Group, which is advised by Invus, and…"
     },
     {
       "title": "Quantum light technique reveals how a molecule's surroundings affect its behavior",
