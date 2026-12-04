@@ -1,6 +1,70 @@
 {
-  "generated_ts": 1796325317,
+  "generated_ts": 1796388058,
   "items": [
+    {
+      "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
+      "link": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 10:30:36 +0000",
+      "published_ts": 1796380236,
+      "summary": "Insider Brief PRESS RELEASE &#8212; The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT Kvanttinova Hub cleanroom, companies will be ab…"
+    },
+    {
+      "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
+      "link": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 09:56:20 +0000",
+      "published_ts": 1796378180,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an evidence-based measure of cryptographic strength, recovery speed, and remedia…"
+    },
+    {
+      "title": "Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it",
+      "link": "https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 09:34:34 +0000",
+      "published_ts": 1796376874,
+      "summary": "Insider Brief “Quantum” is now used to sell everything from dishwasher detergent to cybersecurity software that protects vital data. On a box of detergent, it’s a brand name. In a pitch for cybersecurity products, it can suggest a level of protection a buyer may have trouble verifying. A cybersecuri…"
+    },
+    {
+      "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
+      "link": "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 08:59:15 +0000",
+      "published_ts": 1796374755,
+      "summary": "Insider Brief PRESS RELEASE &#8212; SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products, today provided an update on the previously announced non-binding letter of inte…"
+    },
+    {
+      "title": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
+      "link": "https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 08:46:26 +0000",
+      "published_ts": 1796373986,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining Quantum Key Distribution (QKD) with Post-Quan…"
+    },
+    {
+      "title": "Former NSA, CIA and Cyber Command Leaders Join Symmatrics Boards",
+      "link": "https://thequantuminsider.com/2026/12/04/symmatrics-appoints-former-nsa-cia-director-advisory-board/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 08:40:10 +0000",
+      "published_ts": 1796373610,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Symmatrics, Inc., a pioneering AI-resistant and quantum-secure cybersecurity company, today announced three high-profile appointments to its Board of Directors and Strategic Advisory Board, bringing together some of the nation&#8217;s most experienced intelligence…"
+    },
+    {
+      "title": "Researchers engineer giant atom that reshapes how light and matter interact",
+      "link": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 03 Dec 2026 16:30:02 EST",
+      "published_ts": 1796333402,
+      "summary": "Researchers at EPFL have demonstrated the first \"giant atom\" in a controlled light environment, opening new possibilities for quantum simulation, quantum communication and the study of complex light-matter interactions."
+    },
+    {
+      "title": "Atom Computing Expands Boulder Facilities with $200 Million Investment",
+      "link": "https://thequantuminsider.com/2026/12/03/atom-computing-boulder-expansion-200-million-investment/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 15:30:00 +0000",
+      "published_ts": 1796311800,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Atom Computing, a leader in scalable neutral-atom quantum computing, today announced a significant expansion of its Boulder, Colorado operations. The company has entered into agreements for 73,000 square feet of new facilities at Flatiron Park, including approxima…"
+    },
     {
       "title": "Guest Post: Banks Are Already Deciding Which Customer Data Will Remain Private in the Quantum Era",
       "link": "https://thequantuminsider.com/2026/12/03/banks-prepare-customer-data-quantum-computing-risks/",
@@ -24,62 +88,6 @@
       "published": "Thu, 03 Dec 2026 12:43:28 +0000",
       "published_ts": 1796301808,
       "summary": "insider Brief PRESS RELEASE &#8212; IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, and the Centre for Development of Advanced Computing (C-DAC) today announced the signing of a Memorandum of Understanding (MoU) to explore quantum technologies in India. C-DAC is an au…"
-    },
-    {
-      "title": "Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector",
-      "link": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 12:30:46 +0000",
-      "published_ts": 1796301046,
-      "summary": "Insider Brief PRESS RELEASE &#8212;  Classiq, a leading quantum computing software company, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership. Under the agreement, Carahsoft will serve as Classiq’s Public Sector distributor, making the compa…"
-    },
-    {
-      "title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
-      "link": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 11:13:38 +0000",
-      "published_ts": 1796296418,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecu…"
-    },
-    {
-      "title": "Equal1 Appoints Kelyn Brannon as Chief Financial Officer",
-      "link": "https://thequantuminsider.com/2026/12/03/equal1-appoints-kelyn-brannon-chief-financial-officer/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 11:02:27 +0000",
-      "published_ts": 1796295747,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Equal1 has announced the appointment of Silicon Valley finance veteran Kelyn Brannon as Chief Financial Officer, bringing on board an executive who has helped take three technology companies public. Her appointment comes as Equal1 strengthens its leadership team t…"
-    },
-    {
-      "title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
-      "link": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 10:51:51 +0000",
-      "published_ts": 1796295111,
-      "summary": "Insider Brief PRESS RELEASE &#8212; DevCo Partners (“DevCo”) has successfully raised €1.1 billion in a new fund structured as a single-asset continuation vehicle to support the next phase of growth for Bluefors, the global leader in ultra-low temperature cooling systems for quantum computing and adv…"
-    },
-    {
-      "title": "Silent Waves Secures €8 Million to Expand Production Capacity",
-      "link": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 10:08:31 +0000",
-      "published_ts": 1796292511,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Silent Waves, a leading provider of cryogenic amplification and integrated readout solutions for quantum computing, today announces an €8 million funding round to expand its industrial manufacturing capabilities. The round was led by Pléiade Venture and the French…"
-    },
-    {
-      "title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
-      "link": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 09:49:50 +0000",
-      "published_ts": 1796291390,
-      "summary": "Insider Brief Eight technology companies backed a U.S. government call to speed the adoption of quantum-resistant security standards after federal officials warned that advances in artificial intelligence could put some cryptographic protections at risk. Amazon, Anthropic, Apple, Cloudflare, Google,…"
-    },
-    {
-      "title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
-      "link": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 09:09:25 +0000",
-      "published_ts": 1796288965,
-      "summary": "Insider Brief An EQT-managed fund is co-leading a financing round for German quantum computing company planqc as it prepares to manufacture its machines at industrial scale and expand overseas. The Scaleup Europe Fund is co-leading the Series B round with Artal Group, which is advised by Invus, and…"
     },
     {
       "title": "Quantum light technique reveals how a molecule's surroundings affect its behavior",
@@ -216,14 +224,6 @@
       "published": "Mon, 23 Nov 2026 23:46:12 EST",
       "published_ts": 1795495572,
       "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confide…"
-    },
-    {
-      "title": "Local measurements reveal global quantum properties in a constant number of experimental runs",
-      "link": "https://phys.org/news/2026-11-local-reveal-global-quantum-properties.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 23 Nov 2026 19:00:02 EST",
-      "published_ts": 1795478402,
-      "summary": "A quantum device with more qubits is harder to verify. Describing a general quantum state takes an exponential number of parameters, and reconstructing it in full—a procedure known as state tomography—becomes impractical as the system grows. Yet most experiments do not need the full description. The…"
     },
     {
       "title": "A tiny superconducting sandwich could help computers use less energy",
