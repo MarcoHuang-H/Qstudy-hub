@@ -1,6 +1,30 @@
 {
-  "generated_ts": 1796430774,
+  "generated_ts": 1796483179,
   "items": [
+    {
+      "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
+      "link": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 12:05:30 +0000",
+      "published_ts": 1796472330,
+      "summary": "Insider Brief PRESS RELEASE &#8212; IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing. ProQure is the UK Government’s flagship program to identify, grow, and depl…"
+    },
+    {
+      "title": "What Keeps Quantum Talent in Europe? Panelists Point to ‘Social Safety’ and Lifestyle But Warn It’s Too Small-Scale to Compete",
+      "link": "https://thequantuminsider.com/2026/12/05/what-keeps-quantum-talent-in-europe-panelists-point-to-social-safety-and-lifestyle-but-warn-its-too-small-scale-to-compete/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 10:55:00 +0000",
+      "published_ts": 1796468100,
+      "summary": "Guest Post from The Quantum Flagship Quantum encryption has been in the headlines this week: a coalition of US tech companies urged organizations to speed up their move to post-quantum cryptography after a US National Security Agency warning. While officials in the US, the UK and Germany stressed th…"
+    },
+    {
+      "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+      "link": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 10:10:24 +0000",
+      "published_ts": 1796465424,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The programme advan…"
+    },
     {
       "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
       "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
@@ -72,30 +96,6 @@
       "published": "Fri, 04 Dec 2026 09:56:20 +0000",
       "published_ts": 1796378180,
       "summary": "Insider Brief PRESS RELEASE &#8212; Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an evidence-based measure of cryptographic strength, recovery speed, and remedia…"
-    },
-    {
-      "title": "Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it",
-      "link": "https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 09:34:34 +0000",
-      "published_ts": 1796376874,
-      "summary": "Insider Brief “Quantum” is now used to sell everything from dishwasher detergent to cybersecurity software that protects vital data. On a box of detergent, it’s a brand name. In a pitch for cybersecurity products, it can suggest a level of protection a buyer may have trouble verifying. A cybersecuri…"
-    },
-    {
-      "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
-      "link": "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 08:59:15 +0000",
-      "published_ts": 1796374755,
-      "summary": "Insider Brief PRESS RELEASE &#8212; SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products, today provided an update on the previously announced non-binding letter of inte…"
-    },
-    {
-      "title": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
-      "link": "https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 08:46:26 +0000",
-      "published_ts": 1796373986,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining Quantum Key Distribution (QKD) with Post-Quan…"
     },
     {
       "title": "Researchers engineer giant atom that reshapes how light and matter interact",
