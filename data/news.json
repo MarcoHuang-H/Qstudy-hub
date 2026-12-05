@@ -1,6 +1,46 @@
 {
-  "generated_ts": 1796483179,
+  "generated_ts": 1796514324,
   "items": [
+    {
+      "title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+      "link": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 15:44:43 +0000",
+      "published_ts": 1796485483,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 mil…"
+    },
+    {
+      "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+      "link": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+      "published_ts": 1796485151,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc. (Nasdaq: RGTI) (“Rigetti” or the “Company”), a pioneer in full-stack quantum-classical computing, today announced that it was selected to participate in Phase 1 of ProQure, the UK&#8217;s gov…"
+    },
+    {
+      "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+      "link": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 15:26:51 +0000",
+      "published_ts": 1796484411,
+      "summary": "Insider Brief PRESS RELEASE &#8212; OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK&#8217;s future fault-tolerant quantum computing infrastructure, strengthening the country&#8217;s technological independence, economic competitiveness and na…"
+    },
+    {
+      "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+      "link": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 15:17:20 +0000",
+      "published_ts": 1796483840,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Quantum computing company Diraq today announced its expansion into the United Kingdom. Innovate UK, part of UK Research Innovation (UKRI), has awarded the company a £14 million ($18.2 million) contract to build and deploy two quantum computers. This project is sup…"
+    },
+    {
+      "title": "Guest Post — Six Layers, Six Gaps: Where Quantum Computing Stands Today",
+      "link": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 13:10:00 +0000",
+      "published_ts": 1796476200,
+      "summary": "Guest Post by Komala S Madineedi What&#8217;s working, what&#8217;s missing, and the signals that could mark the quantum industry&#8217;s next stage of development. In an earlier article for The Quantum Insider, I explored what quantum computing might learn from the evolution of the modern data cent…"
+    },
     {
       "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
       "link": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
@@ -56,46 +96,6 @@
       "published": "Fri, 04 Dec 2026 09:20:09 EST",
       "published_ts": 1796394009,
       "summary": "Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as \"spooky action at a distance\" by Albert Einstein. Measuring one particle reveals information about the other, no mat…"
-    },
-    {
-      "title": "Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors",
-      "link": "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 14:13:45 +0000",
-      "published_ts": 1796393625,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as “spooky action at a distance” by Albert Einstein. Measuring one particle reveals…"
-    },
-    {
-      "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
-      "link": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 13:10:26 +0000",
-      "published_ts": 1796389826,
-      "summary": "Insider Brief PRESS RELEASE &#8212; IBM (NYSE: IBM) strongly supports the NSA&#8216;s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the &#8220;harvest now, decrypt later…"
-    },
-    {
-      "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
-      "link": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 12:59:11 +0000",
-      "published_ts": 1796389151,
-      "summary": "Insider Brief PRESS RELEASE &#8212; EigenQ, Inc. (&#8220;EigenQ&#8221;) and Silicon Valley Acquisition Corp. (Nasdaq: SVAQ) (&#8220;SVAQ&#8221;) today announced that the U.S. Securities and Exchange Commission (the &#8220;SEC&#8221;) has declared effective the registration statement on Form S-4 (the…"
-    },
-    {
-      "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
-      "link": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 10:30:36 +0000",
-      "published_ts": 1796380236,
-      "summary": "Insider Brief PRESS RELEASE &#8212; The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT Kvanttinova Hub cleanroom, companies will be ab…"
-    },
-    {
-      "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
-      "link": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 09:56:20 +0000",
-      "published_ts": 1796378180,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an evidence-based measure of cryptographic strength, recovery speed, and remedia…"
     },
     {
       "title": "Researchers engineer giant atom that reshapes how light and matter interact",
