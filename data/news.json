@@ -1,6 +1,62 @@
 {
-  "generated_ts": 1796388058,
+  "generated_ts": 1796430774,
   "items": [
+    {
+      "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
+      "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Fri, 04 Dec 2026 14:00:11 EST",
+      "published_ts": 1796410811,
+      "summary": "Griffith University researchers have demonstrated a new way to boost quantum communication signals that could help overcome one of the biggest barriers to future quantum networks: signal loss over long distances."
+    },
+    {
+      "title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+      "link": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 18:29:09 +0000",
+      "published_ts": 1796408949,
+      "summary": "Insider Brief PRESS RELEASE &#8212; The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities prepare for emerging cybersecurity challenges posed by advances in quantum com…"
+    },
+    {
+      "title": "Florida State University Opens Quantum Networking Testbed",
+      "link": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 15:26:56 +0000",
+      "published_ts": 1796398016,
+      "summary": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as FSU-QNet and describes it as the first m…"
+    },
+    {
+      "title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
+      "link": "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Fri, 04 Dec 2026 09:20:09 EST",
+      "published_ts": 1796394009,
+      "summary": "Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as \"spooky action at a distance\" by Albert Einstein. Measuring one particle reveals information about the other, no mat…"
+    },
+    {
+      "title": "Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors",
+      "link": "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 14:13:45 +0000",
+      "published_ts": 1796393625,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as “spooky action at a distance” by Albert Einstein. Measuring one particle reveals…"
+    },
+    {
+      "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+      "link": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 13:10:26 +0000",
+      "published_ts": 1796389826,
+      "summary": "Insider Brief PRESS RELEASE &#8212; IBM (NYSE: IBM) strongly supports the NSA&#8216;s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the &#8220;harvest now, decrypt later…"
+    },
+    {
+      "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
+      "link": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 12:59:11 +0000",
+      "published_ts": 1796389151,
+      "summary": "Insider Brief PRESS RELEASE &#8212; EigenQ, Inc. (&#8220;EigenQ&#8221;) and Silicon Valley Acquisition Corp. (Nasdaq: SVAQ) (&#8220;SVAQ&#8221;) today announced that the U.S. Securities and Exchange Commission (the &#8220;SEC&#8221;) has declared effective the registration statement on Form S-4 (the…"
+    },
     {
       "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
       "link": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
@@ -42,52 +98,12 @@
       "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining Quantum Key Distribution (QKD) with Post-Quan…"
     },
     {
-      "title": "Former NSA, CIA and Cyber Command Leaders Join Symmatrics Boards",
-      "link": "https://thequantuminsider.com/2026/12/04/symmatrics-appoints-former-nsa-cia-director-advisory-board/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 08:40:10 +0000",
-      "published_ts": 1796373610,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Symmatrics, Inc., a pioneering AI-resistant and quantum-secure cybersecurity company, today announced three high-profile appointments to its Board of Directors and Strategic Advisory Board, bringing together some of the nation&#8217;s most experienced intelligence…"
-    },
-    {
       "title": "Researchers engineer giant atom that reshapes how light and matter interact",
       "link": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
       "source": "Phys.org — Quantum Physics",
       "published": "Thu, 03 Dec 2026 16:30:02 EST",
       "published_ts": 1796333402,
       "summary": "Researchers at EPFL have demonstrated the first \"giant atom\" in a controlled light environment, opening new possibilities for quantum simulation, quantum communication and the study of complex light-matter interactions."
-    },
-    {
-      "title": "Atom Computing Expands Boulder Facilities with $200 Million Investment",
-      "link": "https://thequantuminsider.com/2026/12/03/atom-computing-boulder-expansion-200-million-investment/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 15:30:00 +0000",
-      "published_ts": 1796311800,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Atom Computing, a leader in scalable neutral-atom quantum computing, today announced a significant expansion of its Boulder, Colorado operations. The company has entered into agreements for 73,000 square feet of new facilities at Flatiron Park, including approxima…"
-    },
-    {
-      "title": "Guest Post: Banks Are Already Deciding Which Customer Data Will Remain Private in the Quantum Era",
-      "link": "https://thequantuminsider.com/2026/12/03/banks-prepare-customer-data-quantum-computing-risks/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 14:35:12 +0000",
-      "published_ts": 1796308512,
-      "summary": "Guest Post by Dr. Jonathan Chang, Director, 0G Foundation A bank deciding how to send a mortgage application to an outside verification firm is making a judgment about quantum computing, even if the subject never comes up in the meeting. The file might include a passport, a credit history, several y…"
-    },
-    {
-      "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck",
-      "link": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 14:02:05 +0000",
-      "published_ts": 1796306525,
-      "summary": "Insider Brief PRESS RELEASE &#8212; With CoPaNA (Concatenated Parity codes on Neutral Atoms), ParityQC, Pasqal and Thales are laying the foundation for a practical quantum computer that is both scalable and fault tolerant. The three-year project, coordinated by Pasqal, combines quantum algorithm arc…"
-    },
-    {
-      "title": "IonQ and C-DAC Sign MoU to Explore Quantum Computing in India",
-      "link": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 03 Dec 2026 12:43:28 +0000",
-      "published_ts": 1796301808,
-      "summary": "insider Brief PRESS RELEASE &#8212; IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, and the Centre for Development of Advanced Computing (C-DAC) today announced the signing of a Memorandum of Understanding (MoU) to explore quantum technologies in India. C-DAC is an au…"
     },
     {
       "title": "Quantum light technique reveals how a molecule's surroundings affect its behavior",
@@ -200,22 +216,6 @@
       "published": "Tue, 24 Nov 2026 17:30:02 EST",
       "published_ts": 1795559402,
       "summary": "Adrian Del Maestro knows how to engineer a quantum fingerprint. Rick Mukherjee has a gift for tuning atoms. Their combined expertise has taken a theory sketched out on paper and created a pathway for real experiments. The results, published in the journal Physical Review Letters, move a law-defying…"
-    },
-    {
-      "title": "New theoretical model allows for sustained entanglement between diamond qubits at greater separations",
-      "link": "https://phys.org/news/2026-11-theoretical-sustained-entanglement-diamond-qubits.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 24 Nov 2026 12:30:01 EST",
-      "published_ts": 1795541401,
-      "summary": "In a new study accepted in the journal Physical Review B, a team of physicists from the University of Delaware may have found a way to overcome limitations in maintaining the entanglement of diamond qubits. The model involves driving the qubits away from equilibrium using microwave radiation while t…"
-    },
-    {
-      "title": "Ultracold atoms reveal first direct view of bound-pair motion in a fracton system",
-      "link": "https://phys.org/news/2026-11-ultracold-atoms-reveal-view-bound.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 24 Nov 2026 06:20:01 EST",
-      "published_ts": 1795519201,
-      "summary": "Particles can generally move between neighboring sites in a crystal, a solid in which atoms are arranged in a regular, repeating pattern, or an optical lattice, an arrangement of laser-based traps that confines atoms. A strong potential gradient (i.e., a steep change in potential energy across a cry…"
     },
     {
       "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
