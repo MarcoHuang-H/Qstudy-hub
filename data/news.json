@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1796535080,
+  "generated_ts": 1796569598,
   "items": [
+    {
+      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+      "link": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+      "source": "The Quantum Insider",
+      "published": "Sun, 06 Dec 2026 09:31:34 +0000",
+      "published_ts": 1796549494,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future…"
+    },
     {
       "title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
       "link": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
@@ -80,14 +88,6 @@
       "published": "Fri, 04 Dec 2026 18:29:09 +0000",
       "published_ts": 1796408949,
       "summary": "Insider Brief PRESS RELEASE &#8212; The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities prepare for emerging cybersecurity challenges posed by advances in quantum com…"
-    },
-    {
-      "title": "Florida State University Opens Quantum Networking Testbed",
-      "link": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 15:26:56 +0000",
-      "published_ts": 1796398016,
-      "summary": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as FSU-QNet and describes it as the first m…"
     },
     {
       "title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
