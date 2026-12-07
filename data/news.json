@@ -1,77 +1,221 @@
 {
-  "generated_ts": 1796622849,
+  "generated_ts": 1796667421,
   "items": [
     {
-      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
-      "link": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+      "title": "Inside Texas A&M’s Quantum Revolution",
+      "link": "https://thequantuminsider.com/2026/12/07/inside-texas-ams-quantum-revolution/",
       "source": "The Quantum Insider",
-      "published": "Sun, 06 Dec 2026 09:31:34 +0000",
-      "published_ts": 1796549494,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future…"
+      "published": "Mon, 07 Dec 2026 17:28:14 +0000",
+      "published_ts": 1796664494,
+      "summary": "Insider Brief PRESS RELEASE &#8212; A technological race is underway — and Texas A&#38;M University aims to put Texas and the nation at its forefront. Across the globe, scientists and engineers are racing to transform a once-theoretical frontier into technologies that could redefine how we compute,…"
     },
     {
-      "title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
-      "link": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+      "title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
+      "link": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
       "source": "The Quantum Insider",
-      "published": "Sat, 05 Dec 2026 15:44:43 +0000",
-      "published_ts": 1796485483,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 mil…"
+      "published": "Mon, 07 Dec 2026 16:02:15 +0000",
+      "published_ts": 1796659335,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Korea Quantum Computing Co., Ltd. (&#8220;KQC Korea&#8221;), a wholly owned subsidiary of KQC Quantum, Inc. (&#8220;KQC&#8221;), which helps enterprises adopt quantum computing and quantum-safe security, today announced that it has signed a non-binding memorandum…"
     },
     {
-      "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
-      "link": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+      "title": "Pasqal Integrates Quantum Processors into qBraid Platform",
+      "link": "https://thequantuminsider.com/2026/12/07/pasqal-quantum-processors-qbraid-platform-integration/",
       "source": "The Quantum Insider",
-      "published": "Sat, 05 Dec 2026 15:39:11 +0000",
-      "published_ts": 1796485151,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc. (Nasdaq: RGTI) (“Rigetti” or the “Company”), a pioneer in full-stack quantum-classical computing, today announced that it was selected to participate in Phase 1 of ProQure, the UK&#8217;s gov…"
+      "published": "Mon, 07 Dec 2026 15:02:04 +0000",
+      "published_ts": 1796655724,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Pasqal (Nasdaq: PSQL), a global leader in neutral-atom quantum computing, and qBraid, a cloud platform for quantum software development, today announced the integration of Pasqal’s quantum processing units (QPUs) and emulators into the qBraid platform. The integra…"
     },
     {
-      "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
-      "link": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+      "title": "Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing",
+      "link": "https://thequantuminsider.com/2026/12/07/photonic-maybell-quantum-modular-quantum-cooling/",
       "source": "The Quantum Insider",
-      "published": "Sat, 05 Dec 2026 15:26:51 +0000",
-      "published_ts": 1796484411,
-      "summary": "Insider Brief PRESS RELEASE &#8212; OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK&#8217;s future fault-tolerant quantum computing infrastructure, strengthening the country&#8217;s technological independence, economic competitiveness and na…"
+      "published": "Mon, 07 Dec 2026 14:49:30 +0000",
+      "published_ts": 1796654970,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Photonic Inc., a leader in distributed quantum computing, today announced it is working with Maybell Quantum, the quantum infrastructure company, to build a new approach to distributed cooling for distributed quantum computing systems. Maybell is bringing its Cold…"
     },
     {
-      "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
-      "link": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+      "title": "QIZ Security Raises $19 Million in Team8-Led Series A",
+      "link": "https://thequantuminsider.com/2026/12/07/qiz-security-raises-19-million-in-team8-led-series-a/",
       "source": "The Quantum Insider",
-      "published": "Sat, 05 Dec 2026 15:17:20 +0000",
-      "published_ts": 1796483840,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Quantum computing company Diraq today announced its expansion into the United Kingdom. Innovate UK, part of UK Research Innovation (UKRI), has awarded the company a £14 million ($18.2 million) contract to build and deploy two quantum computers. This project is sup…"
+      "published": "Mon, 07 Dec 2026 14:14:04 +0000",
+      "published_ts": 1796652844,
+      "summary": "Insider Brief PRESS RELEASE &#8212; QIZ Security announced Monday that it raised a Series A round led by Team8, bringing its total funding to $36 million. The cybersecurity startup said in its company announcement that it would use the financing to meet growing demand from organizations trying to id…"
     },
     {
-      "title": "Guest Post — Six Layers, Six Gaps: Where Quantum Computing Stands Today",
-      "link": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+      "title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
+      "link": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
       "source": "The Quantum Insider",
-      "published": "Sat, 05 Dec 2026 13:10:00 +0000",
-      "published_ts": 1796476200,
-      "summary": "Guest Post by Komala S Madineedi What&#8217;s working, what&#8217;s missing, and the signals that could mark the quantum industry&#8217;s next stage of development. In an earlier article for The Quantum Insider, I explored what quantum computing might learn from the evolution of the modern data cent…"
+      "published": "Mon, 07 Dec 2026 14:05:00 +0000",
+      "published_ts": 1796652300,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Nord Quantique, a Canadian leader in quantum computing, today announced the second close of its Series A financing round, bringing the round size to US$64 million. The round includes a previously announced US$30 million initial close. Combined with non-dilutive fu…"
     },
     {
-      "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
-      "link": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+      "title": "Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips",
+      "link": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
       "source": "The Quantum Insider",
-      "published": "Sat, 05 Dec 2026 12:05:30 +0000",
-      "published_ts": 1796472330,
-      "summary": "Insider Brief PRESS RELEASE &#8212; IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing. ProQure is the UK Government’s flagship program to identify, grow, and depl…"
+      "published": "Mon, 07 Dec 2026 13:05:00 +0000",
+      "published_ts": 1796648700,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Anderon, a pure-play quantum foundry, today announced a manufacturing agreement with Rigetti Computing, a leader in superconducting quantum computing systems. The agreement provides Rigetti Computing with access to Anderon&#8217;s quantum wafer manufacturing platf…"
     },
     {
-      "title": "What Keeps Quantum Talent in Europe? Panelists Point to ‘Social Safety’ and Lifestyle But Warn It’s Too Small-Scale to Compete",
-      "link": "https://thequantuminsider.com/2026/12/05/what-keeps-quantum-talent-in-europe-panelists-point-to-social-safety-and-lifestyle-but-warn-its-too-small-scale-to-compete/",
+      "title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+      "link": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
       "source": "The Quantum Insider",
-      "published": "Sat, 05 Dec 2026 10:55:00 +0000",
-      "published_ts": 1796468100,
-      "summary": "Guest Post from The Quantum Flagship Quantum encryption has been in the headlines this week: a coalition of US tech companies urged organizations to speed up their move to post-quantum cryptography after a US National Security Agency warning. While officials in the US, the UK and Germany stressed th…"
+      "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+      "published_ts": 1796648445,
+      "summary": "Insider Brief PRESS RELEASE &#8212; ORCA Computing, the company pioneering commercial photonic quantum computers, today announced it has won a contract under ProQure, the UK government’s quantum computing procurement programme, delivered by Innovate UK, to accelerate the development, validation and…"
     },
     {
-      "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
-      "link": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+      "title": "Rosatom Plans 2027 Launch for National Quantum Computing Cloud",
+      "link": "https://thequantuminsider.com/2026/12/07/rosatom-plans-2027-launch-for-national-quantum-computing-cloud/",
       "source": "The Quantum Insider",
-      "published": "Sat, 05 Dec 2026 10:10:24 +0000",
-      "published_ts": 1796465424,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The programme advan…"
+      "published": "Mon, 07 Dec 2026 12:59:17 +0000",
+      "published_ts": 1796648357,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Russia’s state nuclear corporation Rosatom plans to launch a national cloud platform in 2027 that would give researchers, students and industry professionals remote access to quantum computing tools, the Russian state news agency TASS reported. Users would be able…"
+    },
+    {
+      "title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+      "link": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+      "published_ts": 1796648012,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government&#8217;s programme, developed and delivered by Innovate UK to acc…"
+    },
+    {
+      "title": "Trapped-ion detector mimics the time-like Unruh effect",
+      "link": "https://phys.org/news/2026-12-ion-detector-mimics-unruh-effect.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Mon, 07 Dec 2026 06:00:01 EST",
+      "published_ts": 1796641201,
+      "summary": "First described by Canadian physicist William Unruh in 1976, the Unruh effect is a fascinating prediction that comes from applying the theory of relativity to quantum mechanics. In its standard form, it predicts that a detector accelerating through empty space should sense its surroundings as a warm…"
+    },
+    {
+      "title": "Physicists 'squeeze' the largest object yet into a near-quantum state",
+      "link": "https://phys.org/news/2026-12-physicists-largest-quantum-state.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Mon, 07 Dec 2026 05:00:08 EST",
+      "published_ts": 1796637608,
+      "summary": "How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a different set of rules, not of classical physics, but of quantum mechanics. Where exactly is the line between the two? And at what point is an object more quant…"
+    },
+    {
+      "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
+      "link": "https://arxiv.org/abs/2612.06325",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06325v1 Announce Type: new  Abstract: We study single-draw, high-probability generalization guarantees for learning from classical-quantum data, following the framework of Caro et al. and Warsi et al. The analysis naturally separates into two layers: an inner quantum reference-tail bound,…"
+    },
+    {
+      "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+      "link": "https://arxiv.org/abs/2612.06400",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06400v1 Announce Type: new  Abstract: We introduce a family of decoders for quantum error correction built directly from the statistical mechanics of the decoding problem. Starting from an exact identity, valid for any stabilizer code and any circuit-level noise model described by a detec…"
+    },
+    {
+      "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
+      "link": "https://arxiv.org/abs/2612.06404",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06404v1 Announce Type: new  Abstract: The ring of disagrees, or MaxCut on a cycle, is a minimal setting for studying optimisation with limited local information. The optimal expected cut fraction of the quantum approximate optimisation algorithm (QAOA) at level $p$ was recently shown to b…"
+    },
+    {
+      "title": "Maximum-Likelihood Quantum State Tomography via Riemannian Optimization",
+      "link": "https://arxiv.org/abs/2612.06411",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06411v1 Announce Type: new  Abstract: The computational complexity of reconstructing a quantum state from measurement data remains one of the main bottlenecks in quantum tomography. We devise second-order trust-region methods to maximize the log-likelihood using parallel transport and geo…"
+    },
+    {
+      "title": "Controlled chiral state transfer in a three-photon Kerr parametric oscillator",
+      "link": "https://arxiv.org/abs/2612.06417",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06417v1 Announce Type: new  Abstract: Chiral state transfer has been investigated in networks of coupled systems. Here, we demonstrate controllable chiral state transfer among the three phase-space wells of a single three-photon Kerr parametric oscillator, a system realized in superconduc…"
+    },
+    {
+      "title": "The One Half Threshold for Local Additivity of R\\'{e}nyi Output Entropy",
+      "link": "https://arxiv.org/abs/2612.06433",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06433v1 Announce Type: new  Abstract: Recent counterexamples show that the minimum output R\\'{e}nyi entropy is globally nonadditive at every positive order. But how much entanglement does it take to lower the output entropy near a product of locally minimizing inputs? We show that the ans…"
+    },
+    {
+      "title": "Circuit-dependent noise induces a non-variational bias in energy estimation on quantum computers",
+      "link": "https://arxiv.org/abs/2612.06436",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06436v1 Announce Type: new  Abstract: Expectation-value-based quantum algorithms often rely on the variational principle, which bounds the energy of any quantum state from below by the ground-state energy. When a Hamiltonian is measured term by term with different circuits, circuit-depend…"
+    },
+    {
+      "title": "Stochastic Decoding of Quantum LDPC Codes",
+      "link": "https://arxiv.org/abs/2612.06457",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06457v1 Announce Type: new  Abstract: Stochastic low-density parity-check (LDPC) decoding has traditionally been developed as a low-complexity approximation of belief propagation (BP). We introduce flat tracking forecast memory (FTFM) for stochastic decoders, reversing that presumed relat…"
+    },
+    {
+      "title": "Approaching Tsirelson's Bound on Ising Half-Chains Near Criticality",
+      "link": "https://arxiv.org/abs/2612.06468",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06468v1 Announce Type: new  Abstract: At the critical field strength of the transverse-field quantum Ising chain, the ground-state supremum of the Clauser--Horne--Shimony--Holt (CHSH) expectation on complementary half-chains is known to equal Tsirelson's bound $2\\sqrt2$. Our aim is to bou…"
+    },
+    {
+      "title": "Counting Quantum Emitters by Spatial Number and Brightness Analysis",
+      "link": "https://arxiv.org/abs/2612.06470",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06470v1 Announce Type: new  Abstract: Determining the number of quantum emitters in an ensemble is essential for optimizing fabrication processes and for ensemble-based quantum technologies, yet existing approaches either fail beyond a few emitters or require external calibration. Inspire…"
+    },
+    {
+      "title": "Efficient estimation and verification of quantum properties by stopping early",
+      "link": "https://arxiv.org/abs/2612.06471",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06471v1 Announce Type: new  Abstract: Accurately estimating properties of complex quantum systems with minimal resources is essential for quantum computing. In applications that require a prescribed accuracy and failure probability, preallocating a fixed number of shots based on universal…"
+    },
+    {
+      "title": "Continuum scattering from discrete networks",
+      "link": "https://arxiv.org/abs/2612.06485",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06485v1 Announce Type: new  Abstract: In this paper, we show that the most general unitary S-matrix for scattering of a 1D non-relativistic particle with arbitrary many input/output channels (or polarizations) can be obtained from a simple class of discrete models. First, we describe the…"
+    },
+    {
+      "title": "Quantum Trust",
+      "link": "https://arxiv.org/abs/2612.06519",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06519v1 Announce Type: new  Abstract: Social interactions ensure trust through signals and mechanisms such as escrows, contracts, voting protocols, and encrypted messages. Unfortunately, information disclosed during these interactions remains retrievable due to leaked keys, dishonest part…"
+    },
+    {
+      "title": "VQuEST: A Benchmarking Protocol for Optimizing Quantum Circuit Compilation",
+      "link": "https://arxiv.org/abs/2612.06541",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06541v1 Announce Type: new  Abstract: Evaluating quantum circuit optimizers on noisy hardware is confounded by calibration drift, differences in qubit placement, and gates added by routing. Here, we introduce VQuEST, a five-step, same-job hardware benchmarking protocol that verifies every…"
+    },
+    {
+      "title": "Quantum sensing with two-qubit beat revivals: Tunable sensitivity via residual detuning",
+      "link": "https://arxiv.org/abs/2612.06561",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "published_ts": 1796619600,
+      "summary": "arXiv:2612.06561v1 Announce Type: new  Abstract: We analyze a quantum clock formed by two resonantly coupled qubits with the anisotropic exchange interaction $\\hbar g\\,\\sigma_{1x}\\sigma_{2y}$. The counter-rotating piece of the coupling retains a residual detuning $f=\\omega/g$ even when the qubits ar…"
     },
     {
       "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
@@ -80,14 +224,6 @@
       "published": "Fri, 04 Dec 2026 14:00:11 EST",
       "published_ts": 1796410811,
       "summary": "Griffith University researchers have demonstrated a new way to boost quantum communication signals that could help overcome one of the biggest barriers to future quantum networks: signal loss over long distances."
-    },
-    {
-      "title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
-      "link": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 04 Dec 2026 18:29:09 +0000",
-      "published_ts": 1796408949,
-      "summary": "Insider Brief PRESS RELEASE &#8212; The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities prepare for emerging cybersecurity challenges posed by advances in quantum com…"
     },
     {
       "title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
@@ -200,22 +336,6 @@
       "published": "Wed, 25 Nov 2026 11:40:03 EST",
       "published_ts": 1795624803,
       "summary": "After several dashed predictions, quantum computing is accelerating rapidly with actual use cases and scientific breakthroughs now expected within years, not decades."
-    },
-    {
-      "title": "Quantum ingenuity can sidestep limits of conventional chips—while using commercially accessible components",
-      "link": "https://phys.org/news/2026-11-quantum-ingenuity-sidestep-limits-conventional.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 24 Nov 2026 20:00:01 EST",
-      "published_ts": 1795568401,
-      "summary": "For decades, computers have steadily grown faster and more powerful. Avik Dutt, an assistant professor of mechanical engineering at the University of Maryland, envisions another dramatic leap forward—one propelled by the quantum properties of light."
-    },
-    {
-      "title": "Quantum blueprint maps a practical path to testing unusual entanglement",
-      "link": "https://phys.org/news/2026-11-quantum-blueprint-path-unusual-entanglement.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 24 Nov 2026 17:30:02 EST",
-      "published_ts": 1795559402,
-      "summary": "Adrian Del Maestro knows how to engineer a quantum fingerprint. Rick Mukherjee has a gift for tuning atoms. Their combined expertise has taken a theory sketched out on paper and created a pathway for real experiments. The results, published in the journal Physical Review Letters, move a law-defying…"
     },
     {
       "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
