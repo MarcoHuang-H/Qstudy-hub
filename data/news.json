@@ -1,6 +1,46 @@
 {
-  "generated_ts": 1796667421,
+  "generated_ts": 1796722531,
   "items": [
+    {
+      "title": "Sparrow Quantum and Singapore’s CQT Team Up on Quantum Networks",
+      "link": "https://thequantuminsider.com/2026/12/08/sparrow-quantum-and-singapores-cqt-team-up-on-quantum-networks/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 08:56:44 +0000",
+      "published_ts": 1796720204,
+      "summary": "Insider Brief PRESS RELEASE &#8212; Sparrow Quantum, a quantum computing company building the photonic platform for fault-tolerant processors and connected quantum systems, has kick-started a new collaboration with Singapore’s Centre for Quantum Technologies (CQT), completing its first installation…"
+    },
+    {
+      "title": "EPB Expands Quantum Computing Fellowship with new $4.2 million NIST grant",
+      "link": "https://thequantuminsider.com/2026/12/08/epb-quantum-fellowship-4-2-million-nist-grant/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 08:37:59 +0000",
+      "published_ts": 1796719079,
+      "summary": "Insider Brief PRESS RELEASE &#8212; EPB Quantum℠, the nation&#8217;s first commercially available quantum computing and networking hub, is expanding its Quantum Computing Fellowship with a new $4.2 million grant from the National Institute of Standards and Technology (NIST). Along with other project…"
+    },
+    {
+      "title": "IQM Raises EUR 82.5 Million in First Nasdaq Helsinki Share Offering",
+      "link": "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 08:23:28 +0000",
+      "published_ts": 1796718208,
+      "summary": "Insider Brief PRESS RELEASE &#8212; IQM Quantum Computers (Nasdaq: IQMX), a global leader in superconducting quantum computers, announced that it has raised EUR 82.5 million in gross proceeds through a placement of 10.5 million shares, representing approximately 5.5% of the outstanding shares in IQM…"
+    },
+    {
+      "title": "IonQ and Notch Compute Partner to Build Quantum Infrastructure in Utah",
+      "link": "https://thequantuminsider.com/2026/12/08/ionq-notch-compute-quantum-infrastructure-utah/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 08:22:37 +0000",
+      "published_ts": 1796718157,
+      "summary": "Insider Brief PRESS RELEASE &#8212; IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced that Lehi-based Notch Compute has committed to a strategic investment that covers the purchase of IonQ quantum technologies and training over three years to build Utah’…"
+    },
+    {
+      "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
+      "link": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
+      "source": "MIT News — Quantum Computing",
+      "published": "Mon, 07 Dec 2026 16:25:00 -0500",
+      "published_ts": 1796678700,
+      "summary": "Three START.nano startups awarded nanoBucks — funds that can be used at MIT.nano’s facilities — supported by Stata Capital Partners, a venture fund founded by Ray Stata ’57, SM ’58."
+    },
     {
       "title": "Inside Texas A&M’s Quantum Revolution",
       "link": "https://thequantuminsider.com/2026/12/07/inside-texas-ams-quantum-revolution/",
@@ -50,38 +90,6 @@
       "summary": "Insider Brief PRESS RELEASE &#8212; Nord Quantique, a Canadian leader in quantum computing, today announced the second close of its Series A financing round, bringing the round size to US$64 million. The round includes a previously announced US$30 million initial close. Combined with non-dilutive fu…"
     },
     {
-      "title": "Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips",
-      "link": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 07 Dec 2026 13:05:00 +0000",
-      "published_ts": 1796648700,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Anderon, a pure-play quantum foundry, today announced a manufacturing agreement with Rigetti Computing, a leader in superconducting quantum computing systems. The agreement provides Rigetti Computing with access to Anderon&#8217;s quantum wafer manufacturing platf…"
-    },
-    {
-      "title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
-      "link": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 07 Dec 2026 13:00:45 +0000",
-      "published_ts": 1796648445,
-      "summary": "Insider Brief PRESS RELEASE &#8212; ORCA Computing, the company pioneering commercial photonic quantum computers, today announced it has won a contract under ProQure, the UK government’s quantum computing procurement programme, delivered by Innovate UK, to accelerate the development, validation and…"
-    },
-    {
-      "title": "Rosatom Plans 2027 Launch for National Quantum Computing Cloud",
-      "link": "https://thequantuminsider.com/2026/12/07/rosatom-plans-2027-launch-for-national-quantum-computing-cloud/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 07 Dec 2026 12:59:17 +0000",
-      "published_ts": 1796648357,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Russia’s state nuclear corporation Rosatom plans to launch a national cloud platform in 2027 that would give researchers, students and industry professionals remote access to quantum computing tools, the Russian state news agency TASS reported. Users would be able…"
-    },
-    {
-      "title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
-      "link": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 07 Dec 2026 12:53:32 +0000",
-      "published_ts": 1796648012,
-      "summary": "Insider Brief PRESS RELEASE &#8212; Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government&#8217;s programme, developed and delivered by Innovate UK to acc…"
-    },
-    {
       "title": "Trapped-ion detector mimics the time-like Unruh effect",
       "link": "https://phys.org/news/2026-12-ion-detector-mimics-unruh-effect.html",
       "source": "Phys.org — Quantum Physics",
@@ -96,126 +104,6 @@
       "published": "Mon, 07 Dec 2026 05:00:08 EST",
       "published_ts": 1796637608,
       "summary": "How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a different set of rules, not of classical physics, but of quantum mechanics. Where exactly is the line between the two? And at what point is an object more quant…"
-    },
-    {
-      "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
-      "link": "https://arxiv.org/abs/2612.06325",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06325v1 Announce Type: new  Abstract: We study single-draw, high-probability generalization guarantees for learning from classical-quantum data, following the framework of Caro et al. and Warsi et al. The analysis naturally separates into two layers: an inner quantum reference-tail bound,…"
-    },
-    {
-      "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
-      "link": "https://arxiv.org/abs/2612.06400",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06400v1 Announce Type: new  Abstract: We introduce a family of decoders for quantum error correction built directly from the statistical mechanics of the decoding problem. Starting from an exact identity, valid for any stabilizer code and any circuit-level noise model described by a detec…"
-    },
-    {
-      "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
-      "link": "https://arxiv.org/abs/2612.06404",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06404v1 Announce Type: new  Abstract: The ring of disagrees, or MaxCut on a cycle, is a minimal setting for studying optimisation with limited local information. The optimal expected cut fraction of the quantum approximate optimisation algorithm (QAOA) at level $p$ was recently shown to b…"
-    },
-    {
-      "title": "Maximum-Likelihood Quantum State Tomography via Riemannian Optimization",
-      "link": "https://arxiv.org/abs/2612.06411",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06411v1 Announce Type: new  Abstract: The computational complexity of reconstructing a quantum state from measurement data remains one of the main bottlenecks in quantum tomography. We devise second-order trust-region methods to maximize the log-likelihood using parallel transport and geo…"
-    },
-    {
-      "title": "Controlled chiral state transfer in a three-photon Kerr parametric oscillator",
-      "link": "https://arxiv.org/abs/2612.06417",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06417v1 Announce Type: new  Abstract: Chiral state transfer has been investigated in networks of coupled systems. Here, we demonstrate controllable chiral state transfer among the three phase-space wells of a single three-photon Kerr parametric oscillator, a system realized in superconduc…"
-    },
-    {
-      "title": "The One Half Threshold for Local Additivity of R\\'{e}nyi Output Entropy",
-      "link": "https://arxiv.org/abs/2612.06433",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06433v1 Announce Type: new  Abstract: Recent counterexamples show that the minimum output R\\'{e}nyi entropy is globally nonadditive at every positive order. But how much entanglement does it take to lower the output entropy near a product of locally minimizing inputs? We show that the ans…"
-    },
-    {
-      "title": "Circuit-dependent noise induces a non-variational bias in energy estimation on quantum computers",
-      "link": "https://arxiv.org/abs/2612.06436",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06436v1 Announce Type: new  Abstract: Expectation-value-based quantum algorithms often rely on the variational principle, which bounds the energy of any quantum state from below by the ground-state energy. When a Hamiltonian is measured term by term with different circuits, circuit-depend…"
-    },
-    {
-      "title": "Stochastic Decoding of Quantum LDPC Codes",
-      "link": "https://arxiv.org/abs/2612.06457",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06457v1 Announce Type: new  Abstract: Stochastic low-density parity-check (LDPC) decoding has traditionally been developed as a low-complexity approximation of belief propagation (BP). We introduce flat tracking forecast memory (FTFM) for stochastic decoders, reversing that presumed relat…"
-    },
-    {
-      "title": "Approaching Tsirelson's Bound on Ising Half-Chains Near Criticality",
-      "link": "https://arxiv.org/abs/2612.06468",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06468v1 Announce Type: new  Abstract: At the critical field strength of the transverse-field quantum Ising chain, the ground-state supremum of the Clauser--Horne--Shimony--Holt (CHSH) expectation on complementary half-chains is known to equal Tsirelson's bound $2\\sqrt2$. Our aim is to bou…"
-    },
-    {
-      "title": "Counting Quantum Emitters by Spatial Number and Brightness Analysis",
-      "link": "https://arxiv.org/abs/2612.06470",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06470v1 Announce Type: new  Abstract: Determining the number of quantum emitters in an ensemble is essential for optimizing fabrication processes and for ensemble-based quantum technologies, yet existing approaches either fail beyond a few emitters or require external calibration. Inspire…"
-    },
-    {
-      "title": "Efficient estimation and verification of quantum properties by stopping early",
-      "link": "https://arxiv.org/abs/2612.06471",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06471v1 Announce Type: new  Abstract: Accurately estimating properties of complex quantum systems with minimal resources is essential for quantum computing. In applications that require a prescribed accuracy and failure probability, preallocating a fixed number of shots based on universal…"
-    },
-    {
-      "title": "Continuum scattering from discrete networks",
-      "link": "https://arxiv.org/abs/2612.06485",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06485v1 Announce Type: new  Abstract: In this paper, we show that the most general unitary S-matrix for scattering of a 1D non-relativistic particle with arbitrary many input/output channels (or polarizations) can be obtained from a simple class of discrete models. First, we describe the…"
-    },
-    {
-      "title": "Quantum Trust",
-      "link": "https://arxiv.org/abs/2612.06519",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06519v1 Announce Type: new  Abstract: Social interactions ensure trust through signals and mechanisms such as escrows, contracts, voting protocols, and encrypted messages. Unfortunately, information disclosed during these interactions remains retrievable due to leaked keys, dishonest part…"
-    },
-    {
-      "title": "VQuEST: A Benchmarking Protocol for Optimizing Quantum Circuit Compilation",
-      "link": "https://arxiv.org/abs/2612.06541",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06541v1 Announce Type: new  Abstract: Evaluating quantum circuit optimizers on noisy hardware is confounded by calibration drift, differences in qubit placement, and gates added by routing. Here, we introduce VQuEST, a five-step, same-job hardware benchmarking protocol that verifies every…"
-    },
-    {
-      "title": "Quantum sensing with two-qubit beat revivals: Tunable sensitivity via residual detuning",
-      "link": "https://arxiv.org/abs/2612.06561",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "published_ts": 1796619600,
-      "summary": "arXiv:2612.06561v1 Announce Type: new  Abstract: We analyze a quantum clock formed by two resonantly coupled qubits with the anisotropic exchange interaction $\\hbar g\\,\\sigma_{1x}\\sigma_{2y}$. The counter-rotating piece of the coupling retains a residual detuning $f=\\omega/g$ even when the qubits ar…"
     },
     {
       "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
@@ -552,14 +440,6 @@
       "published": "Thu, 23 Jul 2026 08:00:00 -0400",
       "published_ts": 1784808000,
       "summary": "Initial research projects advance national priorities across natural resources, manufacturing, nuclear physics, and more."
-    },
-    {
-      "title": "MIT in the media: Exploring how curiosity-driven science is an essential ingredient in America’s success",
-      "link": "https://news.mit.edu/2026/mit-media-exploring-how-curiosity-driven-science-essential-ingredient-americas-success",
-      "source": "MIT News — Quantum Computing",
-      "published": "Thu, 25 Jun 2026 12:00:00 -0400",
-      "published_ts": 1782403200,
-      "summary": "“Scientific American” showcases the history and future of America’s scientific engine, highlighting promising young scientists and icons at MIT and beyond."
     }
   ]
 }
