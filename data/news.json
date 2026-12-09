@@ -1,6 +1,30 @@
 {
-  "generated_ts": 1796770732,
+  "generated_ts": 1796807758,
   "items": [
+    {
+      "title": "Two Atomic Layers Reveal a Hidden State With Potential for Quantum Computing",
+      "link": "https://thequantuminsider.com/2026/12/09/two-atomic-layers-reveal-a-hidden-state-with-potential-for-quantum-computing/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 08:57:08 +0000",
+      "published_ts": 1796806628,
+      "summary": "Insider Brief A team led by the University of California, Riverside reported in Nature Physics the first clear evidence of a 2p orbital state in an exciton, a bound electron-hole pair, in a two-dimensional material. The researchers applied an electric field to two atomic layers of molybdenum disulfi…"
+    },
+    {
+      "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
+      "link": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Tue, 08 Dec 2026 19:40:04 EST",
+      "published_ts": 1796776804,
+      "summary": "In a paper published in Physics of Fluids, Mátyás Szücs (BME, HUN-REN Wigner RCP) and Péter Ván (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schrödinger equation, can be derived…"
+    },
+    {
+      "title": "Hidden quantum state identified in 2D materials could offer another way to store information",
+      "link": "https://phys.org/news/2026-12-hidden-quantum-state-2d-materials.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Tue, 08 Dec 2026 18:00:05 EST",
+      "published_ts": 1796770805,
+      "summary": "A research team led by physicists at the University of California, Riverside, has observed the first clear evidence of a 2p orbital state in an excitonic system in a two-dimensional material. The finding demonstrates a new quantum property of these systems that could advance future quantum computing…"
+    },
     {
       "title": "Parade of Champions: The Elemental Teams Competing for the Qubit Cup",
       "link": "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup/",
@@ -96,14 +120,6 @@
       "published": "Tue, 08 Dec 2026 12:43:29 +0000",
       "published_ts": 1796733809,
       "summary": "Guest Post by Javier Calderon Jr., CIO and Quantum Architect at Global Settlement Network If a bank told me it had used AI to prove the security of its new quantum-resistant signature scheme, I’d ask to see the theorem. Then I’d ask to see a payment. The theorem might give me excellent reasons to be…"
-    },
-    {
-      "title": "D-Wave Announces Agreement to Acquire Davidson Technologies, Inc.",
-      "link": "https://thequantuminsider.com/2026/12/08/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 08 Dec 2026 12:38:41 +0000",
-      "published_ts": 1796733521,
-      "summary": "Insider Brief D-Wave agreed to acquire defense and aerospace contractor Davidson Technologies to expand its public-sector business and develop quantum computing applications for national security. D-Wave said Davidson is on track to generate more than $100 million in fiscal 2026 revenue and expects…"
     },
     {
       "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
@@ -208,22 +224,6 @@
       "published": "Mon, 30 Nov 2026 13:00:13 EST",
       "published_ts": 1796061613,
       "summary": "At the center of a black hole lives an infinitely dense point, called a singularity, that contains all of the mass that black hole has \"consumed.\" However, physicists do not yet know whether that point is a real physical object or whether our current knowledge of physics is incomplete."
-    },
-    {
-      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
-      "link": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Sun, 29 Nov 2026 15:00:01 EST",
-      "published_ts": 1795982401,
-      "summary": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in th…"
-    },
-    {
-      "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
-      "link": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Sun, 29 Nov 2026 08:00:06 EST",
-      "published_ts": 1795957206,
-      "summary": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the quan…"
     },
     {
       "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
