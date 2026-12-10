@@ -1,6 +1,126 @@
 {
-  "generated_ts": 1796868887,
+  "generated_ts": 1796939571,
   "items": [
+    {
+      "title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
+      "link": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 10 Dec 2026 15:20:07 EST",
+      "published_ts": 1796934007,
+      "summary": "It sounds almost logically impossible: Electrons travel through an electron microscope and are used to create an image of an object that they have never come into contact with. At TU Wien, this feat has now been achieved with the help of a quantum physics trick."
+    },
+    {
+      "title": "A new protocol 'purifies' qubits to preserve their fragile states",
+      "link": "https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 10 Dec 2026 13:20:01 EST",
+      "published_ts": 1796926801,
+      "summary": "Quantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a superposition of exponen…"
+    },
+    {
+      "title": "Classiq and ParityQC Complete First Phase of EUREKA Project on Connectivity-Aware Compilation",
+      "link": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 17:10:42 +0000",
+      "published_ts": 1796922642,
+      "summary": "Insider Brief Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC&#8216;s connectivity-aware quantum Fourier transform (Twine QFT) within Classiq&#8216;s synthesis engine. In an eight-qubit benchmark on a 3 × 3 grid with nearest-neighbour connectivity, the a…"
+    },
+    {
+      "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+      "link": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 17:04:17 +0000",
+      "published_ts": 1796922257,
+      "summary": "Insider Brief Infleqtion and JPMorganChase used Infleqtion&#8216;s Sqale quantum computer to test whether 30 logical qubits could help group simulated home loans into mortgage pools that meet specified requirements. The experiment used nine simulated loans and three pools, with the best valid result…"
+    },
+    {
+      "title": "New Protocol ‘Purifies’ Qubits to Preserve Fragile States",
+      "link": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 15:58:34 +0000",
+      "published_ts": 1796918314,
+      "summary": "Insider Brief MIT researchers developed a protocol called quantum purity amplification that reduces noise in qubits without requiring detailed knowledge of the noise or the quantum state. The protocol combines multiple noisy copies of the same quantum state to produce a cleaner state that can be use…"
+    },
+    {
+      "title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+      "link": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+      "published_ts": 1796917594,
+      "summary": "Insider Brief IBM projects nearly $5 billion in annual quantum business by 2030 and says quantum could generate $30 billion in annual revenue within a decade. IBM plans to invest more than $10 billion in quantum computing over five years and says about 350 organizations already run workloads on its…"
+    },
+    {
+      "title": "How Quantum Companies Can Tap Europe’s Latest Round of Tech Financing",
+      "link": "https://thequantuminsider.com/2026/12/10/how-quantum-companies-can-tap-europes-latest-round-of-tech-financing/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 14:31:28 +0000",
+      "published_ts": 1796913088,
+      "summary": "Insider Brief European quantum companies can seek equity or venture debt through financing routes backed by the European Investment Bank Group to help technology companies expand. The EQT-managed Scaleup Europe Fund typically invests €30 million to €300 million per company and is co-leading a Series…"
+    },
+    {
+      "title": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
+      "link": "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 10 Dec 2026 09:00:06 EST",
+      "published_ts": 1796911206,
+      "summary": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions."
+    },
+    {
+      "title": "EIB Group Approves Up to €300 Million for Scaleup Europe Fund",
+      "link": "https://thequantuminsider.com/2026/12/10/eib-group-approves-up-to-e300-million-for-scaleup-europe-fund/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 13:57:16 +0000",
+      "published_ts": 1796911036,
+      "summary": "Insider Brief The European Investment Bank Group approved financing to help European technology companies expand, alongside investments in infrastructure and development projects in Europe and abroad. The group approved an investment in a European fund focused on semiconductors, photonics and advanc…"
+    },
+    {
+      "title": "Integrated quantum memory crosses the 90% efficiency benchmark",
+      "link": "https://phys.org/news/2026-12-quantum-memory-efficiency-benchmark.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 10 Dec 2026 08:20:03 EST",
+      "published_ts": 1796908803,
+      "summary": "Quantum technologies are systems that can process, store, gather or share information by leveraging quantum mechanical effects. Quantum computers and networks of connected quantum devices would greatly benefit from efficient quantum memories, systems that can reliably store quantum information and r…"
+    },
+    {
+      "title": "Universal Quantum Joins Japan’s Advanced Packaging Project",
+      "link": "https://thequantuminsider.com/2026/12/10/universal-quantum-japan-advanced-packaging-project/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "published_ts": 1796907600,
+      "summary": "Insider Brief Universal Quantum has joined a Japan-backed Advanced Packaging Project with Kyocera Corporation and AIST&#8217;s G-QuAT to address engineering challenges in scaling quantum computing systems. Universal Quantum will provide quantum processing units (QPUs), while the project focuses on d…"
+    },
+    {
+      "title": "Phantom Photonics Develops Quantum Sensors for Underwater Detection",
+      "link": "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 11:25:27 +0000",
+      "published_ts": 1796901927,
+      "summary": "Insider Brief Ontario-based Phantom Photonics is developing quantum-enhanced photonic sensors designed to detect objects in challenging environments, with an initial focus on underwater imaging. The company&#8217;s sensors use light detection technology to create 3D maps and detect weak signals, wit…"
+    },
+    {
+      "title": "Atomic clocks in space could detect gravitational waves that current observatories miss",
+      "link": "https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 10 Dec 2026 06:00:01 EST",
+      "published_ts": 1796900401,
+      "summary": "Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places."
+    },
+    {
+      "title": "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements",
+      "link": "https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 10:56:33 +0000",
+      "published_ts": 1796900193,
+      "summary": "Insider Brief SEALSQ has entered long-term purchase, licensing and development agreements with Texas Instruments through its wholly owned subsidiary, SEALSQ France SAS. Under the agreements, SEALSQ will license its technology to Texas Instruments and collaborate on the development of next-generation…"
+    },
+    {
+      "title": "BT, Telefónica Germany and Vodafone Explore Quantum Computing with GSMA Foundry and QCentroid",
+      "link": "https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 10:50:24 +0000",
+      "published_ts": 1796899824,
+      "summary": "Insider Brief GSMA Foundry and QCentroid have launched a Quantum Computing Implementation Playbook and Discovery Sandbox to help mobile operators assess and test quantum computing applications in network operations. BT, Telefónica Germany and Vodafone are using the initiative to explore potential ap…"
+    },
     {
       "title": "NIR single-photon sources created at preselected locations mark a new step toward quantum communication",
       "link": "https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html",
@@ -34,92 +154,12 @@
       "summary": "In a recent Physical Review Letters (PRL) study, researchers showed theoretically that quantum information scrambling can be used to swap the collective states of two many-body systems."
     },
     {
-      "title": "QTREX Partners with AmTechs to Expand in Japan’s Quantum Market",
-      "link": "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 16:43:45 +0000",
-      "published_ts": 1796834625,
-      "summary": "Insider Brief QTREX has entered a commercial collaboration with Tokyo-based AmTechs Corporation to market and distribute its additively manufactured cryogenic interconnects in Japan. AmTechs will provide local engineering support and use its existing relationships with Japanese research institutions…"
-    },
-    {
-      "title": "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers",
-      "link": "https://thequantuminsider.com/2026/12/09/rhonexum-launches-first-commercial-product-bernina-sm-bb/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 16:35:41 +0000",
-      "published_ts": 1796834141,
-      "summary": "Insider Brief Rhonexum has introduced the Bernina Switch Matrix Baseband (SM-BB), its first commercial product, designed to multiplex quantum computer control lines inside cryogenic refrigerators. The cryo-CMOS switch matrix supports multiplexing ratios of 2, 4 and 16 and is designed to work across…"
-    },
-    {
-      "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
-      "link": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 15:24:22 +0000",
-      "published_ts": 1796829862,
-      "summary": "Insider Brief PsiQuantum and GlobalFoundries have extended and expanded their silicon photonics partnership by three years to advance manufacturing for utility-scale, fault-tolerant quantum computers. PsiQuantum expects its total investment in the programme to reach approximately $360 million by the…"
-    },
-    {
-      "title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
-      "link": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 14:14:13 +0000",
-      "published_ts": 1796825653,
-      "summary": "Insider Brief Researchers estimate that a fleet of future quantum computers could recover a Bitcoin private key in about 21 seconds, down from nearly five minutes in an earlier estimate. The study puts the chance of recovering a Bitcoin key before the next block at about 97%, up from 61%, assuming a…"
-    },
-    {
-      "title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed",
-      "link": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 13:02:37 +0000",
-      "published_ts": 1796821357,
-      "summary": "Insider Brief memQ has selected Infleqtion&#8216;s magneto-optical trap (MOT) technology as the initial qubit platform for its quantum networking interoperability and validation testbed. The Chicago-based testbed will combine Infleqtion&#8216;s neutral-atom hardware with memQ&#8216;s xQNA technology…"
-    },
-    {
-      "title": "Infleqtion Partners with Strathclyde Professor on Next-Generation Sqale System",
-      "link": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 12:16:20 +0000",
-      "published_ts": 1796818580,
-      "summary": "Insider Brief Infleqtion has partnered with University of Strathclyde professor Jonathan Pritchard to support development of its next-generation Sqale neutral-atom quantum computing platform. Pritchard will work with Infleqtion&#8216;s team on the system being developed under its £14 million Phase 1…"
-    },
-    {
-      "title": "Toobit Launches $5 Million Fund for Post-Quantum Security Research",
-      "link": "https://thequantuminsider.com/2026/12/09/toobit-5-million-post-quantum-security-research-fund/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 12:10:04 +0000",
-      "published_ts": 1796818204,
-      "summary": "Insider Brief Toobit has announced a $5 million post-quantum research fund and a dedicated research team to address quantum computing threats to cryptocurrency security. The fund will support independent developers, academic researchers and security firms working on open-source wallet tools, securit…"
-    },
-    {
-      "title": "Laser-Written Photon Sources Could Help Build Quantum Communication Chips",
-      "link": "https://thequantuminsider.com/2026/12/09/laser-written-photon-sources-could-help-build-quantum-communication-chips/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 12:03:16 +0000",
-      "published_ts": 1796817796,
-      "summary": "Insider Brief Researchers at Lithuania’s Center for Physical Sciences and Technology created near-infrared single-photon sources at predetermined locations in hexagonal boron nitride, a step toward integrating them into quantum communication devices. The team used ultrashort laser pulses to mark whe…"
-    },
-    {
-      "title": "Google Quantum Computer to be Installed at MIT’s New Quantum Systems Laboratory",
-      "link": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 11:50:06 +0000",
-      "published_ts": 1796817006,
-      "summary": "Insider Brief Google Quantum AI plans to install its first on-premises quantum computer at MIT, where it is expected to be available when the university’s Quantum Systems Laboratory opens in 2028. The shared facility will give MIT researchers, students and eligible outside collaborators access to sp…"
-    },
-    {
       "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
       "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
       "source": "MIT News — Quantum Computing",
       "published": "Wed, 09 Dec 2026 06:30:00 -0500",
       "published_ts": 1796815800,
       "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering."
-    },
-    {
-      "title": "Ethereum Foundation Enters ‘War Mode,’ Backs Q1 2027 Quantum Security Upgrade",
-      "link": "https://thequantuminsider.com/2026/12/09/ethereum-foundation-enters-war-mode-backs-q1-2027-quantum-security-upgrade/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 09 Dec 2026 09:31:58 +0000",
-      "published_ts": 1796808718,
-      "summary": "Insider Brief The Ethereum Foundation made defenses against quantum and AI-related cryptographic threats its top priority and backed a first-quarter 2027 network upgrade. The proposed Hegotá upgrade would let users adopt quantum-resistant digital signatures without automatically migrating existing a…"
     },
     {
       "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
@@ -184,46 +224,6 @@
       "published": "Mon, 07 Dec 2026 05:00:08 EST",
       "published_ts": 1796637608,
       "summary": "How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a different set of rules, not of classical physics, but of quantum mechanics. Where exactly is the line between the two? And at what point is an object more quant…"
-    },
-    {
-      "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
-      "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 04 Dec 2026 14:00:11 EST",
-      "published_ts": 1796410811,
-      "summary": "Griffith University researchers have demonstrated a new way to boost quantum communication signals that could help overcome one of the biggest barriers to future quantum networks: signal loss over long distances."
-    },
-    {
-      "title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
-      "link": "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 04 Dec 2026 09:20:09 EST",
-      "published_ts": 1796394009,
-      "summary": "Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as \"spooky action at a distance\" by Albert Einstein. Measuring one particle reveals information about the other, no mat…"
-    },
-    {
-      "title": "Researchers engineer giant atom that reshapes how light and matter interact",
-      "link": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 03 Dec 2026 16:30:02 EST",
-      "published_ts": 1796333402,
-      "summary": "Researchers at EPFL have demonstrated the first \"giant atom\" in a controlled light environment, opening new possibilities for quantum simulation, quantum communication and the study of complex light-matter interactions."
-    },
-    {
-      "title": "Quantum light technique reveals how a molecule's surroundings affect its behavior",
-      "link": "https://phys.org/news/2026-12-quantum-technique-reveals-molecule-affect.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 01 Dec 2026 17:00:06 EST",
-      "published_ts": 1796162406,
-      "summary": "Whether they're part of a material, a chemical reaction or a biological system, molecules are constantly interacting with their surroundings. Those interactions can change how molecules behave, sometimes on timescales so short that scientists measure them in femtoseconds, or quadrillionths of a seco…"
-    },
-    {
-      "title": "Wireless communications technique improves quantum error correction in simulations",
-      "link": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 01 Dec 2026 14:40:07 EST",
-      "published_ts": 1796154007,
-      "summary": "The qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumulate and derail a calculation."
     },
     {
       "title": "New study improves error correction in quantum systems",
