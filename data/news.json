@@ -1,6 +1,62 @@
 {
-  "generated_ts": 1796939571,
+  "generated_ts": 1796995378,
   "items": [
+    {
+      "title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+      "link": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+      "published_ts": 1796990716,
+      "summary": "Insider Brief SEALSQ expects FY2026 revenue of at least $28.5 million, representing 56% growth over its audited FY2025 revenue of $18.3 million. The company forecasts FY2027 revenue of $45 million to $55 million, with a target of $50 million, excluding any contribution from potential acquisitions. G…"
+    },
+    {
+      "title": "QuiX Quantum Selected for EuroHPC Quantum Grand Challenge",
+      "link": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 11:52:47 +0000",
+      "published_ts": 1796989967,
+      "summary": "Insider Brief QuiX Quantum has been selected for Phase 1 of the EuroHPC Joint Undertaking&#8217;s Quantum Grand Challenge, which aims to assess and support European quantum companies moving towards industrial-scale systems. The Dutch photonic quantum computing company will use the programme to asses…"
+    },
+    {
+      "title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+      "link": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+      "published_ts": 1796987915,
+      "summary": "Insider Brief IonQ and Honeywell Aerospace have signed a new memorandum of understanding (MoU) to advance quantum navigation technology for aircraft operating in GPS-denied environments. The collaboration builds on earlier work involving quantum inertial sensing, including a flight test aboard Honey…"
+    },
+    {
+      "title": "Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training",
+      "link": "https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 11:11:31 +0000",
+      "published_ts": 1796987491,
+      "summary": "Insider Brief Google.org is providing $3 million over two years to support Illinois&#8217; Quantum Built in Illinois Talent (QBIT) initiative, which aims to reach more than 18,800 students, educators and workers. The statewide programme will expand education, technical training, career development a…"
+    },
+    {
+      "title": "NSF Launches $33 Million Quantum+X Research Challenge",
+      "link": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+      "published_ts": 1796986436,
+      "summary": "Insider Brief The U.S. National Science Foundation (NSF) has launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to develop quantum algorithms and applications for practical use. The competition will focus on energy, biotechnology, and financial services and p…"
+    },
+    {
+      "title": "That’s Hot (And Mobile): Magnetic Dopants Help Hot Electrons Travel Farther in Quantum Dot Solids",
+      "link": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 09:09:49 +0000",
+      "published_ts": 1796980189,
+      "summary": "Insider Brief Los Alamos National Laboratory researchers used manganese-doped quantum dots to transport high-energy electrons up to about 0.15 millimeters at room temperature. Magnetic interactions with manganese ions repeatedly re-energized partially cooled electrons, keeping some highly mobile for…"
+    },
+    {
+      "title": "The surface qubit: New quantum sensor gets closer to its targets",
+      "link": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 10 Dec 2026 17:30:01 EST",
+      "published_ts": 1796941801,
+      "summary": "Quantum sensors can detect tiny magnetic fields, individual molecules and the spins of atoms and electrons. To work best, though, they need to get close to what they're measuring, and most of today's sensors are stuck inside the crystals that make them work."
+    },
     {
       "title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
       "link": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
@@ -50,28 +106,12 @@
       "summary": "Insider Brief IBM projects nearly $5 billion in annual quantum business by 2030 and says quantum could generate $30 billion in annual revenue within a decade. IBM plans to invest more than $10 billion in quantum computing over five years and says about 350 organizations already run workloads on its…"
     },
     {
-      "title": "How Quantum Companies Can Tap Europe’s Latest Round of Tech Financing",
-      "link": "https://thequantuminsider.com/2026/12/10/how-quantum-companies-can-tap-europes-latest-round-of-tech-financing/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 14:31:28 +0000",
-      "published_ts": 1796913088,
-      "summary": "Insider Brief European quantum companies can seek equity or venture debt through financing routes backed by the European Investment Bank Group to help technology companies expand. The EQT-managed Scaleup Europe Fund typically invests €30 million to €300 million per company and is co-leading a Series…"
-    },
-    {
       "title": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
       "link": "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html",
       "source": "Phys.org — Quantum Physics",
       "published": "Thu, 10 Dec 2026 09:00:06 EST",
       "published_ts": 1796911206,
       "summary": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions."
-    },
-    {
-      "title": "EIB Group Approves Up to €300 Million for Scaleup Europe Fund",
-      "link": "https://thequantuminsider.com/2026/12/10/eib-group-approves-up-to-e300-million-for-scaleup-europe-fund/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 13:57:16 +0000",
-      "published_ts": 1796911036,
-      "summary": "Insider Brief The European Investment Bank Group approved financing to help European technology companies expand, alongside investments in infrastructure and development projects in Europe and abroad. The group approved an investment in a European fund focused on semiconductors, photonics and advanc…"
     },
     {
       "title": "Integrated quantum memory crosses the 90% efficiency benchmark",
@@ -82,44 +122,12 @@
       "summary": "Quantum technologies are systems that can process, store, gather or share information by leveraging quantum mechanical effects. Quantum computers and networks of connected quantum devices would greatly benefit from efficient quantum memories, systems that can reliably store quantum information and r…"
     },
     {
-      "title": "Universal Quantum Joins Japan’s Advanced Packaging Project",
-      "link": "https://thequantuminsider.com/2026/12/10/universal-quantum-japan-advanced-packaging-project/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 13:00:00 +0000",
-      "published_ts": 1796907600,
-      "summary": "Insider Brief Universal Quantum has joined a Japan-backed Advanced Packaging Project with Kyocera Corporation and AIST&#8217;s G-QuAT to address engineering challenges in scaling quantum computing systems. Universal Quantum will provide quantum processing units (QPUs), while the project focuses on d…"
-    },
-    {
-      "title": "Phantom Photonics Develops Quantum Sensors for Underwater Detection",
-      "link": "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 11:25:27 +0000",
-      "published_ts": 1796901927,
-      "summary": "Insider Brief Ontario-based Phantom Photonics is developing quantum-enhanced photonic sensors designed to detect objects in challenging environments, with an initial focus on underwater imaging. The company&#8217;s sensors use light detection technology to create 3D maps and detect weak signals, wit…"
-    },
-    {
       "title": "Atomic clocks in space could detect gravitational waves that current observatories miss",
       "link": "https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html",
       "source": "Phys.org — Quantum Physics",
       "published": "Thu, 10 Dec 2026 06:00:01 EST",
       "published_ts": 1796900401,
       "summary": "Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places."
-    },
-    {
-      "title": "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements",
-      "link": "https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 10:56:33 +0000",
-      "published_ts": 1796900193,
-      "summary": "Insider Brief SEALSQ has entered long-term purchase, licensing and development agreements with Texas Instruments through its wholly owned subsidiary, SEALSQ France SAS. Under the agreements, SEALSQ will license its technology to Texas Instruments and collaborate on the development of next-generation…"
-    },
-    {
-      "title": "BT, Telefónica Germany and Vodafone Explore Quantum Computing with GSMA Foundry and QCentroid",
-      "link": "https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 10:50:24 +0000",
-      "published_ts": 1796899824,
-      "summary": "Insider Brief GSMA Foundry and QCentroid have launched a Quantum Computing Implementation Playbook and Discovery Sandbox to help mobile operators assess and test quantum computing applications in network operations. BT, Telefónica Germany and Vodafone are using the initiative to explore potential ap…"
     },
     {
       "title": "NIR single-photon sources created at preselected locations mark a new step toward quantum communication",
@@ -216,14 +224,6 @@
       "published": "Mon, 07 Dec 2026 06:00:01 EST",
       "published_ts": 1796641201,
       "summary": "First described by Canadian physicist William Unruh in 1976, the Unruh effect is a fascinating prediction that comes from applying the theory of relativity to quantum mechanics. In its standard form, it predicts that a detector accelerating through empty space should sense its surroundings as a warm…"
-    },
-    {
-      "title": "Physicists 'squeeze' the largest object yet into a near-quantum state",
-      "link": "https://phys.org/news/2026-12-physicists-largest-quantum-state.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 07 Dec 2026 05:00:08 EST",
-      "published_ts": 1796637608,
-      "summary": "How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a different set of rules, not of classical physics, but of quantum mechanics. Where exactly is the line between the two? And at what point is an object more quant…"
     },
     {
       "title": "New study improves error correction in quantum systems",
