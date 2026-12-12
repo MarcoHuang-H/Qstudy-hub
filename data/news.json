@@ -1,6 +1,46 @@
 {
-  "generated_ts": 1796995378,
+  "generated_ts": 1797066352,
   "items": [
+    {
+      "title": "Chaotic quantum systems could make the most precise stopwatches",
+      "link": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Fri, 11 Dec 2026 15:20:06 EST",
+      "published_ts": 1797020406,
+      "summary": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one part—a hallmark of quantum chaos. Even so, a small part of…"
+    },
+    {
+      "title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
+      "link": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 19:30:52 +0000",
+      "published_ts": 1797017452,
+      "summary": "Insider Brief Alice &#38; Bob has been selected to join Phase 2 of PROQCIMA, France&#8217;s national programme to develop a sovereign fault-tolerant quantum computer. The company is one of three candidates advancing to the programme&#8217;s competition phase, which will focus on experimental quantum…"
+    },
+    {
+      "title": "Infleqtion Founder Dana Anderson Elected to National Academy of Inventors",
+      "link": "https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 15:04:32 +0000",
+      "published_ts": 1797001472,
+      "summary": "Insider Brief The National Academy of Inventors has elected Infleqtion founder and chief science officer Dr. Dana Anderson to its 2026 Class of Fellows. Anderson was recognised for patented inventions, including a compact chamber design for trapping and controlling ultracold atoms that helped move t…"
+    },
+    {
+      "title": "Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine",
+      "link": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 12:59:35 +0000",
+      "published_ts": 1796993975,
+      "summary": "Insider Brief IonQ researchers estimate that 19 linked trapped-ion processors could complete certain quantum simulations as quickly as a single processor using the same underlying design. The modeled system had 418 logical qubits and matched the single processor’s speed at about 2,100 entangled pair…"
+    },
+    {
+      "title": "EigenOrbit Researchers Develop Tunable Measurement Protocol for Quantum Reservoir Computing",
+      "link": "https://thequantuminsider.com/2026/12/11/eigenorbit-tunable-measurement-protocol-quantum-reservoir-computing/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 12:51:03 +0000",
+      "published_ts": 1796993463,
+      "summary": "Insider Brief EigenOrbit researchers have introduced a tunable measurement protocol for online quantum reservoir computing that adjusts measurement back-action to improve how quantum reservoirs retain information. In simulations, the tilted-reset protocol at φ = π/2 achieved a short-term memory capa…"
+    },
     {
       "title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
       "link": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
@@ -72,38 +112,6 @@
       "published": "Thu, 10 Dec 2026 13:20:01 EST",
       "published_ts": 1796926801,
       "summary": "Quantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a superposition of exponen…"
-    },
-    {
-      "title": "Classiq and ParityQC Complete First Phase of EUREKA Project on Connectivity-Aware Compilation",
-      "link": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 17:10:42 +0000",
-      "published_ts": 1796922642,
-      "summary": "Insider Brief Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC&#8216;s connectivity-aware quantum Fourier transform (Twine QFT) within Classiq&#8216;s synthesis engine. In an eight-qubit benchmark on a 3 × 3 grid with nearest-neighbour connectivity, the a…"
-    },
-    {
-      "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
-      "link": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 17:04:17 +0000",
-      "published_ts": 1796922257,
-      "summary": "Insider Brief Infleqtion and JPMorganChase used Infleqtion&#8216;s Sqale quantum computer to test whether 30 logical qubits could help group simulated home loans into mortgage pools that meet specified requirements. The experiment used nine simulated loans and three pools, with the best valid result…"
-    },
-    {
-      "title": "New Protocol ‘Purifies’ Qubits to Preserve Fragile States",
-      "link": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 15:58:34 +0000",
-      "published_ts": 1796918314,
-      "summary": "Insider Brief MIT researchers developed a protocol called quantum purity amplification that reduces noise in qubits without requiring detailed knowledge of the noise or the quantum state. The protocol combines multiple noisy copies of the same quantum state to produce a cleaner state that can be use…"
-    },
-    {
-      "title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
-      "link": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 10 Dec 2026 15:46:34 +0000",
-      "published_ts": 1796917594,
-      "summary": "Insider Brief IBM projects nearly $5 billion in annual quantum business by 2030 and says quantum could generate $30 billion in annual revenue within a decade. IBM plans to invest more than $10 billion in quantum computing over five years and says about 350 organizations already run workloads on its…"
     },
     {
       "title": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
@@ -216,14 +224,6 @@
       "published": "Mon, 07 Dec 2026 16:25:00 -0500",
       "published_ts": 1796678700,
       "summary": "Three START.nano startups awarded nanoBucks — funds that can be used at MIT.nano’s facilities — supported by Stata Capital Partners, a venture fund founded by Ray Stata ’57, SM ’58."
-    },
-    {
-      "title": "Trapped-ion detector mimics the time-like Unruh effect",
-      "link": "https://phys.org/news/2026-12-ion-detector-mimics-unruh-effect.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 07 Dec 2026 06:00:01 EST",
-      "published_ts": 1796641201,
-      "summary": "First described by Canadian physicist William Unruh in 1976, the Unruh effect is a fascinating prediction that comes from applying the theory of relativity to quantum mechanics. In its standard form, it predicts that a detector accelerating through empty space should sense its surroundings as a warm…"
     },
     {
       "title": "New study improves error correction in quantum systems",
