@@ -1,6 +1,166 @@
 {
-  "generated_ts": 1797194922,
+  "generated_ts": 1797250078,
   "items": [
+    {
+      "title": "UAE Cyber Security Council Partners with QuantumGate and CPX on PQC Migration",
+      "link": "https://thequantuminsider.com/2026/12/14/uae-cyber-security-council-quantumgate-cpx-pqc-migration/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 11:15:03 +0000",
+      "published_ts": 1797246903,
+      "summary": "Insider Brief The UAE Cyber Security Council, QuantumGate and CPX have announced a strategic collaboration to support the country&#8217;s transition to post-quantum cryptography across government and critical sectors. QuantumGate will provide cryptographic discovery, migration governance and quantum…"
+    },
+    {
+      "title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon",
+      "link": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 11:09:57 +0000",
+      "published_ts": 1797246597,
+      "summary": "Insider Brief BT has deployed what it describes as the UK&#8217;s first intercity quantum-safe connection on its fixed network, covering a 510-kilometre fibre route between Manchester and Croydon. The connection uses Ciena&#8216;s Waveserver platform, combining Layer 1 encryption with the NIST-stand…"
+    },
+    {
+      "title": "DWF Labs Makes $2.5 Million Investment in QMS Network",
+      "link": "https://thequantuminsider.com/2026/12/14/dwf-labs-makes-2-5-million-investment-in-qms-network/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 11:05:00 +0000",
+      "published_ts": 1797246300,
+      "summary": "Insider Brief DWF Labs invested $2.5 million in QMS Network, a blockchain developer testing hybrid post-quantum security, as part of a broader effort to prepare the cryptocurrency industry for quantum threats. QMS combines NIST-standardized post-quantum and conventional digital signatures to finaliz…"
+    },
+    {
+      "title": "Quobly Selected for Phase 2 of France’s PROQCIMA Programme",
+      "link": "https://thequantuminsider.com/2026/12/14/quobly-selected-phase-2-france-proqcima/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 10:12:14 +0000",
+      "published_ts": 1797243134,
+      "summary": "Insider Brief Quobly has completed Phase 1 of France&#8217;s PROQCIMA programme and secured selection for Phase 2, advancing its silicon spin-qubit technology. During Phase 1, the company demonstrated initialization and readout, single- and two-qubit gates, and a non-Clifford gate across three quant…"
+    },
+    {
+      "title": "U.S. Restricts Exports of Critical Quantum Computing Technologies",
+      "link": "https://thequantuminsider.com/2026/12/14/u-s-restricts-exports-of-critical-quantum-computing-technologies/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 08:11:22 +0000",
+      "published_ts": 1797235882,
+      "summary": "Insider Brief The U.S. Department of Commerce is imposing worldwide export licensing requirements on several technologies used to develop advanced quantum computers and semiconductors. The restrictions cover large-scale helium refrigeration systems, specialized chip design software, ultra-stable opt…"
+    },
+    {
+      "title": "Walking the Hypercube: Unbiased Quantum Partition Functions Without the Matrix",
+      "link": "https://arxiv.org/abs/2612.17359",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17359v1 Announce Type: new  Abstract: Computing the partition function $Z = \\mathrm{tr}(e^{-\\beta H})$ of a quantum spin Hamiltonian $H$ on $n$ sites is a fundamental problem in statistical physics and quantum chemistry. However exact evaluation requires $O(8^n)$ time and $O(4^n)$ memory…"
+    },
+    {
+      "title": "BuresTomFlow: Bures-Geometric Flow Matching for Posterior Quantum Tomography",
+      "link": "https://arxiv.org/abs/2612.17362",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17362v1 Announce Type: new  Abstract: Finite-shot quantum tomography often leaves a posterior over many density matrices compatible with the same measurement record, but fast reconstruction methods collapse this uncertainty to a single state. We frame this setting as amortized posterior s…"
+    },
+    {
+      "title": "Pairing Quantum Algorithms with Hardware Platforms for Nonlinear Rotating Machinery",
+      "link": "https://arxiv.org/abs/2612.17406",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17406v1 Announce Type: new  Abstract: In classical physics and engineering, structural dynamics in particular, nonlinear differential equations tend to govern a wide range of problems that typically require highperformance state of the art computing platforms. With the classical computing…"
+    },
+    {
+      "title": "Quantum Locally Repairable Codes from Bicycle Codes",
+      "link": "https://arxiv.org/abs/2612.17450",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17450v1 Announce Type: new  Abstract: In this paper, we study quantum locally repairable codes (qLRCs), in which any single erased qudit can be recovered from only a few others. qLRCs are a candidate primitive for large-scale quantum data storage. Known qLRC constructions are algebraic (e…"
+    },
+    {
+      "title": "A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks",
+      "link": "https://arxiv.org/abs/2612.17457",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17457v1 Announce Type: new  Abstract: Ising machines and quantum annealers solve combinatorial optimization problems by searching for low-energy spin configurations. Recent work has shown that Ising energy minimization can itself serve as a trainable supervised model. We turn this model i…"
+    },
+    {
+      "title": "Investigation of Short- and Long-Term Memory Distribution in Optically Driven Non-Markovian Quantum Reservoirs",
+      "link": "https://arxiv.org/abs/2612.17507",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17507v1 Announce Type: new  Abstract: Memory of past inputs is a central resource in quantum reservoir computing (QRC). Here, we investigate how delayed optical residual feedback shapes the temporal distribution of linear memory in an optically driven quantum reservoir. The system is an i…"
+    },
+    {
+      "title": "Memory Performance of an Open Quantum System for Single-Time and Two-Time Machine Learning Tasks",
+      "link": "https://arxiv.org/abs/2612.17508",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17508v1 Announce Type: new  Abstract: Quantum reservoir computing (QRC) is a recurrent machine-learning framework in which a fixed quantum dynamical system maps an input sequence into a temporal feature representation that a trained readout uses to perform a task. We investigate how an op…"
+    },
+    {
+      "title": "Quantum Speed Limits for Weak Values",
+      "link": "https://arxiv.org/abs/2612.17531",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17531v1 Announce Type: new  Abstract: Quantum speed limits set the maximum rate of change of the expectation value of an observable obtained from strong measurements. A weak measurement followed by post-selection instead probes the weak value of an observable, which depends jointly on the…"
+    },
+    {
+      "title": "Symmetry protection and nonreciprocity in qubit dimers with strong spatiotemporal modulation",
+      "link": "https://arxiv.org/abs/2612.17545",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17545v1 Announce Type: new  Abstract: Spatiotemporally modulated (SPTM) chains and dimers of harmonic oscillators are known to generate nonreciprocity and effective non-Hermitian physics on chip without the use of magnets, and have been used to implement directional on-chip signal process…"
+    },
+    {
+      "title": "Exact Robustness of Transformation Contextuality in Multiqubit Pauli Scenarios",
+      "link": "https://arxiv.org/abs/2612.17546",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17546v1 Announce Type: new  Abstract: We determine the exact robustness of transformation contextuality in a family of $n$-qubit prepare--transform--measure experiments with Pauli preparations, binary Pauli measurements,and four transformations generated by a fixed nonidentity Pauli opera…"
+    },
+    {
+      "title": "Quantum Differential Equation Learning with Applications to Neural ODEs",
+      "link": "https://arxiv.org/abs/2612.17573",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17573v1 Announce Type: new  Abstract: We present efficient quantum algorithms for learning the parameters of an unknown differential equation from input-output data generated by a dynamical system. Our algorithms estimate the Pauli coefficients of the underlying generator for unitary, gen…"
+    },
+    {
+      "title": "Non-Markovian two-photon emission and bound-states in structured baths",
+      "link": "https://arxiv.org/abs/2612.17602",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17602v1 Announce Type: new  Abstract: Two-photon spontaneous emission, in which an excited emitter decays by emitting a photon pair through intermediate virtual states, is a nonlinear process of fundamental and technological interest. However, its higher-order nature makes it hard to obse…"
+    },
+    {
+      "title": "Optimal Error Trade-offs for Jointly Measuring Sharp Binary Observables",
+      "link": "https://arxiv.org/abs/2612.17628",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17628v1 Announce Type: new  Abstract: We study joint approximations to incompatible sharp binary observables in finite dimensions. Each marginal error is a squared statistical distance. We compare errors maximized separately over input states with the error vectors of all states maximizin…"
+    },
+    {
+      "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
+      "link": "https://arxiv.org/abs/2612.17631",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17631v1 Announce Type: new  Abstract: Real-time surface-code quantum error correction requires accurate decoders that operate within the resource and timing constraints of classical hardware. There may be scaling advantages to running decoding algorithms on edge hardware, with the possibi…"
+    },
+    {
+      "title": "Connecting Nonstabilizerness to Problem Hardness in the Quantum Approximate Optimization Algorithm",
+      "link": "https://arxiv.org/abs/2612.17633",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797224400,
+      "summary": "arXiv:2612.17633v1 Announce Type: new  Abstract: The quantum approximate optimization algorithm (QAOA) is a leading approach to solving optimization problems on near-term devices. However, its applicability to large-scale problems depends on the scaling of quantum resource requirements. Here, we exp…"
+    },
     {
       "title": "Chaotic quantum systems could make the most precise stopwatches",
       "link": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
@@ -48,46 +208,6 @@
       "published": "Fri, 11 Dec 2026 12:05:16 +0000",
       "published_ts": 1796990716,
       "summary": "Insider Brief SEALSQ expects FY2026 revenue of at least $28.5 million, representing 56% growth over its audited FY2025 revenue of $18.3 million. The company forecasts FY2027 revenue of $45 million to $55 million, with a target of $50 million, excluding any contribution from potential acquisitions. G…"
-    },
-    {
-      "title": "QuiX Quantum Selected for EuroHPC Quantum Grand Challenge",
-      "link": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 11 Dec 2026 11:52:47 +0000",
-      "published_ts": 1796989967,
-      "summary": "Insider Brief QuiX Quantum has been selected for Phase 1 of the EuroHPC Joint Undertaking&#8217;s Quantum Grand Challenge, which aims to assess and support European quantum companies moving towards industrial-scale systems. The Dutch photonic quantum computing company will use the programme to asses…"
-    },
-    {
-      "title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
-      "link": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 11 Dec 2026 11:18:35 +0000",
-      "published_ts": 1796987915,
-      "summary": "Insider Brief IonQ and Honeywell Aerospace have signed a new memorandum of understanding (MoU) to advance quantum navigation technology for aircraft operating in GPS-denied environments. The collaboration builds on earlier work involving quantum inertial sensing, including a flight test aboard Honey…"
-    },
-    {
-      "title": "Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training",
-      "link": "https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 11 Dec 2026 11:11:31 +0000",
-      "published_ts": 1796987491,
-      "summary": "Insider Brief Google.org is providing $3 million over two years to support Illinois&#8217; Quantum Built in Illinois Talent (QBIT) initiative, which aims to reach more than 18,800 students, educators and workers. The statewide programme will expand education, technical training, career development a…"
-    },
-    {
-      "title": "NSF Launches $33 Million Quantum+X Research Challenge",
-      "link": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 11 Dec 2026 10:53:56 +0000",
-      "published_ts": 1796986436,
-      "summary": "Insider Brief The U.S. National Science Foundation (NSF) has launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to develop quantum algorithms and applications for practical use. The competition will focus on energy, biotechnology, and financial services and p…"
-    },
-    {
-      "title": "That’s Hot (And Mobile): Magnetic Dopants Help Hot Electrons Travel Farther in Quantum Dot Solids",
-      "link": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 11 Dec 2026 09:09:49 +0000",
-      "published_ts": 1796980189,
-      "summary": "Insider Brief Los Alamos National Laboratory researchers used manganese-doped quantum dots to transport high-energy electrons up to about 0.15 millimeters at room temperature. Magnetic interactions with manganese ions repeatedly re-energized partially cooled electrons, keeping some highly mobile for…"
     },
     {
       "title": "The surface qubit: New quantum sensor gets closer to its targets",
