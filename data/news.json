@@ -1,6 +1,62 @@
 {
-  "generated_ts": 1797341939,
+  "generated_ts": 1797409177,
   "items": [
+    {
+      "title": "X-ray method reveals hidden defects in qubits",
+      "link": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Tue, 15 Dec 2026 17:00:06 EST",
+      "published_ts": 1797372006,
+      "summary": "Quantum computers promise big advances, but their performance depends on their smallest, most fragile components—qubits. In a study published in Physical Review Applied, a team led by the U.S. Department of Energy's (DOE) SLAC National Accelerator Laboratory demonstrated a new method to investigate…"
+    },
+    {
+      "title": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
+      "link": "https://thequantuminsider.com/2026/12/15/btq-technologies-closes-us30-million-share-offering/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 18:48:51 +0000",
+      "published_ts": 1797360531,
+      "summary": "Insider Brief BTQ Technologies has closed a US$30 million registered direct offering with institutional investors. The offering includes 15,748,031 common shares and warrants to purchase up to an additional 15,748,031 shares. BTQ plans to use the proceeds for product development, commercialisation,…"
+    },
+    {
+      "title": "Atom Computing Opens Toronto Office for Photonics Research",
+      "link": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 18:19:36 +0000",
+      "published_ts": 1797358776,
+      "summary": "Insider Brief Atom Computing will open a new office in Toronto, Canada, focused on developing photonics and optical technologies for its neutral-atom quantum computers. The new team will work on optical systems designed to support precise qubit control, hardware reliability and the development of ut…"
+    },
+    {
+      "title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+      "link": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 18:14:37 +0000",
+      "published_ts": 1797358477,
+      "summary": "Insider Brief North Carolina has named quantum a priority technology through 2030, and its universities are building new machines and lab space. Research Triangle Park is being discussed as a possible home for a Southeast quantum campus, though no site has been announced. The state’s own assessment…"
+    },
+    {
+      "title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
+      "link": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 18:09:23 +0000",
+      "published_ts": 1797358163,
+      "summary": "Insider Brief Zapata Quantum has launched the Q-Day Clock, a tool that estimates when quantum computers could become capable of breaking current cryptographic standards. Built on the company&#8217;s Quantum Pilot platform, the tool updates quantum resource estimates and timelines using advances in a…"
+    },
+    {
+      "title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+      "link": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 14:01:11 +0000",
+      "published_ts": 1797343271,
+      "summary": "Insider Brief RedStone and Securitize announced what they describe as the first delivery of oracle data secured by post-quantum digital signatures on the Ethereum testnet. The new data feeds use ML-DSA, a NIST-standardized quantum-resistant signature algorithm, to authenticate net asset valuations f…"
+    },
+    {
+      "title": "Quantinuum Invests $40 Million in Monarch Quantum",
+      "link": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 13:26:14 +0000",
+      "published_ts": 1797341174,
+      "summary": "Insider Brief Monarch Quantum has secured $40 million in convertible note financing from Quantinuum, with an option for an additional $20 million to support its growth. The financing brings Monarch Quantum&#8216;s total growth capital to $95 million, potentially reaching $115 million, and expands it…"
+    },
     {
       "title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
       "link": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
@@ -34,60 +90,12 @@
       "summary": "Insider Brief IQM Quantum Computers has been selected to lead the FabriQ consortium under Phase 1 of the UK Government’s ProQure programme, with a contract worth approximately GBP 14 million. The consortium will develop a programmable 150-qubit superconducting quantum computing testbed at EPCC for i…"
     },
     {
-      "title": "QMill Joins UK Quantum Computing Consortium FabriQ",
-      "link": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 08:42:23 +0000",
-      "published_ts": 1797324143,
-      "summary": "Insider Brief Finnish quantum software company QMill has established a UK subsidiary and joined the FabriQ consortium, supported by the UK Government&#8217;s ProQure programme. QMill will contribute applications in quantum-safe cryptography and industrial optimisation to a consortium developing a 15…"
-    },
-    {
-      "title": "RhymeQ Joins QuEra Quantum Alliance",
-      "link": "https://thequantuminsider.com/2026/12/15/rhymeq-joins-quera-quantum-alliance/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 08:30:33 +0000",
-      "published_ts": 1797323433,
-      "summary": "Insider Brief RhymeQ has joined the QuEra Quantum Alliance to help organisations prepare software workflows for QuEra’s neutral-atom quantum computers. RhymeQ will bring its Rhyme abstraction layer to the partnership, allowing domain experts such as chemists and materials scientists to program quant…"
-    },
-    {
-      "title": "Maybell Quantum Partners with SDT to Expand in Asia",
-      "link": "https://thequantuminsider.com/2026/12/15/maybell-quantum-sdt-asia-partnership/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 08:28:26 +0000",
-      "published_ts": 1797323306,
-      "summary": "Insider Brief Maybell Quantum has appointed South Korea’s SDT as its exclusive distributor in the country and a distribution partner across selected Asian markets. SDT will distribute Maybell’s Fridge+ dilution refrigerators, provide local installation and support, and integrate the systems into qua…"
-    },
-    {
-      "title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
-      "link": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 07:36:45 +0000",
-      "published_ts": 1797320205,
-      "summary": "Insider Brief Microsoft has been selected as the foundational software provider for the New Mexico Quantum Applications Center, scheduled to open in Albuquerque by May 2027. Lobo Catalyst, a University of New Mexico-affiliated nonprofit, will seek a hardware partner to deliver a 50-logical-qubit qua…"
-    },
-    {
-      "title": "Quantum Computing Companies in 2026: Mapping the Global Quantum Landscape",
-      "link": "https://thequantuminsider.com/2026/12/15/top-quantum-computing-companies/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 04:17:08 +0000",
-      "published_ts": 1797308228,
-      "summary": "Insider Brief The article profiles 85 companies working across quantum computing hardware, software, components and security products. It covers Big Tech, publicly traded companies, private companies and scale-ups using a range of quantum computing technologies. Each profile outlines the company&#82…"
-    },
-    {
       "title": "New experiment challenges 125-year-old theory of how light reflects off metals",
       "link": "https://phys.org/news/2026-12-year-theory-metals.html",
       "source": "Phys.org — Quantum Physics",
       "published": "Mon, 14 Dec 2026 13:40:10 EST",
       "published_ts": 1797273610,
       "summary": "An experiment conducted by physicist Umar Mohideen at UC Riverside and colleagues shows that a 125-year-old foundational formula used to predict how light reflects off metallic surfaces fails under specific conditions. The findings, published in Physical Review A, offer a long-awaited explanation fo…"
-    },
-    {
-      "title": "QuamCore Secures $34 Million in Series A-1 Funding",
-      "link": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 14 Dec 2026 16:02:34 +0000",
-      "published_ts": 1797264154,
-      "summary": "Insider Brief Israeli quantum computing company QuamCore has raised $34 million in a Series A-1 round led by Aleph, bringing its total reported funding to $69 million. The company is developing a compact superconducting quantum computer, with a 128-qubit system targeted for demonstration by the end…"
     },
     {
       "title": "Chaotic quantum systems could make the most precise stopwatches",
@@ -208,14 +216,6 @@
       "published": "Tue, 08 Dec 2026 14:40:10 EST",
       "published_ts": 1796758810,
       "summary": "Imagine 100 people playing the telephone game. The first person whispers the message \"quantum superposition state\" into the second person's ear. Whatever reaches the last person will have very little to do with the original words."
-    },
-    {
-      "title": "Quantum correlations help qubit clocks to correct their own ticks",
-      "link": "https://phys.org/news/2026-12-quantum-qubit-clocks.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 08 Dec 2026 14:10:02 EST",
-      "published_ts": 1796757002,
-      "summary": "Atomic and optical clocks are the most stable timekeepers ever built, keeping steady time by locking an oscillating signal to a precisely defined energy jump inside atoms. When these clocks are read out at very short timescales, however, the process of detecting each individual tick introduces noise…"
     },
     {
       "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
