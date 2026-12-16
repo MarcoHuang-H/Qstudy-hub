@@ -1,6 +1,102 @@
 {
-  "generated_ts": 1797409177,
+  "generated_ts": 1797453775,
   "items": [
+    {
+      "title": "Scientists clear up the twisted history of corkscrew light",
+      "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Wed, 16 Dec 2026 14:20:08 EST",
+      "published_ts": 1797448808,
+      "summary": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics."
+    },
+    {
+      "title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
+      "link": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 17:27:21 +0000",
+      "published_ts": 1797442041,
+      "summary": "Insider Brief Mesa Quantum has received a $2.1 million Direct-to-Phase-II SBIR award from the Office of the Under Secretary of War for Research &#38; Engineering to develop quantum-optimised VCSELs. The 30-month programme will cover the design, fabrication, testing and qualification of application-s…"
+    },
+    {
+      "title": "BTQ and DAOU DATA Sign Term Sheet for MIMIQ Distribution in South Korea",
+      "link": "https://thequantuminsider.com/2026/12/16/btq-daou-data-term-sheet-mimiq-distribution-south-korea/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:33:28 +0000",
+      "published_ts": 1797428008,
+      "summary": "Insider Brief BTQ Technologies has signed a binding term sheet with South Korea&#8217;s DAOU DATA for exclusive distribution of its MIMIQ quantum emulation platform and a proposed joint venture in Seoul. The agreement includes minimum financial commitments to BTQ totalling US$8.5 million across the…"
+    },
+    {
+      "title": "SEALSQ Agrees to $150 Million Registered Direct Offering",
+      "link": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:26:02 +0000",
+      "published_ts": 1797427562,
+      "summary": "Insider Brief SEALSQ has entered into an agreement with institutional investors for a $150 million registered direct offering of ordinary shares or pre-funded warrants. The offering covers 50 million securities at $3 per share, while existing Class D Warrants will have their exercise price reduced f…"
+    },
+    {
+      "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+      "link": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:19:28 +0000",
+      "published_ts": 1797427168,
+      "summary": "Insider Brief Xanadu has released PennyLane 2.0 in open beta, adding updated tools for quantum resource estimation, compilation and the development of fault-tolerant quantum programs. The company says PennyLane 2.0 can compile substantially larger quantum programs in approximately three minutes on a…"
+    },
+    {
+      "title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+      "link": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+      "published_ts": 1797426847,
+      "summary": "Insider Brief QuantumCT has purchased a D-Wave gate-model quantum computer for $15 million, becoming the company&#8217;s first customer for its gate-model systems. D-Wave has completed its first 17-qubit gate-model system, which is now operational and undergoing benchmarking of error-detected and er…"
+    },
+    {
+      "title": "SemiQon Secures Exclusive Rights to VTT’s Chip-Scale Cooling Technology",
+      "link": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:07:08 +0000",
+      "published_ts": 1797426428,
+      "summary": "Insider Brief SemiQon has secured exclusive commercialisation rights to VTT&#8217;s patented solid-state, chip-scale electrical cooling technology and related know-how. The technology generates cooling directly at the chip using electrical methods, with the aim of reducing reliance on large cryogeni…"
+    },
+    {
+      "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+      "link": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+      "published_ts": 1797426300,
+      "summary": "Insider Brief QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing. The company’s quantum transducer converts microwave photons into optical photons, enabling quantum pr…"
+    },
+    {
+      "title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+      "link": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+      "published_ts": 1797425719,
+      "summary": "Insider Brief Dutch startup MemStera raised €2.5 million in pre-seed funding led by Positron Ventures to advance its photonic memory technology for AI and high-performance computing toward a pilot planned for late 2027. The technology uses light to read and write magnetic data bits, eliminating the…"
+    },
+    {
+      "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
+      "link": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Wed, 16 Dec 2026 07:00:11 EST",
+      "published_ts": 1797422411,
+      "summary": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using electromagnetic oscillations, whose frequency is stabilized against an atomic transitio…"
+    },
+    {
+      "title": "SQC Partners with Maybell Quantum on Cryogenic Cooling Infrastructure",
+      "link": "https://thequantuminsider.com/2026/12/16/sqc-maybell-quantum-cryogenic-cooling-infrastructure/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 09:46:36 +0000",
+      "published_ts": 1797414396,
+      "summary": "Insider Brief Silicon Quantum Computing (SQC) has partnered with Maybell Quantum to deploy its ColdCloud cryogenic cooling platform at SQC&#8217;s Sydney facility in 2027. The system will provide centralised cryogenic cooling power distributed across independent nodes, allowing SQC to expand cooling…"
+    },
+    {
+      "title": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service",
+      "link": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 09:39:22 +0000",
+      "published_ts": 1797413962,
+      "summary": "Insider Brief Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy. The paper reports entropy assessments on IBM Heron processors, including 0.853 bits per sample on ibm_marrakesh and a median of 0.8…"
+    },
     {
       "title": "X-ray method reveals hidden defects in qubits",
       "link": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
@@ -8,86 +104,6 @@
       "published": "Tue, 15 Dec 2026 17:00:06 EST",
       "published_ts": 1797372006,
       "summary": "Quantum computers promise big advances, but their performance depends on their smallest, most fragile components—qubits. In a study published in Physical Review Applied, a team led by the U.S. Department of Energy's (DOE) SLAC National Accelerator Laboratory demonstrated a new method to investigate…"
-    },
-    {
-      "title": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
-      "link": "https://thequantuminsider.com/2026/12/15/btq-technologies-closes-us30-million-share-offering/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 18:48:51 +0000",
-      "published_ts": 1797360531,
-      "summary": "Insider Brief BTQ Technologies has closed a US$30 million registered direct offering with institutional investors. The offering includes 15,748,031 common shares and warrants to purchase up to an additional 15,748,031 shares. BTQ plans to use the proceeds for product development, commercialisation,…"
-    },
-    {
-      "title": "Atom Computing Opens Toronto Office for Photonics Research",
-      "link": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 18:19:36 +0000",
-      "published_ts": 1797358776,
-      "summary": "Insider Brief Atom Computing will open a new office in Toronto, Canada, focused on developing photonics and optical technologies for its neutral-atom quantum computers. The new team will work on optical systems designed to support precise qubit control, hardware reliability and the development of ut…"
-    },
-    {
-      "title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
-      "link": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 18:14:37 +0000",
-      "published_ts": 1797358477,
-      "summary": "Insider Brief North Carolina has named quantum a priority technology through 2030, and its universities are building new machines and lab space. Research Triangle Park is being discussed as a possible home for a Southeast quantum campus, though no site has been announced. The state’s own assessment…"
-    },
-    {
-      "title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
-      "link": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 18:09:23 +0000",
-      "published_ts": 1797358163,
-      "summary": "Insider Brief Zapata Quantum has launched the Q-Day Clock, a tool that estimates when quantum computers could become capable of breaking current cryptographic standards. Built on the company&#8217;s Quantum Pilot platform, the tool updates quantum resource estimates and timelines using advances in a…"
-    },
-    {
-      "title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
-      "link": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 14:01:11 +0000",
-      "published_ts": 1797343271,
-      "summary": "Insider Brief RedStone and Securitize announced what they describe as the first delivery of oracle data secured by post-quantum digital signatures on the Ethereum testnet. The new data feeds use ML-DSA, a NIST-standardized quantum-resistant signature algorithm, to authenticate net asset valuations f…"
-    },
-    {
-      "title": "Quantinuum Invests $40 Million in Monarch Quantum",
-      "link": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 13:26:14 +0000",
-      "published_ts": 1797341174,
-      "summary": "Insider Brief Monarch Quantum has secured $40 million in convertible note financing from Quantinuum, with an option for an additional $20 million to support its growth. The financing brings Monarch Quantum&#8216;s total growth capital to $95 million, potentially reaching $115 million, and expands it…"
-    },
-    {
-      "title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
-      "link": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 12:35:11 +0000",
-      "published_ts": 1797338111,
-      "summary": "Insider Brief Terra Quantum and Axiom Intelligence Acquisition Corp 1 have confidentially submitted regulatory paperwork for a proposed merger that would take the Swiss quantum technology company public at a valuation of approximately $3.5 billion. The companies amended their merger agreement to giv…"
-    },
-    {
-      "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
-      "link": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 12:32:03 +0000",
-      "published_ts": 1797337923,
-      "summary": "Insider Brief NVision has demonstrated optical readout of the electron spin of a single custom-designed organic molecule at room temperature, advancing its molecular quantum sensing platform. The molecule combines ambient stability, a 27% photoluminescence quantum yield and approximately 12 GHz spin…"
-    },
-    {
-      "title": "Atomionics and DTU Space Sign MoU to Advance Drone-Based Quantum Gravimetry",
-      "link": "https://thequantuminsider.com/2026/12/15/atomionics-and-dtu-space-sign-mou-to-advance-drone-based-quantum-gravimetry/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 12:16:15 +0000",
-      "published_ts": 1797336975,
-      "summary": "Insider Brief Atomionics and DTU Space signed a three-year memorandum of understanding to collaborate on quantum gravimetry, with an initial focus on developing and testing drone-based gravity sensors. Combining Atomionics’ GRAVIO quantum gravimeter with its ORE-O artificial intelligence platform co…"
-    },
-    {
-      "title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
-      "link": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 15 Dec 2026 08:50:25 +0000",
-      "published_ts": 1797324625,
-      "summary": "Insider Brief IQM Quantum Computers has been selected to lead the FabriQ consortium under Phase 1 of the UK Government’s ProQure programme, with a contract worth approximately GBP 14 million. The consortium will develop a programmable 150-qubit superconducting quantum computing testbed at EPCC for i…"
     },
     {
       "title": "New experiment challenges 125-year-old theory of how light reflects off metals",
@@ -200,22 +216,6 @@
       "published": "Tue, 08 Dec 2026 19:40:04 EST",
       "published_ts": 1796776804,
       "summary": "In a paper published in Physics of Fluids, Mátyás Szücs (BME, HUN-REN Wigner RCP) and Péter Ván (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schrödinger equation, can be derived…"
-    },
-    {
-      "title": "Hidden quantum state identified in 2D materials could offer another way to store information",
-      "link": "https://phys.org/news/2026-12-hidden-quantum-state-2d-materials.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 08 Dec 2026 18:00:05 EST",
-      "published_ts": 1796770805,
-      "summary": "A research team led by physicists at the University of California, Riverside, has observed the first clear evidence of a 2p orbital state in an excitonic system in a two-dimensional material. The finding demonstrates a new quantum property of these systems that could advance future quantum computing…"
-    },
-    {
-      "title": "Making quantum calculations more precise—without additional steps",
-      "link": "https://phys.org/news/2026-12-quantum-precise-additional.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 08 Dec 2026 14:40:10 EST",
-      "published_ts": 1796758810,
-      "summary": "Imagine 100 people playing the telephone game. The first person whispers the message \"quantum superposition state\" into the second person's ear. Whatever reaches the last person will have very little to do with the original words."
     },
     {
       "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
