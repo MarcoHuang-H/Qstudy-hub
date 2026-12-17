@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1797453775,
+  "generated_ts": 1797481601,
   "items": [
+    {
+      "title": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
+      "link": "https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 01:08:00 +0000",
+      "published_ts": 1797469680,
+      "summary": "Insider Brief Australian quantum software startup PhiWorks raised $2 million in a pre-seed funding round led by Ground State Ventures to develop software for large-scale, fault-tolerant quantum computers. The company’s Rottnest Quantum Kernel is designed to manage compilation, orchestration, schedul…"
+    },
     {
       "title": "Scientists clear up the twisted history of corkscrew light",
       "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
@@ -88,14 +96,6 @@
       "published": "Wed, 16 Dec 2026 09:46:36 +0000",
       "published_ts": 1797414396,
       "summary": "Insider Brief Silicon Quantum Computing (SQC) has partnered with Maybell Quantum to deploy its ColdCloud cryogenic cooling platform at SQC&#8217;s Sydney facility in 2027. The system will provide centralised cryogenic cooling power distributed across independent nodes, allowing SQC to expand cooling…"
-    },
-    {
-      "title": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service",
-      "link": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 09:39:22 +0000",
-      "published_ts": 1797413962,
-      "summary": "Insider Brief Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy. The paper reports entropy assessments on IBM Heron processors, including 0.853 bits per sample on ibm_marrakesh and a median of 0.8…"
     },
     {
       "title": "X-ray method reveals hidden defects in qubits",
