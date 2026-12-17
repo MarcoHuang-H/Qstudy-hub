@@ -1,6 +1,62 @@
 {
-  "generated_ts": 1797509759,
+  "generated_ts": 1797543834,
   "items": [
+    {
+      "title": "A century of quantum spin: From probing protons to searching for dark matter",
+      "link": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 17 Dec 2026 14:20:01 EST",
+      "published_ts": 1797535201,
+      "summary": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the jour…"
+    },
+    {
+      "title": "New research shows quantum contextuality on large scale",
+      "link": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 17 Dec 2026 09:40:03 EST",
+      "published_ts": 1797518403,
+      "summary": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assig…"
+    },
+    {
+      "title": "Chattanooga Quantum Collaborative Launches Quantum Power Prize",
+      "link": "https://thequantuminsider.com/2026/12/17/chattanooga-quantum-collaborative-quantum-power-prize/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 14:31:05 +0000",
+      "published_ts": 1797517865,
+      "summary": "Insider Brief The Chattanooga Quantum Collaborative and The Company Lab have launched The Quantum Power Prize, a competition inviting teams to develop quantum-enabled solutions for energy industry challenges. The competition will focus on three tracks: grid security, grid optimisation and grid forec…"
+    },
+    {
+      "title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
+      "link": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 14:21:47 +0000",
+      "published_ts": 1797517307,
+      "summary": "Insider Brief QuSecure has appointed MIT mathematician Peter Shor, known for Shor&#8217;s algorithm, to its newly formed Scientific Advisory Board. Shor will advise the company on developments in quantum computing and cryptanalysis, including quantum error correction, fault tolerance and advances th…"
+    },
+    {
+      "title": "Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership",
+      "link": "https://thequantuminsider.com/2026/12/17/northwest-quantum-nexus-pnwer-two-year-partnership/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 12:53:58 +0000",
+      "published_ts": 1797512038,
+      "summary": "Insider Brief The Northwest Quantum Nexus (NQN) and the Pacific Northwest Economic Region (PNWER) have signed a two-year MoU to coordinate quantum technology development across the Pacific Northwest and Western Canada. The agreement covers joint funding efforts, cross-border collaboration between re…"
+    },
+    {
+      "title": "Megazone Cloud and Singularity Quantum Plan Quantum Test Infrastructure in South Korea",
+      "link": "https://thequantuminsider.com/2026/12/17/megazone-cloud-singularity-quantum-computing-mou/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 12:42:04 +0000",
+      "published_ts": 1797511324,
+      "summary": "Insider Brief Megazone Cloud has signed an MoU with U.S.-based Singularity Quantum to develop quantum computing and quantum AI test infrastructure for South Korean companies. The planned infrastructure will include quantum processing units and quantum emulators, with both companies seeking pilot pro…"
+    },
+    {
+      "title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers",
+      "link": "https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 11:56:50 +0000",
+      "published_ts": 1797508610,
+      "summary": "Insider Brief Moth has run its quantum-assisted Go-playing system on Quantinuum’s Helios and IBM’s Nighthawk r2, using quantum processors to help a classical AI system evaluate the board. In a test involving 81 qubits and 2,464 two-qubit operations, Helios reproduced a classically calculated map of…"
+    },
     {
       "title": "Spin Qubit Pioneer Daniel Loss Joins Qifrost as Scientific Advisor",
       "link": "https://thequantuminsider.com/2026/12/17/spin-qubit-pioneer-daniel-loss-joins-qifrost-as-scientific-advisor/",
@@ -42,36 +98,124 @@
       "summary": "Insider Brief ORCA Computing has raised £32 million in Series B funding to expand its photonic quantum computing business and meet demand from enterprise data centres. The company has appointed former Sharp executive Graham Cairns as Chief Technology Officer, where he will lead R&#38;D and product e…"
     },
     {
-      "title": "Pasqal and HUMAIN Plan Quantum Computing Integration into HUMAIN Cloud",
-      "link": "https://thequantuminsider.com/2026/12/17/pasqal-humain-mou-quantum-computing-integration-humain-cloud/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 08:42:21 +0000",
-      "published_ts": 1797496941,
-      "summary": "Insider Brief Pasqal and HUMAIN have signed an MoU to integrate Pasqal&#8216;s neutral-atom quantum computing capabilities into HUMAIN Cloud and establish a joint commercial framework. The proposed integration would make Pasqal&#8216;s SA1 quantum processing unit, already operating in Saudi Arabia,…"
+      "title": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
+      "link": "https://arxiv.org/abs/2612.25171",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25171v1 Announce Type: new  Abstract: Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propos…"
     },
     {
-      "title": "Google Selects Seven Research Projects to Explore Quantum Technology’s Role in Biology and Medicine",
-      "link": "https://thequantuminsider.com/2026/12/17/google-selects-seven-research-projects-to-explore-quantum-technologys-role-in-biology-and-medicine/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 08:34:50 +0000",
-      "published_ts": 1797496490,
-      "summary": "Insider’s Brief Google has selected seven research projects across five U.S. universities to investigate how quantum computing, sensing and AI could advance understanding of biological processes and human health. The projects will explore applications ranging from brain imaging and antibiotic resist…"
+      "title": "Quantum Query Complexity of Weighted Triangle Problems",
+      "link": "https://arxiv.org/abs/2612.25266",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25266v1 Announce Type: new  Abstract: We study triangle problems on $n$-vertex graphs whose edge weights are read by quantum queries to the adjacency matrix. For unweighted triangle detection the best algorithm uses $O(n^{5/4})$ quantum queries, while for weighted problems the learning gr…"
     },
     {
-      "title": "Kiutra Appoints Peter Kraemer as Chief Commercial Officer",
-      "link": "https://thequantuminsider.com/2026/12/17/kiutra-appoints-peter-kraemer-chief-commercial-officer/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 08:00:00 +0000",
-      "published_ts": 1797494400,
-      "summary": "Insider Brief Kiutra has appointed Peter Kraemer as Chief Commercial Officer to lead its global sales, marketing and partnership activities. The Munich-based company says it serves more than 60 customers across three continents and employs more than 70 people. Kraemer will oversee commercial expansi…"
+      "title": "Quantum Query Complexity of Minimum Weight Cycles",
+      "link": "https://arxiv.org/abs/2612.25279",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25279v1 Announce Type: new  Abstract: We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\\{1,\\dots,M\\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $\\Theta(n^2)$ queries, already for unit weights, and th…"
     },
     {
-      "title": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
-      "link": "https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 01:08:00 +0000",
-      "published_ts": 1797469680,
-      "summary": "Insider Brief Australian quantum software startup PhiWorks raised $2 million in a pre-seed funding round led by Ground State Ventures to develop software for large-scale, fault-tolerant quantum computers. The company’s Rottnest Quantum Kernel is designed to manage compilation, orchestration, schedul…"
+      "title": "UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme",
+      "link": "https://arxiv.org/abs/2612.25298",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25298v1 Announce Type: new  Abstract: Accurate prediction of ultraviolet-visible absorption spectra is crucial for developing photocatalysts and light-harvesting materials, yet classical computational approaches fail to scale efficiently or maintain accuracy for strongly correlated molecu…"
+    },
+    {
+      "title": "Observing many-body dynamics of a $3+1$D lattice gauge theory on a quantum computer",
+      "link": "https://arxiv.org/abs/2612.25299",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25299v1 Announce Type: new  Abstract: Spatial dimensionality determines which excitations can emerge in quantum many-body systems and how extended objects decay. Advancing large-scale quantum simulations of real-time lattice gauge dynamics from $1{+}1$D and $2{+}1$D to $3{+}1$D, however,…"
+    },
+    {
+      "title": "Analytical and adaptive variational dynamics of open quantum systems in phase space",
+      "link": "https://arxiv.org/abs/2612.25315",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25315v1 Announce Type: new  Abstract: We derive fully analytical equations of motion for the variational multi-Gaussian dynamics of open bosonic systems in phase space, building on the work of Tosca et al. [Phys. Rev. X 16, 031077 (2026)]. Exploiting the Gaussian structure of the ansatz,…"
+    },
+    {
+      "title": "Shuttling Compilation for Dynamic Quantum Programs on QCCD Architectures",
+      "link": "https://arxiv.org/abs/2612.25317",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25317v1 Announce Type: new  Abstract: Dynamic quantum programs use branches and loops, e.g., to react to mid-circuit measurements, a capability required by many fault-tolerant protocols. On Quantum Charge-Coupled Device (QCCD) architectures, this control flow also determines when and wher…"
+    },
+    {
+      "title": "Learning and mitigating non-Markovian noise in quantum processors",
+      "link": "https://arxiv.org/abs/2612.25327",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25327v1 Announce Type: new  Abstract: Noise in current quantum processors often exhibits temporal correlations, posing challenges for benchmarking, error correction, and error mitigation protocols that typically rely on Markovian noise models. Here, we introduce a framework for characteri…"
+    },
+    {
+      "title": "Harnessing Thermalization for Quantum-Enhanced Sensing with Many-Body Scars",
+      "link": "https://arxiv.org/abs/2612.25328",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25328v1 Announce Type: new  Abstract: Thermalization is generally considered detrimental to quantum-enhanced sensing, as it can wash out the metrological correlations. However, how this thermalization can instead be harnessed to generate metrologically useful entanglement remains an open…"
+    },
+    {
+      "title": "Coherence processing ability of a channel contributes to its thermodynamic utility",
+      "link": "https://arxiv.org/abs/2612.25335",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25335v1 Announce Type: new  Abstract: When the output of a quantum channel is brought to thermal equilibrium at temperature $T$, work can be extracted from the output state and from its correlations with a reference system. Maximizing this work over all inputs gives the free energy of the…"
+    },
+    {
+      "title": "Quantum FinOps: A Working Definition and Capability Map from Quantum Execution Cost",
+      "link": "https://arxiv.org/abs/2612.25351",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25351v1 Announce Type: new  Abstract: Quantum computing resources are widely accessed through cloud services with usage-based pricing models. Although the term Quantum FinOps has emerged in industry literature, it lacks a formal academic definition, and the existing FinOps Framework does…"
+    },
+    {
+      "title": "Spectral Decomposition of the Clifford-Weingarten Calculus with Applications to Many-Body Physics",
+      "link": "https://arxiv.org/abs/2612.25366",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25366v1 Announce Type: new  Abstract: Weingarten calculus computes averages of polynomial functions of random unitaries by linearizing them in multi-copy, or replica, space and expressing them in terms of the algebra of their symmetries (the commutant). For the classical compact groups (u…"
+    },
+    {
+      "title": "Constraint preserving quantum circuits for credit line optimization",
+      "link": "https://arxiv.org/abs/2612.25371",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25371v1 Announce Type: new  Abstract: In the banking sector, credit line optimization can be formulated as a constrained combinatorial optimization problem. Here, customers are assigned credit levels subject to budget, risk, and return constraints. The resulting models are typically solve…"
+    },
+    {
+      "title": "Sensing ultrafast very-strong coupling through photoelectron spectroscopy",
+      "link": "https://arxiv.org/abs/2612.25375",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25375v1 Announce Type: new  Abstract: The very-strong coupling (VSC) regime is realized when the two dressed states of a strongly-coupled quantum system are repelled to such an extent that they hybridize with intruder states. {Experimental studies of the very-strong coupling regime have s…"
+    },
+    {
+      "title": "Oracularized Quantum Isomorphism and Homomorphism Counts from String Graphs",
+      "link": "https://arxiv.org/abs/2612.25378",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "published_ts": 1797483600,
+      "summary": "arXiv:2612.25378v1 Announce Type: new  Abstract: Man\\v{c}inska and Roberson showed that two finite graphs are quantum isomorphic in the commuting-operator framework if and only if they have equal homomorphism counts from every planar graph. We establish an analogous characterization for string graph…"
     },
     {
       "title": "Scientists clear up the twisted history of corkscrew light",
@@ -80,14 +224,6 @@
       "published": "Wed, 16 Dec 2026 14:20:08 EST",
       "published_ts": 1797448808,
       "summary": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics."
-    },
-    {
-      "title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
-      "link": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 17:27:21 +0000",
-      "published_ts": 1797442041,
-      "summary": "Insider Brief Mesa Quantum has received a $2.1 million Direct-to-Phase-II SBIR award from the Office of the Under Secretary of War for Research &#38; Engineering to develop quantum-optimised VCSELs. The 30-month programme will cover the design, fabrication, testing and qualification of application-s…"
     },
     {
       "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
@@ -194,28 +330,12 @@
       "summary": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers."
     },
     {
-      "title": "Scrambled, not lost: A black-hole-inspired route to two-way quantum teleportation",
-      "link": "https://phys.org/news/2026-12-scrambled-lost-black-hole-route.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 09 Dec 2026 11:50:02 EST",
-      "published_ts": 1796835002,
-      "summary": "In a recent Physical Review Letters (PRL) study, researchers showed theoretically that quantum information scrambling can be used to swap the collective states of two many-body systems."
-    },
-    {
       "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
       "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
       "source": "MIT News — Quantum Computing",
       "published": "Wed, 09 Dec 2026 06:30:00 -0500",
       "published_ts": 1796815800,
       "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering."
-    },
-    {
-      "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
-      "link": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 08 Dec 2026 19:40:04 EST",
-      "published_ts": 1796776804,
-      "summary": "In a paper published in Physics of Fluids, Mátyás Szücs (BME, HUN-REN Wigner RCP) and Péter Ván (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schrödinger equation, can be derived…"
     },
     {
       "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
