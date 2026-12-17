@@ -1,6 +1,70 @@
 {
-  "generated_ts": 1797481601,
+  "generated_ts": 1797509759,
   "items": [
+    {
+      "title": "Spin Qubit Pioneer Daniel Loss Joins Qifrost as Scientific Advisor",
+      "link": "https://thequantuminsider.com/2026/12/17/spin-qubit-pioneer-daniel-loss-joins-qifrost-as-scientific-advisor/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 10:21:20 +0000",
+      "published_ts": 1797502880,
+      "summary": "Insider Brief Qifrost has appointed Daniel Loss, a pioneer of semiconductor spin-qubit quantum computing, as its scientific advisor. Loss and David DiVincenzo proposed using the spin of a single electron confined in a semiconductor quantum dot as a qubit in 1997, laying the groundwork for spin-qubit…"
+    },
+    {
+      "title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
+      "link": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 09:39:20 +0000",
+      "published_ts": 1797500360,
+      "summary": "Insider Brief Quantum Logic has raised €1.1 million in pre-seed funding to develop cryogenic radio-frequency electronics for quantum computing systems. The funding will support team expansion, a proof-of-concept technology demonstrator and initial work with customers. Its first product, a cryogenic…"
+    },
+    {
+      "title": "BAE Systems Backs Fortaegis as AI and Quantum Risks Reshape Defense Security",
+      "link": "https://thequantuminsider.com/2026/12/17/bae-systems-backs-fortaegis-as-ai-and-quantum-risks-reshape-defense-security/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 09:34:40 +0000",
+      "published_ts": 1797500080,
+      "summary": "Insider Brief BAE Systems and Fortaegis Technologies have signed a partnership agreement to integrate Secure Compute technology into defense platforms, including autonomous systems and tactical networks. Fortaegis’ architecture uses unique silicon fingerprints to provide security across hardware and…"
+    },
+    {
+      "title": "SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips",
+      "link": "https://thequantuminsider.com/2026/12/17/seeqc-great-sky-foundry-agreement-ai-chip-prototyping/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 09:31:23 +0000",
+      "published_ts": 1797499883,
+      "summary": "Insider Brief SEEQC has signed a commercial foundry services agreement with Great Sky to prototype superconducting neuromorphic chips for AI computing applications. Great Sky will use SEEQC&#8216;s superconducting foundry to develop chips based on an architecture designed to process and store inform…"
+    },
+    {
+      "title": "ORCA Computing Raises £32 Million in Series B Funding",
+      "link": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 09:07:09 +0000",
+      "published_ts": 1797498429,
+      "summary": "Insider Brief ORCA Computing has raised £32 million in Series B funding to expand its photonic quantum computing business and meet demand from enterprise data centres. The company has appointed former Sharp executive Graham Cairns as Chief Technology Officer, where he will lead R&#38;D and product e…"
+    },
+    {
+      "title": "Pasqal and HUMAIN Plan Quantum Computing Integration into HUMAIN Cloud",
+      "link": "https://thequantuminsider.com/2026/12/17/pasqal-humain-mou-quantum-computing-integration-humain-cloud/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 08:42:21 +0000",
+      "published_ts": 1797496941,
+      "summary": "Insider Brief Pasqal and HUMAIN have signed an MoU to integrate Pasqal&#8216;s neutral-atom quantum computing capabilities into HUMAIN Cloud and establish a joint commercial framework. The proposed integration would make Pasqal&#8216;s SA1 quantum processing unit, already operating in Saudi Arabia,…"
+    },
+    {
+      "title": "Google Selects Seven Research Projects to Explore Quantum Technology’s Role in Biology and Medicine",
+      "link": "https://thequantuminsider.com/2026/12/17/google-selects-seven-research-projects-to-explore-quantum-technologys-role-in-biology-and-medicine/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 08:34:50 +0000",
+      "published_ts": 1797496490,
+      "summary": "Insider’s Brief Google has selected seven research projects across five U.S. universities to investigate how quantum computing, sensing and AI could advance understanding of biological processes and human health. The projects will explore applications ranging from brain imaging and antibiotic resist…"
+    },
+    {
+      "title": "Kiutra Appoints Peter Kraemer as Chief Commercial Officer",
+      "link": "https://thequantuminsider.com/2026/12/17/kiutra-appoints-peter-kraemer-chief-commercial-officer/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 08:00:00 +0000",
+      "published_ts": 1797494400,
+      "summary": "Insider Brief Kiutra has appointed Peter Kraemer as Chief Commercial Officer to lead its global sales, marketing and partnership activities. The Munich-based company says it serves more than 60 customers across three continents and employs more than 70 people. Kraemer will oversee commercial expansi…"
+    },
     {
       "title": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
       "link": "https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/",
@@ -26,76 +90,12 @@
       "summary": "Insider Brief Mesa Quantum has received a $2.1 million Direct-to-Phase-II SBIR award from the Office of the Under Secretary of War for Research &#38; Engineering to develop quantum-optimised VCSELs. The 30-month programme will cover the design, fabrication, testing and qualification of application-s…"
     },
     {
-      "title": "BTQ and DAOU DATA Sign Term Sheet for MIMIQ Distribution in South Korea",
-      "link": "https://thequantuminsider.com/2026/12/16/btq-daou-data-term-sheet-mimiq-distribution-south-korea/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 13:33:28 +0000",
-      "published_ts": 1797428008,
-      "summary": "Insider Brief BTQ Technologies has signed a binding term sheet with South Korea&#8217;s DAOU DATA for exclusive distribution of its MIMIQ quantum emulation platform and a proposed joint venture in Seoul. The agreement includes minimum financial commitments to BTQ totalling US$8.5 million across the…"
-    },
-    {
-      "title": "SEALSQ Agrees to $150 Million Registered Direct Offering",
-      "link": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 13:26:02 +0000",
-      "published_ts": 1797427562,
-      "summary": "Insider Brief SEALSQ has entered into an agreement with institutional investors for a $150 million registered direct offering of ordinary shares or pre-funded warrants. The offering covers 50 million securities at $3 per share, while existing Class D Warrants will have their exercise price reduced f…"
-    },
-    {
-      "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
-      "link": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 13:19:28 +0000",
-      "published_ts": 1797427168,
-      "summary": "Insider Brief Xanadu has released PennyLane 2.0 in open beta, adding updated tools for quantum resource estimation, compilation and the development of fault-tolerant quantum programs. The company says PennyLane 2.0 can compile substantially larger quantum programs in approximately three minutes on a…"
-    },
-    {
-      "title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
-      "link": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 13:14:07 +0000",
-      "published_ts": 1797426847,
-      "summary": "Insider Brief QuantumCT has purchased a D-Wave gate-model quantum computer for $15 million, becoming the company&#8217;s first customer for its gate-model systems. D-Wave has completed its first 17-qubit gate-model system, which is now operational and undergoing benchmarking of error-detected and er…"
-    },
-    {
-      "title": "SemiQon Secures Exclusive Rights to VTT’s Chip-Scale Cooling Technology",
-      "link": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 13:07:08 +0000",
-      "published_ts": 1797426428,
-      "summary": "Insider Brief SemiQon has secured exclusive commercialisation rights to VTT&#8217;s patented solid-state, chip-scale electrical cooling technology and related know-how. The technology generates cooling directly at the chip using electrical methods, with the aim of reducing reliance on large cryogeni…"
-    },
-    {
-      "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
-      "link": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 13:05:00 +0000",
-      "published_ts": 1797426300,
-      "summary": "Insider Brief QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing. The company’s quantum transducer converts microwave photons into optical photons, enabling quantum pr…"
-    },
-    {
-      "title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
-      "link": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 12:55:19 +0000",
-      "published_ts": 1797425719,
-      "summary": "Insider Brief Dutch startup MemStera raised €2.5 million in pre-seed funding led by Positron Ventures to advance its photonic memory technology for AI and high-performance computing toward a pilot planned for late 2027. The technology uses light to read and write magnetic data bits, eliminating the…"
-    },
-    {
       "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
       "link": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
       "source": "Phys.org — Quantum Physics",
       "published": "Wed, 16 Dec 2026 07:00:11 EST",
       "published_ts": 1797422411,
       "summary": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using electromagnetic oscillations, whose frequency is stabilized against an atomic transitio…"
-    },
-    {
-      "title": "SQC Partners with Maybell Quantum on Cryogenic Cooling Infrastructure",
-      "link": "https://thequantuminsider.com/2026/12/16/sqc-maybell-quantum-cryogenic-cooling-infrastructure/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 16 Dec 2026 09:46:36 +0000",
-      "published_ts": 1797414396,
-      "summary": "Insider Brief Silicon Quantum Computing (SQC) has partnered with Maybell Quantum to deploy its ColdCloud cryogenic cooling platform at SQC&#8217;s Sydney facility in 2027. The system will provide centralised cryogenic cooling power distributed across independent nodes, allowing SQC to expand cooling…"
     },
     {
       "title": "X-ray method reveals hidden defects in qubits",
