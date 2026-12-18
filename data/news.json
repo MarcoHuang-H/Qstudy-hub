@@ -1,6 +1,38 @@
 {
-  "generated_ts": 1797565451,
+  "generated_ts": 1797594867,
   "items": [
+    {
+      "title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
+      "link": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 10:50:24 +0000",
+      "published_ts": 1797591024,
+      "summary": "Insider Brief Classiq and Inserimex have signed a strategic partnership in Hanoi to support Vietnam&#8217;s national quantum programme and advance the country&#8217;s quantum computing capabilities. The companies aim to develop local quantum software engineering talent, expand access to quantum soft…"
+    },
+    {
+      "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+      "link": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 09:00:38 +0000",
+      "published_ts": 1797584438,
+      "summary": "Insider Brief Quobly and STMicroelectronics presented a joint paper at IEDM 2026 detailing a platform that integrates silicon spin qubits and their control and readout electronics using a commercial semiconductor manufacturing process. The QSOI platform, built on STMicroelectronics’ 28-nanometer FD-…"
+    },
+    {
+      "title": "BAE Systems Wins $1.8 Million AFRL Contract for Quantum Sensing Testbed",
+      "link": "https://thequantuminsider.com/2026/12/18/bae-systems-1-8-million-air-force-quantum-sensing-contract/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 07:20:00 +0000",
+      "published_ts": 1797578400,
+      "summary": "Insider Brief BAE Systems has received a $1.8 million contract from the Air Force Research Laboratory (AFRL) to develop the Distributed Rydberg Network Experimental Testbed (DRYNET) programme. The company will provide AFRL with a Rydberg quantum sensor to support new measurements for the U.S. Depart…"
+    },
+    {
+      "title": "EigenQ Appoints Kineret Muller to Strengthen Global Market Presence",
+      "link": "https://thequantuminsider.com/2026/12/18/eigenq-appoints-kineret-muller-vp-marketing-communications/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 07:00:00 +0000",
+      "published_ts": 1797577200,
+      "summary": "Insider Brief EigenQ has appointed Kineret Muller as VP of Marketing, Communications, and Market Influence to lead its global marketing and communications activities. Muller brings more than 20 years of B2B experience across financial services, telecommunications and digital health, including roles…"
+    },
     {
       "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
       "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
@@ -80,158 +112,6 @@
       "published": "Thu, 17 Dec 2026 10:21:20 +0000",
       "published_ts": 1797502880,
       "summary": "Insider Brief Qifrost has appointed Daniel Loss, a pioneer of semiconductor spin-qubit quantum computing, as its scientific advisor. Loss and David DiVincenzo proposed using the spin of a single electron confined in a semiconductor quantum dot as a qubit in 1997, laying the groundwork for spin-qubit…"
-    },
-    {
-      "title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
-      "link": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 09:39:20 +0000",
-      "published_ts": 1797500360,
-      "summary": "Insider Brief Quantum Logic has raised €1.1 million in pre-seed funding to develop cryogenic radio-frequency electronics for quantum computing systems. The funding will support team expansion, a proof-of-concept technology demonstrator and initial work with customers. Its first product, a cryogenic…"
-    },
-    {
-      "title": "BAE Systems Backs Fortaegis as AI and Quantum Risks Reshape Defense Security",
-      "link": "https://thequantuminsider.com/2026/12/17/bae-systems-backs-fortaegis-as-ai-and-quantum-risks-reshape-defense-security/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 09:34:40 +0000",
-      "published_ts": 1797500080,
-      "summary": "Insider Brief BAE Systems and Fortaegis Technologies have signed a partnership agreement to integrate Secure Compute technology into defense platforms, including autonomous systems and tactical networks. Fortaegis’ architecture uses unique silicon fingerprints to provide security across hardware and…"
-    },
-    {
-      "title": "SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips",
-      "link": "https://thequantuminsider.com/2026/12/17/seeqc-great-sky-foundry-agreement-ai-chip-prototyping/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 09:31:23 +0000",
-      "published_ts": 1797499883,
-      "summary": "Insider Brief SEEQC has signed a commercial foundry services agreement with Great Sky to prototype superconducting neuromorphic chips for AI computing applications. Great Sky will use SEEQC&#8216;s superconducting foundry to develop chips based on an architecture designed to process and store inform…"
-    },
-    {
-      "title": "ORCA Computing Raises £32 Million in Series B Funding",
-      "link": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 09:07:09 +0000",
-      "published_ts": 1797498429,
-      "summary": "Insider Brief ORCA Computing has raised £32 million in Series B funding to expand its photonic quantum computing business and meet demand from enterprise data centres. The company has appointed former Sharp executive Graham Cairns as Chief Technology Officer, where he will lead R&#38;D and product e…"
-    },
-    {
-      "title": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
-      "link": "https://arxiv.org/abs/2612.25171",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25171v1 Announce Type: new  Abstract: Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propos…"
-    },
-    {
-      "title": "Quantum Query Complexity of Weighted Triangle Problems",
-      "link": "https://arxiv.org/abs/2612.25266",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25266v1 Announce Type: new  Abstract: We study triangle problems on $n$-vertex graphs whose edge weights are read by quantum queries to the adjacency matrix. For unweighted triangle detection the best algorithm uses $O(n^{5/4})$ quantum queries, while for weighted problems the learning gr…"
-    },
-    {
-      "title": "Quantum Query Complexity of Minimum Weight Cycles",
-      "link": "https://arxiv.org/abs/2612.25279",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25279v1 Announce Type: new  Abstract: We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\\{1,\\dots,M\\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $\\Theta(n^2)$ queries, already for unit weights, and th…"
-    },
-    {
-      "title": "UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme",
-      "link": "https://arxiv.org/abs/2612.25298",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25298v1 Announce Type: new  Abstract: Accurate prediction of ultraviolet-visible absorption spectra is crucial for developing photocatalysts and light-harvesting materials, yet classical computational approaches fail to scale efficiently or maintain accuracy for strongly correlated molecu…"
-    },
-    {
-      "title": "Observing many-body dynamics of a $3+1$D lattice gauge theory on a quantum computer",
-      "link": "https://arxiv.org/abs/2612.25299",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25299v1 Announce Type: new  Abstract: Spatial dimensionality determines which excitations can emerge in quantum many-body systems and how extended objects decay. Advancing large-scale quantum simulations of real-time lattice gauge dynamics from $1{+}1$D and $2{+}1$D to $3{+}1$D, however,…"
-    },
-    {
-      "title": "Analytical and adaptive variational dynamics of open quantum systems in phase space",
-      "link": "https://arxiv.org/abs/2612.25315",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25315v1 Announce Type: new  Abstract: We derive fully analytical equations of motion for the variational multi-Gaussian dynamics of open bosonic systems in phase space, building on the work of Tosca et al. [Phys. Rev. X 16, 031077 (2026)]. Exploiting the Gaussian structure of the ansatz,…"
-    },
-    {
-      "title": "Shuttling Compilation for Dynamic Quantum Programs on QCCD Architectures",
-      "link": "https://arxiv.org/abs/2612.25317",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25317v1 Announce Type: new  Abstract: Dynamic quantum programs use branches and loops, e.g., to react to mid-circuit measurements, a capability required by many fault-tolerant protocols. On Quantum Charge-Coupled Device (QCCD) architectures, this control flow also determines when and wher…"
-    },
-    {
-      "title": "Learning and mitigating non-Markovian noise in quantum processors",
-      "link": "https://arxiv.org/abs/2612.25327",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25327v1 Announce Type: new  Abstract: Noise in current quantum processors often exhibits temporal correlations, posing challenges for benchmarking, error correction, and error mitigation protocols that typically rely on Markovian noise models. Here, we introduce a framework for characteri…"
-    },
-    {
-      "title": "Harnessing Thermalization for Quantum-Enhanced Sensing with Many-Body Scars",
-      "link": "https://arxiv.org/abs/2612.25328",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25328v1 Announce Type: new  Abstract: Thermalization is generally considered detrimental to quantum-enhanced sensing, as it can wash out the metrological correlations. However, how this thermalization can instead be harnessed to generate metrologically useful entanglement remains an open…"
-    },
-    {
-      "title": "Coherence processing ability of a channel contributes to its thermodynamic utility",
-      "link": "https://arxiv.org/abs/2612.25335",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25335v1 Announce Type: new  Abstract: When the output of a quantum channel is brought to thermal equilibrium at temperature $T$, work can be extracted from the output state and from its correlations with a reference system. Maximizing this work over all inputs gives the free energy of the…"
-    },
-    {
-      "title": "Quantum FinOps: A Working Definition and Capability Map from Quantum Execution Cost",
-      "link": "https://arxiv.org/abs/2612.25351",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25351v1 Announce Type: new  Abstract: Quantum computing resources are widely accessed through cloud services with usage-based pricing models. Although the term Quantum FinOps has emerged in industry literature, it lacks a formal academic definition, and the existing FinOps Framework does…"
-    },
-    {
-      "title": "Spectral Decomposition of the Clifford-Weingarten Calculus with Applications to Many-Body Physics",
-      "link": "https://arxiv.org/abs/2612.25366",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25366v1 Announce Type: new  Abstract: Weingarten calculus computes averages of polynomial functions of random unitaries by linearizing them in multi-copy, or replica, space and expressing them in terms of the algebra of their symmetries (the commutant). For the classical compact groups (u…"
-    },
-    {
-      "title": "Constraint preserving quantum circuits for credit line optimization",
-      "link": "https://arxiv.org/abs/2612.25371",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25371v1 Announce Type: new  Abstract: In the banking sector, credit line optimization can be formulated as a constrained combinatorial optimization problem. Here, customers are assigned credit levels subject to budget, risk, and return constraints. The resulting models are typically solve…"
-    },
-    {
-      "title": "Sensing ultrafast very-strong coupling through photoelectron spectroscopy",
-      "link": "https://arxiv.org/abs/2612.25375",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25375v1 Announce Type: new  Abstract: The very-strong coupling (VSC) regime is realized when the two dressed states of a strongly-coupled quantum system are repelled to such an extent that they hybridize with intruder states. {Experimental studies of the very-strong coupling regime have s…"
-    },
-    {
-      "title": "Oracularized Quantum Isomorphism and Homomorphism Counts from String Graphs",
-      "link": "https://arxiv.org/abs/2612.25378",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797483600,
-      "summary": "arXiv:2612.25378v1 Announce Type: new  Abstract: Man\\v{c}inska and Roberson showed that two finite graphs are quantum isomorphic in the commuting-operator framework if and only if they have equal homomorphism counts from every planar graph. We establish an analogous characterization for string graph…"
     },
     {
       "title": "Scientists clear up the twisted history of corkscrew light",
