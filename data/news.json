@@ -1,6 +1,38 @@
 {
-  "generated_ts": 1797594867,
+  "generated_ts": 1797614270,
   "items": [
+    {
+      "title": "Physicists discover a new way to control nuclear spins in silicon",
+      "link": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Fri, 18 Dec 2026 09:40:06 EST",
+      "published_ts": 1797604806,
+      "summary": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external magnet…"
+    },
+    {
+      "title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+      "link": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+      "published_ts": 1797604739,
+      "summary": "Insider Brief Quantum Machines and Elevate Quantum are developing an open quantum testbed in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines&#8216; control electronics. The system will allow startups, researchers and industry partners to test and character…"
+    },
+    {
+      "title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
+      "link": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 14:15:00 +0000",
+      "published_ts": 1797603300,
+      "summary": "Insider Brief Alice &#38; Bob has published new research reducing the estimated logical resources required for Shor&#8217;s algorithm to factor an RSA-2048 key. Its time-efficient design requires 1,388 logical qubits, while a space-efficient alternative reduces the requirement to approximately 1,200…"
+    },
+    {
+      "title": "Scientists Demonstrate Quantum Spin Control Inside Living Human Cells at Room Temperature",
+      "link": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 12:41:26 +0000",
+      "published_ts": 1797597686,
+      "summary": "Insider’s Brief Researchers have demonstrated coherent control of electron spins in an engineered fluorescent protein inside living human cells at room temperature, a step toward developing genetically encoded quantum sensors. The team developed a technique that converts short-lived quantum activity…"
+    },
     {
       "title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
       "link": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership/",
@@ -90,30 +122,6 @@
       "summary": "Insider Brief The Northwest Quantum Nexus (NQN) and the Pacific Northwest Economic Region (PNWER) have signed a two-year MoU to coordinate quantum technology development across the Pacific Northwest and Western Canada. The agreement covers joint funding efforts, cross-border collaboration between re…"
     },
     {
-      "title": "Megazone Cloud and Singularity Quantum Plan Quantum Test Infrastructure in South Korea",
-      "link": "https://thequantuminsider.com/2026/12/17/megazone-cloud-singularity-quantum-computing-mou/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 12:42:04 +0000",
-      "published_ts": 1797511324,
-      "summary": "Insider Brief Megazone Cloud has signed an MoU with U.S.-based Singularity Quantum to develop quantum computing and quantum AI test infrastructure for South Korean companies. The planned infrastructure will include quantum processing units and quantum emulators, with both companies seeking pilot pro…"
-    },
-    {
-      "title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers",
-      "link": "https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 11:56:50 +0000",
-      "published_ts": 1797508610,
-      "summary": "Insider Brief Moth has run its quantum-assisted Go-playing system on Quantinuum’s Helios and IBM’s Nighthawk r2, using quantum processors to help a classical AI system evaluate the board. In a test involving 81 qubits and 2,464 two-qubit operations, Helios reproduced a classically calculated map of…"
-    },
-    {
-      "title": "Spin Qubit Pioneer Daniel Loss Joins Qifrost as Scientific Advisor",
-      "link": "https://thequantuminsider.com/2026/12/17/spin-qubit-pioneer-daniel-loss-joins-qifrost-as-scientific-advisor/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 10:21:20 +0000",
-      "published_ts": 1797502880,
-      "summary": "Insider Brief Qifrost has appointed Daniel Loss, a pioneer of semiconductor spin-qubit quantum computing, as its scientific advisor. Loss and David DiVincenzo proposed using the spin of a single electron confined in a semiconductor quantum dot as a qubit in 1997, laying the groundwork for spin-qubit…"
-    },
-    {
       "title": "Scientists clear up the twisted history of corkscrew light",
       "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
       "source": "Phys.org — Quantum Physics",
@@ -192,14 +200,6 @@
       "published": "Thu, 10 Dec 2026 08:20:03 EST",
       "published_ts": 1796908803,
       "summary": "Quantum technologies are systems that can process, store, gather or share information by leveraging quantum mechanical effects. Quantum computers and networks of connected quantum devices would greatly benefit from efficient quantum memories, systems that can reliably store quantum information and r…"
-    },
-    {
-      "title": "Atomic clocks in space could detect gravitational waves that current observatories miss",
-      "link": "https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 10 Dec 2026 06:00:01 EST",
-      "published_ts": 1796900401,
-      "summary": "Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places."
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
