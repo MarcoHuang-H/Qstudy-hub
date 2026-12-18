@@ -1,6 +1,22 @@
 {
-  "generated_ts": 1797614270,
+  "generated_ts": 1797629485,
   "items": [
+    {
+      "title": "Reading hidden polarization patterns with quantum light",
+      "link": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Fri, 18 Dec 2026 15:20:01 EST",
+      "published_ts": 1797625201,
+      "summary": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can be focused more tightly than ordinary lig…"
+    },
+    {
+      "title": "EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks",
+      "link": "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 19:00:09 +0000",
+      "published_ts": 1797620409,
+      "summary": "Insider Brief EigenOrbit has rerun published quantum resource estimates for factoring RSA-2048 and evaluated the cost formula for an Anthropic lattice algorithm, adding the results to its quantum threat register. Its analysis reproduced Craig Gidney&#8217;s 2025 RSA-2048 estimate and modelled how di…"
+    },
     {
       "title": "Physicists discover a new way to control nuclear spins in silicon",
       "link": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
@@ -114,14 +130,6 @@
       "summary": "Insider Brief QuSecure has appointed MIT mathematician Peter Shor, known for Shor&#8217;s algorithm, to its newly formed Scientific Advisory Board. Shor will advise the company on developments in quantum computing and cryptanalysis, including quantum error correction, fault tolerance and advances th…"
     },
     {
-      "title": "Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership",
-      "link": "https://thequantuminsider.com/2026/12/17/northwest-quantum-nexus-pnwer-two-year-partnership/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 12:53:58 +0000",
-      "published_ts": 1797512038,
-      "summary": "Insider Brief The Northwest Quantum Nexus (NQN) and the Pacific Northwest Economic Region (PNWER) have signed a two-year MoU to coordinate quantum technology development across the Pacific Northwest and Western Canada. The agreement covers joint funding efforts, cross-border collaboration between re…"
-    },
-    {
       "title": "Scientists clear up the twisted history of corkscrew light",
       "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
       "source": "Phys.org — Quantum Physics",
@@ -192,14 +200,6 @@
       "published": "Thu, 10 Dec 2026 09:00:06 EST",
       "published_ts": 1796911206,
       "summary": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions."
-    },
-    {
-      "title": "Integrated quantum memory crosses the 90% efficiency benchmark",
-      "link": "https://phys.org/news/2026-12-quantum-memory-efficiency-benchmark.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 10 Dec 2026 08:20:03 EST",
-      "published_ts": 1796908803,
-      "summary": "Quantum technologies are systems that can process, store, gather or share information by leveraging quantum mechanical effects. Quantum computers and networks of connected quantum devices would greatly benefit from efficient quantum memories, systems that can reliably store quantum information and r…"
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
