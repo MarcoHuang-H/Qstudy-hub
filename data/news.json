@@ -1,6 +1,22 @@
 {
-  "generated_ts": 1797543834,
+  "generated_ts": 1797565451,
   "items": [
+    {
+      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+      "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 17 Dec 2026 17:10:01 EST",
+      "published_ts": 1797545401,
+      "summary": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of desc…"
+    },
+    {
+      "title": "Extreme cold advance paves the way for interconnected quantum computers",
+      "link": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 17 Dec 2026 17:00:04 EST",
+      "published_ts": 1797544804,
+      "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University o…"
+    },
     {
       "title": "A century of quantum spin: From probing protons to searching for dark matter",
       "link": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
@@ -304,22 +320,6 @@
       "published": "Thu, 10 Dec 2026 06:00:01 EST",
       "published_ts": 1796900401,
       "summary": "Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places."
-    },
-    {
-      "title": "NIR single-photon sources created at preselected locations mark a new step toward quantum communication",
-      "link": "https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 09 Dec 2026 16:30:02 EST",
-      "published_ts": 1796851802,
-      "summary": "Quantum communication technologies require light sources capable of emitting single particles of light, known as photons, exactly where they are needed. Conventional light sources, such as incandescent bulbs, LEDs and lasers, emit vast numbers of photons simultaneously, making it essential to develo…"
-    },
-    {
-      "title": "Quantum entanglement between free electrons and photons generated for the first time",
-      "link": "https://phys.org/news/2026-12-quantum-entanglement-free-electrons-photons.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 09 Dec 2026 13:40:09 EST",
-      "published_ts": 1796841609,
-      "summary": "Photons are the elementary particles of light, whether it comes from the sun, a lamp or a screen. Electrons are among the fundamental building blocks of matter. They enable chemical bonds, carry electric current and can generate light by emitting photons. How these two ubiquitous particles interact…"
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
