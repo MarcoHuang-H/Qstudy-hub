@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1797629485,
+  "generated_ts": 1797651598,
   "items": [
+    {
+      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "link": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Fri, 18 Dec 2026 18:00:01 EST",
+      "published_ts": 1797634801,
+      "summary": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic fields. A new review…"
+    },
     {
       "title": "Reading hidden polarization patterns with quantum light",
       "link": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
@@ -192,14 +200,6 @@
       "published": "Thu, 10 Dec 2026 13:20:01 EST",
       "published_ts": 1796926801,
       "summary": "Quantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a superposition of exponen…"
-    },
-    {
-      "title": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
-      "link": "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 10 Dec 2026 09:00:06 EST",
-      "published_ts": 1796911206,
-      "summary": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions."
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
