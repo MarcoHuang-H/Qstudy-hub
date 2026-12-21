@@ -1,6 +1,70 @@
 {
-  "generated_ts": 1797824698,
+  "generated_ts": 1797861781,
   "items": [
+    {
+      "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
+      "link": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 12:55:21 +0000",
+      "published_ts": 1797857721,
+      "summary": "Insider Brief Pasqal and FPT Corporation signed a seven-year agreement to deploy a 140-qubit neutral-atom quantum computer in Vietnam and offer quantum computing services across Asia. Expected to become operational in 2027, the Orion Gamma system will be Vietnam’s first quantum computer with more th…"
+    },
+    {
+      "title": "D-Wave Announces Seven Investor and Industry Events for Q1 2027",
+      "link": "https://thequantuminsider.com/2026/12/21/d-wave-seven-investor-industry-events-q1-2027/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 12:46:31 +0000",
+      "published_ts": 1797857191,
+      "summary": "Insider Brief D-Wave Quantum announced plans to participate in seven investor and industry conferences during the first quarter of 2027. The schedule includes investor events hosted by Rosenblatt, Needham, Susquehanna, Cantor, StoneX and Morgan Stanley. D-Wave will also host its Qubits 2027 quantum…"
+    },
+    {
+      "title": "2026’s 10 Most Popular Quantum Tech Stories on TQI",
+      "link": "https://thequantuminsider.com/2026/12/21/2026s-10-most-popular-quantum-tech-stories-on-tqi/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 11:52:46 +0000",
+      "published_ts": 1797853966,
+      "summary": "Each December we look back at the stories readers of The Quantum Insider chose to read most. Our editors don&#8217;t pick this list. It ranks the ten news stories published in 2026 that drew the most readers on our site between January 1 and December 12. Guides and explainers have a list of their ow…"
+    },
+    {
+      "title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
+      "link": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 10:56:32 +0000",
+      "published_ts": 1797850592,
+      "summary": "Insider Brief Andhra Pradesh is set to unveil India&#8217;s first domestically designed quantum chip at the Quantum Leap Day event in Vijayawada on December 21. The event will feature announcements covering quantum chip manufacturing, exports, control systems, software, cybersecurity and secure quan…"
+    },
+    {
+      "title": "Seoul Plans 14.3 Billion Won Investment in Quantum Industry for 2027",
+      "link": "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 10:38:53 +0000",
+      "published_ts": 1797849533,
+      "summary": "Insider Brief Seoul plans to invest 14.3 billion won in its quantum industry next year as part of a wider 63.1 billion won strategy running through 2030. The 2027 budget will support 11 projects covering industrial applications, technology development, commercialisation, research infrastructure and…"
+    },
+    {
+      "title": "Germany Launches €9 Million Quantum Communication Project OrQa",
+      "link": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 09:42:36 +0000",
+      "published_ts": 1797846156,
+      "summary": "Insider Brief Germany’s BMFTR is funding the OrQa quantum communication project with approximately €9 million to accelerate the transfer of research results into practical applications. The four-year project aims to strengthen cooperation across Germany’s quantum communication ecosystem and address…"
+    },
+    {
+      "title": "Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test",
+      "link": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 09:28:50 +0000",
+      "published_ts": 1797845330,
+      "summary": "Guest Post By Hassan Faizan, X-Labs Senior Security Researcher. For the past few years, there has been growing concern about the impact of quantum computing on modern cryptography. Governments, security researchers and technology companies are already working toward adopting post-quantum cryptograph…"
+    },
+    {
+      "title": "A 72-year-old invention could unlock more powerful quantum computers",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+      "source": "ScienceDaily — Quantum Computers",
+      "published": "Sat, 19 Dec 2026 09:11:11 EST",
+      "published_ts": 1797689471,
+      "summary": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several l…"
+    },
     {
       "title": "What is fluctuation engineering? How light in the dark can reshape materials",
       "link": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
@@ -50,46 +114,6 @@
       "summary": "Insider Brief Alice &#38; Bob has published new research reducing the estimated logical resources required for Shor&#8217;s algorithm to factor an RSA-2048 key. Its time-efficient design requires 1,388 logical qubits, while a space-efficient alternative reduces the requirement to approximately 1,200…"
     },
     {
-      "title": "Scientists Demonstrate Quantum Spin Control Inside Living Human Cells at Room Temperature",
-      "link": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 18 Dec 2026 12:41:26 +0000",
-      "published_ts": 1797597686,
-      "summary": "Insider’s Brief Researchers have demonstrated coherent control of electron spins in an engineered fluorescent protein inside living human cells at room temperature, a step toward developing genetically encoded quantum sensors. The team developed a technique that converts short-lived quantum activity…"
-    },
-    {
-      "title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
-      "link": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 18 Dec 2026 10:50:24 +0000",
-      "published_ts": 1797591024,
-      "summary": "Insider Brief Classiq and Inserimex have signed a strategic partnership in Hanoi to support Vietnam&#8217;s national quantum programme and advance the country&#8217;s quantum computing capabilities. The companies aim to develop local quantum software engineering talent, expand access to quantum soft…"
-    },
-    {
-      "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
-      "link": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 18 Dec 2026 09:00:38 +0000",
-      "published_ts": 1797584438,
-      "summary": "Insider Brief Quobly and STMicroelectronics presented a joint paper at IEDM 2026 detailing a platform that integrates silicon spin qubits and their control and readout electronics using a commercial semiconductor manufacturing process. The QSOI platform, built on STMicroelectronics’ 28-nanometer FD-…"
-    },
-    {
-      "title": "BAE Systems Wins $1.8 Million AFRL Contract for Quantum Sensing Testbed",
-      "link": "https://thequantuminsider.com/2026/12/18/bae-systems-1-8-million-air-force-quantum-sensing-contract/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 18 Dec 2026 07:20:00 +0000",
-      "published_ts": 1797578400,
-      "summary": "Insider Brief BAE Systems has received a $1.8 million contract from the Air Force Research Laboratory (AFRL) to develop the Distributed Rydberg Network Experimental Testbed (DRYNET) programme. The company will provide AFRL with a Rydberg quantum sensor to support new measurements for the U.S. Depart…"
-    },
-    {
-      "title": "EigenQ Appoints Kineret Muller to Strengthen Global Market Presence",
-      "link": "https://thequantuminsider.com/2026/12/18/eigenq-appoints-kineret-muller-vp-marketing-communications/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 18 Dec 2026 07:00:00 +0000",
-      "published_ts": 1797577200,
-      "summary": "Insider Brief EigenQ has appointed Kineret Muller as VP of Marketing, Communications, and Market Influence to lead its global marketing and communications activities. Muller brings more than 20 years of B2B experience across financial services, telecommunications and digital health, including roles…"
-    },
-    {
       "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
       "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
       "source": "Phys.org — Quantum Physics",
@@ -120,22 +144,6 @@
       "published": "Thu, 17 Dec 2026 09:40:03 EST",
       "published_ts": 1797518403,
       "summary": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assig…"
-    },
-    {
-      "title": "Chattanooga Quantum Collaborative Launches Quantum Power Prize",
-      "link": "https://thequantuminsider.com/2026/12/17/chattanooga-quantum-collaborative-quantum-power-prize/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 14:31:05 +0000",
-      "published_ts": 1797517865,
-      "summary": "Insider Brief The Chattanooga Quantum Collaborative and The Company Lab have launched The Quantum Power Prize, a competition inviting teams to develop quantum-enabled solutions for energy industry challenges. The competition will focus on three tracks: grid security, grid optimisation and grid forec…"
-    },
-    {
-      "title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
-      "link": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 17 Dec 2026 14:21:47 +0000",
-      "published_ts": 1797517307,
-      "summary": "Insider Brief QuSecure has appointed MIT mathematician Peter Shor, known for Shor&#8217;s algorithm, to its newly formed Scientific Advisory Board. Shor will advise the company on developments in quantum computing and cryptanalysis, including quantum error correction, fault tolerance and advances th…"
     },
     {
       "title": "Scientists clear up the twisted history of corkscrew light",
@@ -376,14 +384,6 @@
       "published": "Thu, 01 Oct 2026 09:17:13 EDT",
       "published_ts": 1790860633,
       "summary": "A proposed qubit made with superfluid helium could cut quantum computing error rates by around 100 times by shielding quantum information from common forms of electromagnetic noise. If experiments confirm the predictions, the technology could eventually work alongside today’s superconducting qubits…"
-    },
-    {
-      "title": "Caltech physicists finally measure a quantum energy ladder predicted 40 years ago",
-      "link": "https://www.sciencedaily.com/releases/2026/09/260928100554.htm",
-      "source": "ScienceDaily — Quantum Computers",
-      "published": "Wed, 30 Sep 2026 23:06:56 EDT",
-      "published_ts": 1790824016,
-      "summary": "Researchers have experimentally observed energy patterns that physicists have predicted for about 40 years. By arranging laser-trapped atoms into a quantum simulator, they recreated two different quantum tipping points and watched the atoms fall into the exact energy ratios predicted by theory. The…"
     },
     {
       "title": "Quantum teleportation breakthrough: Scientists crack a 25-year entanglement challenge",
