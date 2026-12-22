@@ -1,6 +1,54 @@
 {
-  "generated_ts": 1797919751,
+  "generated_ts": 1797964821,
   "items": [
+    {
+      "title": "From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions",
+      "link": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 22 Dec 2026 13:28:47 +0000",
+      "published_ts": 1797946127,
+      "summary": "Insider’s Brief China is expanding its national quantum technology strategy to pursue fault-tolerant quantum computing, integrated space-ground quantum communications and high-precision quantum sensing, according to a congressional commission. The commission warns that China is already collecting en…"
+    },
+    {
+      "title": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
+      "link": "https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 22 Dec 2026 13:21:19 +0000",
+      "published_ts": 1797945679,
+      "summary": "Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities. The proposed acquisition combines the companies&#8217; Rydberg atom-based sensing and photonics expertise to de…"
+    },
+    {
+      "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
+      "link": "https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 22 Dec 2026 13:04:23 +0000",
+      "published_ts": 1797944663,
+      "summary": "Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5 million to two Aalto University-led research programmes covering scalable quantum computing and very low Earth orbit satellites. The €9 million SQLab project will develop an autonomous quantum processing unit…"
+    },
+    {
+      "title": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding",
+      "link": "https://thequantuminsider.com/2026/12/22/canada-quantum-champions-program-phase-2-200-million/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 22 Dec 2026 12:55:10 +0000",
+      "published_ts": 1797944110,
+      "summary": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant quantum computing and strengthen Canada&…"
+    },
+    {
+      "title": "TQI’s 5 Most-Read Quantum Security Stories of 2026",
+      "link": "https://thequantuminsider.com/2026/12/22/tqis-5-most-read-quantum-security-stories-of-2026/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 22 Dec 2026 12:43:40 +0000",
+      "published_ts": 1797943420,
+      "summary": "As artificial intelligence and quantum computing matured in 2026, cryptography was &#8212; by no means an exaggeration and perhaps an understatement &#8212; one of the biggest topics in the quantum industry and unquestionably the biggest story in the quantum security sector. Here are the five securi…"
+    },
+    {
+      "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
+      "link": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 22 Dec 2026 08:00:00 +0000",
+      "published_ts": 1797926400,
+      "summary": "Insider Brief Merlin Cyber and Keyfactor have partnered to help U.S. federal agencies identify cryptographic risks and prepare for the transition to post-quantum cryptography. The partnership combines Keyfactor&#8216;s AgileSec cryptographic discovery and crypto-agility capabilities with Merlin Cybe…"
+    },
     {
       "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
       "link": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
@@ -34,30 +82,6 @@
       "summary": "Insider Brief Andhra Pradesh is set to unveil India&#8217;s first domestically designed quantum chip at the Quantum Leap Day event in Vijayawada on December 21. The event will feature announcements covering quantum chip manufacturing, exports, control systems, software, cybersecurity and secure quan…"
     },
     {
-      "title": "Seoul Plans 14.3 Billion Won Investment in Quantum Industry for 2027",
-      "link": "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 21 Dec 2026 10:38:53 +0000",
-      "published_ts": 1797849533,
-      "summary": "Insider Brief Seoul plans to invest 14.3 billion won in its quantum industry next year as part of a wider 63.1 billion won strategy running through 2030. The 2027 budget will support 11 projects covering industrial applications, technology development, commercialisation, research infrastructure and…"
-    },
-    {
-      "title": "Germany Launches €9 Million Quantum Communication Project OrQa",
-      "link": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 21 Dec 2026 09:42:36 +0000",
-      "published_ts": 1797846156,
-      "summary": "Insider Brief Germany’s BMFTR is funding the OrQa quantum communication project with approximately €9 million to accelerate the transfer of research results into practical applications. The four-year project aims to strengthen cooperation across Germany’s quantum communication ecosystem and address…"
-    },
-    {
-      "title": "Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test",
-      "link": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 21 Dec 2026 09:28:50 +0000",
-      "published_ts": 1797845330,
-      "summary": "Guest Post By Hassan Faizan, X-Labs Senior Security Researcher. For the past few years, there has been growing concern about the impact of quantum computing on modern cryptography. Governments, security researchers and technology companies are already working toward adopting post-quantum cryptograph…"
-    },
-    {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
       "source": "ScienceDaily — Quantum Computers",
@@ -82,36 +106,12 @@
       "summary": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can be focused more tightly than ordinary lig…"
     },
     {
-      "title": "EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks",
-      "link": "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 18 Dec 2026 19:00:09 +0000",
-      "published_ts": 1797620409,
-      "summary": "Insider Brief EigenOrbit has rerun published quantum resource estimates for factoring RSA-2048 and evaluated the cost formula for an Anthropic lattice algorithm, adding the results to its quantum threat register. Its analysis reproduced Craig Gidney&#8217;s 2025 RSA-2048 estimate and modelled how di…"
-    },
-    {
       "title": "Physicists discover a new way to control nuclear spins in silicon",
       "link": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
       "source": "Phys.org — Quantum Physics",
       "published": "Fri, 18 Dec 2026 09:40:06 EST",
       "published_ts": 1797604806,
       "summary": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external magnet…"
-    },
-    {
-      "title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
-      "link": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 18 Dec 2026 14:38:59 +0000",
-      "published_ts": 1797604739,
-      "summary": "Insider Brief Quantum Machines and Elevate Quantum are developing an open quantum testbed in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines&#8216; control electronics. The system will allow startups, researchers and industry partners to test and character…"
-    },
-    {
-      "title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
-      "link": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
-      "source": "The Quantum Insider",
-      "published": "Fri, 18 Dec 2026 14:15:00 +0000",
-      "published_ts": 1797603300,
-      "summary": "Insider Brief Alice &#38; Bob has published new research reducing the estimated logical resources required for Shor&#8217;s algorithm to factor an RSA-2048 key. Its time-efficient design requires 1,388 logical qubits, while a space-efficient alternative reduces the requirement to approximately 1,200…"
     },
     {
       "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
