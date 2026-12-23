@@ -1,6 +1,22 @@
 {
-  "generated_ts": 1798000508,
+  "generated_ts": 1798030804,
   "items": [
+    {
+      "title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+      "link": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+      "published_ts": 1798018957,
+      "summary": "It&#8217;s probably not fair to say that 2026 marked the start of the quantum industry. The industry has grown and evolved over the last few years. However, this list of ten business, government and funding stories published on The Quantum Insider in 2026 offers evidence that the industry is rapidly…"
+    },
+    {
+      "title": "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins",
+      "link": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 23 Dec 2026 07:00:00 +0000",
+      "published_ts": 1798009200,
+      "summary": "Insider Brief AUDC and Quantum Chain have signed an MoU to explore post-quantum cryptography-based stablecoin infrastructure across Australia and New Zealand. The proposed initiative will assess native issuance of AUDD and NZDSC on Quantum Chain&#8216;s blockchain, including security, transaction pe…"
+    },
     {
       "title": "Three time crystals on a chip lock into a shared rhythm",
       "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
@@ -66,126 +82,6 @@
       "summary": "Insider Brief Merlin Cyber and Keyfactor have partnered to help U.S. federal agencies identify cryptographic risks and prepare for the transition to post-quantum cryptography. The partnership combines Keyfactor&#8216;s AgileSec cryptographic discovery and crypto-agility capabilities with Merlin Cybe…"
     },
     {
-      "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
-      "link": "https://arxiv.org/abs/2612.31381",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31381v1 Announce Type: new  Abstract: Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations. We experimentally benchmark both approaches using three-qub…"
-    },
-    {
-      "title": "A Simple Dilemma for QBism",
-      "link": "https://arxiv.org/abs/2612.31385",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31385v1 Announce Type: new  Abstract: I use a simple operational scenario to set out a dilemma for the epistemology of QBism, arguing that if that quantum states are always purely subjective, then either observers cannot use experiments to provide empirical support for the quantum formali…"
-    },
-    {
-      "title": "Multiplexed State Preparation by CORDIC Arithmetic for the Periodic Poisson Isometry",
-      "link": "https://arxiv.org/abs/2612.31398",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31398v1 Announce Type: new  Abstract: In a quantum linear solver for a two-dimensional periodic Poisson problem on an $N \\times N$ mesh of bilinear elements, preconditioned by the Laplacian, the preconditioned operator is block-encoded through a matrix $\\mat V$. Under the Fourier transfor…"
-    },
-    {
-      "title": "Amortized Quantum Layer Training for Language Models",
-      "link": "https://arxiv.org/abs/2612.31419",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31419v1 Announce Type: new  Abstract: The integration of quantum computing with large language models has been gaining significant research interest. Recent studies have shown that replacing linear projection layers in LLM components with parameterized quantum circuits results in similar…"
-    },
-    {
-      "title": "Calibrating differential quantum sensors: Statistical parameter estimation, theory of accuracy, calibration techniques and precision limits",
-      "link": "https://arxiv.org/abs/2612.31453",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31453v1 Announce Type: new  Abstract: Quantum sensors promise substantial advancements in fundamental physics and practical applications. However, even differential configurations and sensor arrays remain susceptible to technical noise, particularly during field deployment, limiting their…"
-    },
-    {
-      "title": "Universal Effects of Tidal Curvature on Radiative Decay of Multilevel Emitters",
-      "link": "https://arxiv.org/abs/2612.31461",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31461v1 Announce Type: new  Abstract: How quickly an excited atom emits light depends on its electromagnetic surroundings as well as on its internal structure. Spacetime curvature can alter an atom's energy levels and transition dipole moments through tidal deformation, as well as the ele…"
-    },
-    {
-      "title": "On Lindblad dynamics under normalized generators",
-      "link": "https://arxiv.org/abs/2612.31474",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31474v1 Announce Type: new  Abstract: We introduce a framework to quantify the cost of implementing Lindblad dynamics based on the operator norms of the corresponding generators, which can be regarded as a resource. In particular, we present lower bounds on the conversion time under Lindb…"
-    },
-    {
-      "title": "Finite-size performance of decoded quantum interferometry",
-      "link": "https://arxiv.org/abs/2612.31481",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31481v1 Announce Type: new  Abstract: Decoded quantum interferometry (DQI) is a quantum algorithm for combinatorial optimization based on a duality between optimization and coding theory, whose application to the optimal polynomial intersection (OPI) problem suggests an advantage over cla…"
-    },
-    {
-      "title": "Quantum algorithm for computing radiative opacities of hot dense plasmas",
-      "link": "https://arxiv.org/abs/2612.31491",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31491v1 Announce Type: new  Abstract: Radiative opacity characterizes energy transport in high-energy-density matter, from the radiation drive of inertial confinement fusion and X-ray free-electron laser experiments to the solar interior near the base of the convection zone. However, disc…"
-    },
-    {
-      "title": "Reconfigurable four-photon entanglement from a telecom C-band quantum dot",
-      "link": "https://arxiv.org/abs/2612.31499",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31499v1 Announce Type: new  Abstract: Quantum dots emitting directly in the telecom C-band are a prime photon source for photonic quantum technologies. While the generation of indistinguishable single photons from such devices has been demonstrated, the generation of multi-photon entangle…"
-    },
-    {
-      "title": "Efficient quantum control of the intrinsic nuclear spin in an NV-NV pair in diamond",
-      "link": "https://arxiv.org/abs/2612.31502",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31502v1 Announce Type: new  Abstract: Nitrogen-vacancy (NV) centers in diamond are a promising platform for quantum technologies with the potential to construct large hybrid quantum registers. Scalability while maintaining high fidelity of operations requires efficient controls of both NV…"
-    },
-    {
-      "title": "Entangling telecom quantum-dot photons on a silicon chip in a deployed network",
-      "link": "https://arxiv.org/abs/2612.31508",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31508v1 Announce Type: new  Abstract: Quantum networks promise secure communication and the delegation of computations to remote quantum servers. Their nodes must work with existing fibre infrastructure. Quantum dots emit single photons on demand at telecom wavelengths, and silicon photon…"
-    },
-    {
-      "title": "A hybrid quantum-classical method based on a higher-order Ising model for finding lattice configurations without axis-aligned squares or cubes",
-      "link": "https://arxiv.org/abs/2612.31516",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31516v1 Announce Type: new  Abstract: We study the combinatorial problem of marking the maximum number of sites on a square or cubic integer lattice without marking all vertices of any axis-aligned square or cube. In spin variables, these geometric constraints map directly to an Ising Ham…"
-    },
-    {
-      "title": "Inverse design of optical neural networks with gate-based quantum computers",
-      "link": "https://arxiv.org/abs/2612.31518",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31518v1 Announce Type: new  Abstract: Designing optical neural networks requires computationally intensive optimisation, while exploring alternative architectures can demand costly experimental modifications. Here, we introduce a modular, programmable quantum circuit platform for the inve…"
-    },
-    {
-      "title": "Localizing SLD Geometry for Measurement-Efficient Quantum Natural Gradient under Circuit Noise",
-      "link": "https://arxiv.org/abs/2612.31576",
-      "source": "arXiv — quant-ph (latest)",
-      "published": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "published_ts": 1797915600,
-      "summary": "arXiv:2612.31576v1 Announce Type: new  Abstract: Variational quantum circuits generally produce mixed states in the presence of circuit noise. Quantum natural gradient (QNG) accounts for this mixed-state geometry using the symmetric-logarithmic-derivative (SLD) quantum Fisher information matrix, who…"
-    },
-    {
       "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
       "link": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
       "source": "The Quantum Insider",
@@ -200,22 +96,6 @@
       "published": "Mon, 21 Dec 2026 12:46:31 +0000",
       "published_ts": 1797857191,
       "summary": "Insider Brief D-Wave Quantum announced plans to participate in seven investor and industry conferences during the first quarter of 2027. The schedule includes investor events hosted by Rosenblatt, Needham, Susquehanna, Cantor, StoneX and Morgan Stanley. D-Wave will also host its Qubits 2027 quantum…"
-    },
-    {
-      "title": "2026’s 10 Most Popular Quantum Tech Stories on TQI",
-      "link": "https://thequantuminsider.com/2026/12/21/2026s-10-most-popular-quantum-tech-stories-on-tqi/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 21 Dec 2026 11:52:46 +0000",
-      "published_ts": 1797853966,
-      "summary": "Each December we look back at the stories readers of The Quantum Insider chose to read most. Our editors don&#8217;t pick this list. It ranks the ten news stories published in 2026 that drew the most readers on our site between January 1 and December 12. Guides and explainers have a list of their ow…"
-    },
-    {
-      "title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
-      "link": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 21 Dec 2026 10:56:32 +0000",
-      "published_ts": 1797850592,
-      "summary": "Insider Brief Andhra Pradesh is set to unveil India&#8217;s first domestically designed quantum chip at the Quantum Leap Day event in Vijayawada on December 21. The event will feature announcements covering quantum chip manufacturing, exports, control systems, software, cybersecurity and secure quan…"
     },
     {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
