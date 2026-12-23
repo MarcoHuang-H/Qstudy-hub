@@ -1,6 +1,54 @@
 {
-  "generated_ts": 1798030804,
+  "generated_ts": 1798065016,
   "items": [
+    {
+      "title": "Physicists use light to 'see' an atom, without actually illuminating it",
+      "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Wed, 23 Dec 2026 16:40:03 EST",
+      "published_ts": 1798062003,
+      "summary": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale."
+    },
+    {
+      "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+      "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Wed, 23 Dec 2026 14:00:01 EST",
+      "published_ts": 1798052401,
+      "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Th…"
+    },
+    {
+      "title": "Physicists use light to “see” an atom, without actually illuminating it",
+      "link": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "source": "MIT News — Quantum Computing",
+      "published": "Wed, 23 Dec 2026 12:30:00 -0500",
+      "published_ts": 1798047000,
+      "summary": "Offering a nondestructive way to measure an atom’s quantum state, the technique could speed up the read-out step in future quantum computers."
+    },
+    {
+      "title": "Tiny quantum device turns hidden shifts in light into visible images",
+      "link": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Wed, 23 Dec 2026 11:40:02 EST",
+      "published_ts": 1798044002,
+      "summary": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they can…"
+    },
+    {
+      "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
+      "link": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Wed, 23 Dec 2026 11:00:06 EST",
+      "published_ts": 1798041606,
+      "summary": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012."
+    },
+    {
+      "title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+      "link": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 23 Dec 2026 15:05:40 +0000",
+      "published_ts": 1798038340,
+      "summary": "Insider Brief Researchers at Waseda University and RIKEN developed a fiber-optic quantum interface connecting more than 100 individually addressable atoms to a single optical nanofiber. The team used 200 optical tweezers to trap an average of 155 cesium atoms, achieving trapping times of up to 460 m…"
+    },
     {
       "title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
       "link": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
@@ -16,6 +64,126 @@
       "published": "Wed, 23 Dec 2026 07:00:00 +0000",
       "published_ts": 1798009200,
       "summary": "Insider Brief AUDC and Quantum Chain have signed an MoU to explore post-quantum cryptography-based stablecoin infrastructure across Australia and New Zealand. The proposed initiative will assess native issuance of AUDD and NZDSC on Quantum Chain&#8216;s blockchain, including security, transaction pe…"
+    },
+    {
+      "title": "When more trials require more information per trial",
+      "link": "https://arxiv.org/abs/2612.35536",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35536v1 Announce Type: new  Abstract: Experimental design usually asks how many trials an instrument needs. However, more trials can require more information per trial. With sensing, noise, hypotheses and false-positive limit fixed, we determine the fewest per-trial readout outcomes neede…"
+    },
+    {
+      "title": "Few-photon scattering with time-modulated emitters in structured waveguides",
+      "link": "https://arxiv.org/abs/2612.35606",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35606v1 Announce Type: new  Abstract: Photon scattering from quantum emitters in structured waveguides, i.e., waveguides with a non-trivial energy dispersion, is a powerful way to generate non-classical states of light, although energy conservation constrains the photonic correlations tha…"
+    },
+    {
+      "title": "Time-optimal unital dynamics for a single qubit",
+      "link": "https://arxiv.org/abs/2612.35614",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35614v1 Announce Type: new  Abstract: We derive exact time-optimal state-conversion strategies for a single qubit under unital Lindblad dynamics bounded by a resource norm that separately weights Hamiltonian and dissipative contributions. The minimum conversion time becomes an asymmetric…"
+    },
+    {
+      "title": "Error correction from sequentially emitted random matrix product codes",
+      "link": "https://arxiv.org/abs/2612.35617",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35617v1 Announce Type: new  Abstract: We study the protection of quantum information encoded into matrix product states (MPS), as generated by sequential photon generation from a register of quantum emitters. Alternating random unitaries on the emitter register with photon emissions, the…"
+    },
+    {
+      "title": "Absence of exponential dephasing in two-dimensional diffusive quantum systems",
+      "link": "https://arxiv.org/abs/2612.35630",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35630v1 Announce Type: new  Abstract: How effectively can a chaotic many-body system act as a thermal bath? We investigate this question in two spatial dimensions by coupling a single spin to a chaotic diffusive quantum system (the bath). For charge-conserving random unitary circuits, we…"
+    },
+    {
+      "title": "The Algebraic Geometry of Frustration-Free Ferromagnets: From Ground State Manifolds to Unitary Designs",
+      "link": "https://arxiv.org/abs/2612.35639",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35639v1 Announce Type: new  Abstract: We study the ground states of frustration-free Hamiltonians and give simple sufficient algebraic conditions for determining whether the ground state space is spanned by a (generally continuous) family of uniform product states, i.e., product states wi…"
+    },
+    {
+      "title": "Multi-seed Krylov complexity and Ruelle-Pollicott resonances of Floquet evolution",
+      "link": "https://arxiv.org/abs/2612.35643",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35643v1 Announce Type: new  Abstract: Krylov basis provides a convenient description for operator dynamics, but assigns an unnaturally large complexity to distant simple operators and fails to capture the spatial structure of correlations. We show that these drawbacks can be fixed using t…"
+    },
+    {
+      "title": "Sequence Dependence in the Partial Distillation of Graph States",
+      "link": "https://arxiv.org/abs/2612.35645",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35645v1 Announce Type: new  Abstract: Conventional graph state purification consumes multiple copies of the target. For large graphs, even a second copy can be difficult to prepare and distribute with sufficient fidelity. We use the term partial distillation for protocols that purify a si…"
+    },
+    {
+      "title": "Green's function quantum impurity solvers for dynamical mean-field theory on neutral-atom arrays with realistic noise",
+      "link": "https://arxiv.org/abs/2612.35649",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35649v1 Announce Type: new  Abstract: Quantum computers provide direct access to the real-time evolution of strongly correlated impurity models, allowing extraction of the Green's functions required by dynamical mean-field theory. On current quantum platforms, gate errors and finite sampl…"
+    },
+    {
+      "title": "Hierarchical post-selection of resource states for the RHG lattice",
+      "link": "https://arxiv.org/abs/2612.35651",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35651v1 Announce Type: new  Abstract: We introduce hierarchical post-selection (HPS) for measurement-based quantum computation on the Raussendorf--Harrington--Goyal (RHG) lattice. By selectively replacing independently prepared resource states based solely on syndrome counts, we demonstra…"
+    },
+    {
+      "title": "Quantum Steady States under Resetting: Sharp Restart Is Optimal",
+      "link": "https://arxiv.org/abs/2612.35658",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35658v1 Announce Type: new  Abstract: Resetting a quantum system at random times drives it into a steady state that can carry entanglement absent from the reset state. We show that for unconditional renewal resetting every steady state is a size-biased mixture of the time averages generat…"
+    },
+    {
+      "title": "Synchronistic quantum correlations",
+      "link": "https://arxiv.org/abs/2612.35674",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35674v1 Announce Type: new  Abstract: Building on the notion of synchronized dynamics introduced by Lie and Kwon for interferometric probes of open quantum systems, we investigate how synchronistic effects manifest in sequential measurements of non-interacting systems running in parallel.…"
+    },
+    {
+      "title": "Extensive Nonstabilizerness of Exact Infinite-Temperature Eigenstates",
+      "link": "https://arxiv.org/abs/2612.35684",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35684v1 Announce Type: new  Abstract: Eigenstates of nonintegrable many-body systems are expected to be locally thermal, but few such eigenstates are known in closed form. In a local two-body Hamiltonian of N spins, an argument based on the energy variance shows that every eigenstate has…"
+    },
+    {
+      "title": "Optimally engineering two-photon bosonic states with heralded linear optics",
+      "link": "https://arxiv.org/abs/2612.35688",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35688v1 Announce Type: new  Abstract: Photonic platforms combining single-photon sources, programmable linear-optical circuits, and single-photon detectors offer a versatile route to engineer and control multiphoton states for quantum technologies. Measurement-induced nonlinearities exten…"
+    },
+    {
+      "title": "Generalized coherent states with matrix arguments and applications in quantum information",
+      "link": "https://arxiv.org/abs/2612.35697",
+      "source": "arXiv — quant-ph (latest)",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "published_ts": 1798002000,
+      "summary": "arXiv:2612.35697v1 Announce Type: new  Abstract: In this work, we construct a new type of truncated generalized coherent states that take a square matrix as argument which is a linear combination of Fock projectors, with the coefficients being independent complex variables. These coherent states sat…"
     },
     {
       "title": "Three time crystals on a chip lock into a shared rhythm",
@@ -88,14 +256,6 @@
       "published": "Mon, 21 Dec 2026 12:55:21 +0000",
       "published_ts": 1797857721,
       "summary": "Insider Brief Pasqal and FPT Corporation signed a seven-year agreement to deploy a 140-qubit neutral-atom quantum computer in Vietnam and offer quantum computing services across Asia. Expected to become operational in 2027, the Orion Gamma system will be Vietnam’s first quantum computer with more th…"
-    },
-    {
-      "title": "D-Wave Announces Seven Investor and Industry Events for Q1 2027",
-      "link": "https://thequantuminsider.com/2026/12/21/d-wave-seven-investor-industry-events-q1-2027/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 21 Dec 2026 12:46:31 +0000",
-      "published_ts": 1797857191,
-      "summary": "Insider Brief D-Wave Quantum announced plans to participate in seven investor and industry conferences during the first quarter of 2027. The schedule includes investor events hosted by Rosenblatt, Needham, Susquehanna, Cantor, StoneX and Morgan Stanley. D-Wave will also host its Qubits 2027 quantum…"
     },
     {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
@@ -176,38 +336,6 @@
       "published": "Wed, 16 Dec 2026 07:00:11 EST",
       "published_ts": 1797422411,
       "summary": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using electromagnetic oscillations, whose frequency is stabilized against an atomic transitio…"
-    },
-    {
-      "title": "X-ray method reveals hidden defects in qubits",
-      "link": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 15 Dec 2026 17:00:06 EST",
-      "published_ts": 1797372006,
-      "summary": "Quantum computers promise big advances, but their performance depends on their smallest, most fragile components—qubits. In a study published in Physical Review Applied, a team led by the U.S. Department of Energy's (DOE) SLAC National Accelerator Laboratory demonstrated a new method to investigate…"
-    },
-    {
-      "title": "New experiment challenges 125-year-old theory of how light reflects off metals",
-      "link": "https://phys.org/news/2026-12-year-theory-metals.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 14 Dec 2026 13:40:10 EST",
-      "published_ts": 1797273610,
-      "summary": "An experiment conducted by physicist Umar Mohideen at UC Riverside and colleagues shows that a 125-year-old foundational formula used to predict how light reflects off metallic surfaces fails under specific conditions. The findings, published in Physical Review A, offer a long-awaited explanation fo…"
-    },
-    {
-      "title": "Chaotic quantum systems could make the most precise stopwatches",
-      "link": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 11 Dec 2026 15:20:06 EST",
-      "published_ts": 1797020406,
-      "summary": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one part—a hallmark of quantum chaos. Even so, a small part of…"
-    },
-    {
-      "title": "The surface qubit: New quantum sensor gets closer to its targets",
-      "link": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 10 Dec 2026 17:30:01 EST",
-      "published_ts": 1796941801,
-      "summary": "Quantum sensors can detect tiny magnetic fields, individual molecules and the spins of atoms and electrons. To work best, though, they need to get close to what they're measuring, and most of today's sensors are stuck inside the crystals that make them work."
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
@@ -432,14 +560,6 @@
       "published": "Wed, 05 Aug 2026 11:00:00 -0400",
       "published_ts": 1785942000,
       "summary": "A new technique produces wafer-scale samples, overcoming a major roadblock to using these materials in quantum technologies."
-    },
-    {
-      "title": "Connecting students with the future of microelectronics",
-      "link": "https://news.mit.edu/2026/connecting-students-future-microelectronics-0803",
-      "source": "MIT News — Quantum Computing",
-      "published": "Mon, 03 Aug 2026 13:30:00 -0400",
-      "published_ts": 1785778200,
-      "summary": "The 2026 NEMC Hub-sponsored externship gave students access to world-class research, advanced semiconductor manufacturing, and professionals driving innovation across the Northeast."
     }
   ]
 }
