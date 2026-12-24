@@ -1,6 +1,22 @@
 {
-  "generated_ts": 1798087267,
+  "generated_ts": 1798117662,
   "items": [
+    {
+      "title": "TQI’s Top Quantum Research Stories of 2026",
+      "link": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 24 Dec 2026 12:00:52 +0000",
+      "published_ts": 1798113652,
+      "summary": "Research is centered at the heart of the quantum industry. It&#8217;s not a complete exaggeration to suggest that the success of quantum companies is based &#8212; and will be based &#8212; on advances in science. But, this goes beyond that. Over the years, research stories have been among the most…"
+    },
+    {
+      "title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
+      "link": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 24 Dec 2026 11:41:40 +0000",
+      "published_ts": 1798112500,
+      "summary": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to connect with friends, family and work cont…"
+    },
     {
       "title": "Physicists use light to 'see' an atom, without actually illuminating it",
       "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
@@ -120,22 +136,6 @@
       "published": "Tue, 22 Dec 2026 12:43:40 +0000",
       "published_ts": 1797943420,
       "summary": "As artificial intelligence and quantum computing matured in 2026, cryptography was &#8212; by no means an exaggeration and perhaps an understatement &#8212; one of the biggest topics in the quantum industry and unquestionably the biggest story in the quantum security sector. Here are the five securi…"
-    },
-    {
-      "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
-      "link": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 22 Dec 2026 08:00:00 +0000",
-      "published_ts": 1797926400,
-      "summary": "Insider Brief Merlin Cyber and Keyfactor have partnered to help U.S. federal agencies identify cryptographic risks and prepare for the transition to post-quantum cryptography. The partnership combines Keyfactor&#8216;s AgileSec cryptographic discovery and crypto-agility capabilities with Merlin Cybe…"
-    },
-    {
-      "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
-      "link": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 21 Dec 2026 12:55:21 +0000",
-      "published_ts": 1797857721,
-      "summary": "Insider Brief Pasqal and FPT Corporation signed a seven-year agreement to deploy a 140-qubit neutral-atom quantum computer in Vietnam and offer quantum computing services across Asia. Expected to become operational in 2027, the Orion Gamma system will be Vietnam’s first quantum computer with more th…"
     },
     {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
