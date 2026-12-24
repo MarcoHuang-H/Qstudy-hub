@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1798117662,
+  "generated_ts": 1798151200,
   "items": [
+    {
+      "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+      "link": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Thu, 24 Dec 2026 12:20:01 EST",
+      "published_ts": 1798132801,
+      "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept…"
+    },
     {
       "title": "TQI’s Top Quantum Research Stories of 2026",
       "link": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
@@ -208,14 +216,6 @@
       "published": "Wed, 16 Dec 2026 14:20:08 EST",
       "published_ts": 1797448808,
       "summary": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics."
-    },
-    {
-      "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
-      "link": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 16 Dec 2026 07:00:11 EST",
-      "published_ts": 1797422411,
-      "summary": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using electromagnetic oscillations, whose frequency is stabilized against an atomic transitio…"
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
