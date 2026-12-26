@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1798287596,
+  "generated_ts": 1798319938,
   "items": [
+    {
+      "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+      "link": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+      "source": "The Quantum Insider",
+      "published": "Sat, 26 Dec 2026 13:04:10 +0000",
+      "published_ts": 1798290250,
+      "summary": "Insider brief Scott Pakin, a computer scientist at Los Alamos National Laboratory and chief scientist on the Quantum Science Center’s leadership team, calls today’s quantum computers “interesting toys” and “physics experiments” in the latest episode of The Quantum Kid. He expects quantum computers a…"
+    },
     {
       "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
       "link": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
@@ -136,14 +144,6 @@
       "published": "Tue, 22 Dec 2026 12:55:10 +0000",
       "published_ts": 1797944110,
       "summary": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant quantum computing and strengthen Canada&…"
-    },
-    {
-      "title": "TQI’s 5 Most-Read Quantum Security Stories of 2026",
-      "link": "https://thequantuminsider.com/2026/12/22/tqis-5-most-read-quantum-security-stories-of-2026/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 22 Dec 2026 12:43:40 +0000",
-      "published_ts": 1797943420,
-      "summary": "As artificial intelligence and quantum computing matured in 2026, cryptography was &#8212; by no means an exaggeration and perhaps an understatement &#8212; one of the biggest topics in the quantum industry and unquestionably the biggest story in the quantum security sector. Here are the five securi…"
     },
     {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
