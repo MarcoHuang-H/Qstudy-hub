@@ -1,6 +1,38 @@
 {
-  "generated_ts": 1798432173,
+  "generated_ts": 1798471600,
   "items": [
+    {
+      "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
+      "link": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Mon, 28 Dec 2026 06:40:01 EST",
+      "published_ts": 1798458001,
+      "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particl…"
+    },
+    {
+      "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
+      "link": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 28 Dec 2026 09:12:11 +0000",
+      "published_ts": 1798449131,
+      "summary": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design, testing, post-quantum security operations in…"
+    },
+    {
+      "title": "Where Is Quantum Headed in 2027? We Asked the Experts",
+      "link": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 28 Dec 2026 08:57:07 +0000",
+      "published_ts": 1798448227,
+      "summary": "One of our end&#8211;of-year traditions at The Quantum Insider is to gather quantum-related predictions about the upcoming year from experts around the world. The list has grown from just a few &#8212; that were gathered primarily through a combination of groveling and multiple emails &#8212; to thi…"
+    },
+    {
+      "title": "Guest Post: Quantum Computing Predictions for 2027",
+      "link": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/",
+      "source": "The Quantum Insider",
+      "published": "Mon, 28 Dec 2026 08:00:00 +0000",
+      "published_ts": 1798444800,
+      "summary": "Guest Post By Dr Ellen Devereux, Chief Quantum Strategist at Fsas Technologies, a Fujitsu Company. For years, quantum computing (QC) has been discussed in extremes. Either it is portrayed as a revolutionary force about to  transform industries overnight, or it is dismissed as a distant scientific ex…"
+    },
     {
       "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
       "link": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
@@ -122,30 +154,6 @@
       "summary": "Insider’s Brief China is expanding its national quantum technology strategy to pursue fault-tolerant quantum computing, integrated space-ground quantum communications and high-precision quantum sensing, according to a congressional commission. The commission warns that China is already collecting en…"
     },
     {
-      "title": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
-      "link": "https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 22 Dec 2026 13:21:19 +0000",
-      "published_ts": 1797945679,
-      "summary": "Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities. The proposed acquisition combines the companies&#8217; Rydberg atom-based sensing and photonics expertise to de…"
-    },
-    {
-      "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
-      "link": "https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 22 Dec 2026 13:04:23 +0000",
-      "published_ts": 1797944663,
-      "summary": "Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5 million to two Aalto University-led research programmes covering scalable quantum computing and very low Earth orbit satellites. The €9 million SQLab project will develop an autonomous quantum processing unit…"
-    },
-    {
-      "title": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding",
-      "link": "https://thequantuminsider.com/2026/12/22/canada-quantum-champions-program-phase-2-200-million/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 22 Dec 2026 12:55:10 +0000",
-      "published_ts": 1797944110,
-      "summary": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant quantum computing and strengthen Canada&…"
-    },
-    {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
       "source": "ScienceDaily — Quantum Computers",
@@ -208,14 +216,6 @@
       "published": "Thu, 17 Dec 2026 09:40:03 EST",
       "published_ts": 1797518403,
       "summary": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assig…"
-    },
-    {
-      "title": "Scientists clear up the twisted history of corkscrew light",
-      "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 16 Dec 2026 14:20:08 EST",
-      "published_ts": 1797448808,
-      "summary": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics."
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
