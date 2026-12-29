@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1798471600,
+  "generated_ts": 1798507585,
   "items": [
+    {
+      "title": "Researchers propose a new method for detecting quantum coherence",
+      "link": "https://phys.org/news/2026-12-method-quantum-coherence.html",
+      "source": "Phys.org — Quantum Physics",
+      "published": "Mon, 28 Dec 2026 10:40:01 EST",
+      "published_ts": 1798472401,
+      "summary": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validatin…"
+    },
     {
       "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
       "link": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
@@ -208,14 +216,6 @@
       "published": "Thu, 17 Dec 2026 14:20:01 EST",
       "published_ts": 1797535201,
       "summary": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the jour…"
-    },
-    {
-      "title": "New research shows quantum contextuality on large scale",
-      "link": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 17 Dec 2026 09:40:03 EST",
-      "published_ts": 1797518403,
-      "summary": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assig…"
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
