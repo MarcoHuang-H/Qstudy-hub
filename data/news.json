@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1798554437,
+  "generated_ts": 1798585214,
   "items": [
+    {
+      "title": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+      "link": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 29 Dec 2026 17:44:02 +0000",
+      "published_ts": 1798566242,
+      "summary": "Insider brief In October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many. Some errors come from outside the machine: cosmic rays hit one set of test qubits about every ten minutes. Better e…"
+    },
     {
       "title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
       "link": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance/",
@@ -16,22 +24,6 @@
       "published": "Tue, 29 Dec 2026 09:22:55 +0000",
       "published_ts": 1798536175,
       "summary": "Insider Brief Researchers developed an error-correction algorithm that reduced logical error rates by up to 78 times in simulations of neutral-atom quantum computers where atom loss was the sole source of error. The algorithm improves decoding accuracy by accounting for the physical constraint that…"
-    },
-    {
-      "title": "Researchers propose a new method for detecting quantum coherence",
-      "link": "https://phys.org/news/2026-12-method-quantum-coherence.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 28 Dec 2026 10:40:01 EST",
-      "published_ts": 1798472401,
-      "summary": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validatin…"
-    },
-    {
-      "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
-      "link": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Mon, 28 Dec 2026 06:40:01 EST",
-      "published_ts": 1798458001,
-      "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particl…"
     },
     {
       "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
@@ -66,14 +58,6 @@
       "summary": "Insider brief Scott Pakin, a computer scientist at Los Alamos National Laboratory and chief scientist on the Quantum Science Center’s leadership team, calls today’s quantum computers “interesting toys” and “physics experiments” in the latest episode of The Quantum Kid. He expects quantum computers a…"
     },
     {
-      "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
-      "link": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 24 Dec 2026 12:20:01 EST",
-      "published_ts": 1798132801,
-      "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept…"
-    },
-    {
       "title": "TQI’s Top Quantum Research Stories of 2026",
       "link": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
       "source": "The Quantum Insider",
@@ -90,44 +74,12 @@
       "summary": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to connect with friends, family and work cont…"
     },
     {
-      "title": "Physicists use light to 'see' an atom, without actually illuminating it",
-      "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 23 Dec 2026 16:40:03 EST",
-      "published_ts": 1798062003,
-      "summary": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale."
-    },
-    {
-      "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
-      "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 23 Dec 2026 14:00:01 EST",
-      "published_ts": 1798052401,
-      "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Th…"
-    },
-    {
       "title": "Physicists use light to “see” an atom, without actually illuminating it",
       "link": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
       "source": "MIT News — Quantum Computing",
       "published": "Wed, 23 Dec 2026 12:30:00 -0500",
       "published_ts": 1798047000,
       "summary": "Offering a nondestructive way to measure an atom’s quantum state, the technique could speed up the read-out step in future quantum computers."
-    },
-    {
-      "title": "Tiny quantum device turns hidden shifts in light into visible images",
-      "link": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 23 Dec 2026 11:40:02 EST",
-      "published_ts": 1798044002,
-      "summary": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they can…"
-    },
-    {
-      "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
-      "link": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Wed, 23 Dec 2026 11:00:06 EST",
-      "published_ts": 1798041606,
-      "summary": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012."
     },
     {
       "title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
@@ -138,84 +90,12 @@
       "summary": "Insider Brief Researchers at Waseda University and RIKEN developed a fiber-optic quantum interface connecting more than 100 individually addressable atoms to a single optical nanofiber. The team used 200 optical tweezers to trap an average of 155 cesium atoms, achieving trapping times of up to 460 m…"
     },
     {
-      "title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
-      "link": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 23 Dec 2026 09:42:37 +0000",
-      "published_ts": 1798018957,
-      "summary": "It&#8217;s probably not fair to say that 2026 marked the start of the quantum industry. The industry has grown and evolved over the last few years. However, this list of ten business, government and funding stories published on The Quantum Insider in 2026 offers evidence that the industry is rapidly…"
-    },
-    {
-      "title": "Three time crystals on a chip lock into a shared rhythm",
-      "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 22 Dec 2026 18:20:06 EST",
-      "published_ts": 1797981606,
-      "summary": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI) and the Centro Atómico Bariloche and Instituto Balseiro (CAB-IB) created such a tim…"
-    },
-    {
-      "title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
-      "link": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Tue, 22 Dec 2026 16:10:01 EST",
-      "published_ts": 1797973801,
-      "summary": "Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanently altered using laser light. The study could pave the way for the development of powerful quantum technologies."
-    },
-    {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
       "source": "ScienceDaily — Quantum Computers",
       "published": "Sat, 19 Dec 2026 09:11:11 EST",
       "published_ts": 1797689471,
       "summary": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several l…"
-    },
-    {
-      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
-      "link": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 18 Dec 2026 18:00:01 EST",
-      "published_ts": 1797634801,
-      "summary": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic fields. A new review…"
-    },
-    {
-      "title": "Reading hidden polarization patterns with quantum light",
-      "link": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 18 Dec 2026 15:20:01 EST",
-      "published_ts": 1797625201,
-      "summary": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can be focused more tightly than ordinary lig…"
-    },
-    {
-      "title": "Physicists discover a new way to control nuclear spins in silicon",
-      "link": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Fri, 18 Dec 2026 09:40:06 EST",
-      "published_ts": 1797604806,
-      "summary": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external magnet…"
-    },
-    {
-      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
-      "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 17 Dec 2026 17:10:01 EST",
-      "published_ts": 1797545401,
-      "summary": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of desc…"
-    },
-    {
-      "title": "Extreme cold advance paves the way for interconnected quantum computers",
-      "link": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 17 Dec 2026 17:00:04 EST",
-      "published_ts": 1797544804,
-      "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University o…"
-    },
-    {
-      "title": "A century of quantum spin: From probing protons to searching for dark matter",
-      "link": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
-      "source": "Phys.org — Quantum Physics",
-      "published": "Thu, 17 Dec 2026 14:20:01 EST",
-      "published_ts": 1797535201,
-      "summary": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the jour…"
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
