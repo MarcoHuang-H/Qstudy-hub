@@ -1,6 +1,22 @@
 {
-  "generated_ts": 1798507585,
+  "generated_ts": 1798554437,
   "items": [
+    {
+      "title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
+      "link": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 29 Dec 2026 12:33:47 +0000",
+      "published_ts": 1798547627,
+      "summary": "Insider Brief The Israel Innovation Authority and the Bank of Israel launched a joint regulatory sandbox to help Israeli companies test quantum computing and quantum security technologies in a controlled financial environment. Pilot projects will focus on testing post-quantum cryptography and quantu…"
+    },
+    {
+      "title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+      "link": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+      "source": "The Quantum Insider",
+      "published": "Tue, 29 Dec 2026 09:22:55 +0000",
+      "published_ts": 1798536175,
+      "summary": "Insider Brief Researchers developed an error-correction algorithm that reduced logical error rates by up to 78 times in simulations of neutral-atom quantum computers where atom loss was the sole source of error. The algorithm improves decoding accuracy by accounting for the physical constraint that…"
+    },
     {
       "title": "Researchers propose a new method for detecting quantum coherence",
       "link": "https://phys.org/news/2026-12-method-quantum-coherence.html",
@@ -130,14 +146,6 @@
       "summary": "It&#8217;s probably not fair to say that 2026 marked the start of the quantum industry. The industry has grown and evolved over the last few years. However, this list of ten business, government and funding stories published on The Quantum Insider in 2026 offers evidence that the industry is rapidly…"
     },
     {
-      "title": "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins",
-      "link": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 23 Dec 2026 07:00:00 +0000",
-      "published_ts": 1798009200,
-      "summary": "Insider Brief AUDC and Quantum Chain have signed an MoU to explore post-quantum cryptography-based stablecoin infrastructure across Australia and New Zealand. The proposed initiative will assess native issuance of AUDD and NZDSC on Quantum Chain&#8216;s blockchain, including security, transaction pe…"
-    },
-    {
       "title": "Three time crystals on a chip lock into a shared rhythm",
       "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
       "source": "Phys.org — Quantum Physics",
@@ -152,14 +160,6 @@
       "published": "Tue, 22 Dec 2026 16:10:01 EST",
       "published_ts": 1797973801,
       "summary": "Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanently altered using laser light. The study could pave the way for the development of powerful quantum technologies."
-    },
-    {
-      "title": "From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions",
-      "link": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/",
-      "source": "The Quantum Insider",
-      "published": "Tue, 22 Dec 2026 13:28:47 +0000",
-      "published_ts": 1797946127,
-      "summary": "Insider’s Brief China is expanding its national quantum technology strategy to pursue fault-tolerant quantum computing, integrated space-ground quantum communications and high-precision quantum sensing, according to a congressional commission. The commission warns that China is already collecting en…"
     },
     {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
