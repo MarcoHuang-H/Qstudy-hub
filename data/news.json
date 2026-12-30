@@ -1,6 +1,22 @@
 {
-  "generated_ts": 1798605839,
+  "generated_ts": 1798637671,
   "items": [
+    {
+      "title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+      "link": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+      "published_ts": 1798624435,
+      "summary": "Insider Brief The European Commission awarded a €25 million contract to a Thales Alenia Space-led consortium to test quantum key distribution (QKD) technology aboard a microsatellite. The 42-month pilot mission is part of the EU’s IRIS² secure connectivity program and aims to lay the groundwork for…"
+    },
+    {
+      "title": "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative",
+      "link": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 30 Dec 2026 09:30:12 +0000",
+      "published_ts": 1798623012,
+      "summary": "Insider Brief UC San Diego received $6 million to establish the Quantum California Innovation Center as part of California’s $30 million statewide investment in quantum science and technology. Based at UC San Diego’s Qualcomm Institute, the center will expand access to quantum computing systems, sof…"
+    },
     {
       "title": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
       "link": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
@@ -90,14 +106,6 @@
       "summary": "Research is centered at the heart of the quantum industry. It&#8217;s not a complete exaggeration to suggest that the success of quantum companies is based &#8212; and will be based &#8212; on advances in science. But, this goes beyond that. Over the years, research stories have been among the most…"
     },
     {
-      "title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
-      "link": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 24 Dec 2026 11:41:40 +0000",
-      "published_ts": 1798112500,
-      "summary": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to connect with friends, family and work cont…"
-    },
-    {
       "title": "Physicists use light to 'see' an atom, without actually illuminating it",
       "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
       "source": "Phys.org — Quantum Physics",
@@ -136,14 +144,6 @@
       "published": "Wed, 23 Dec 2026 11:00:06 EST",
       "published_ts": 1798041606,
       "summary": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012."
-    },
-    {
-      "title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
-      "link": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
-      "source": "The Quantum Insider",
-      "published": "Wed, 23 Dec 2026 15:05:40 +0000",
-      "published_ts": 1798038340,
-      "summary": "Insider Brief Researchers at Waseda University and RIKEN developed a fiber-optic quantum interface connecting more than 100 individually addressable atoms to a single optical nanofiber. The team used 200 optical tweezers to trap an average of 155 cesium atoms, achieving trapping times of up to 460 m…"
     },
     {
       "title": "Three time crystals on a chip lock into a shared rhythm",
