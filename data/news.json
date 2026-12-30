@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1798637671,
+  "generated_ts": 1798672380,
   "items": [
+    {
+      "title": "The Quantum Insider’s Seven Predictions for 2027",
+      "link": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+      "source": "The Quantum Insider",
+      "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+      "published_ts": 1798636478,
+      "summary": "Uncertainty is at the very heart of quantum mechanics. The more precisely we know a particle’s position, the less precisely we can know its momentum. And vice versa. It’s a pretty good analogy for trying to predict future trends in the quantum industry. We can see trends — the momentum of the indust…"
+    },
     {
       "title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
       "link": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
@@ -96,14 +104,6 @@
       "published": "Thu, 24 Dec 2026 12:20:01 EST",
       "published_ts": 1798132801,
       "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept…"
-    },
-    {
-      "title": "TQI’s Top Quantum Research Stories of 2026",
-      "link": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
-      "source": "The Quantum Insider",
-      "published": "Thu, 24 Dec 2026 12:00:52 +0000",
-      "published_ts": 1798113652,
-      "summary": "Research is centered at the heart of the quantum industry. It&#8217;s not a complete exaggeration to suggest that the success of quantum companies is based &#8212; and will be based &#8212; on advances in science. But, this goes beyond that. Over the years, research stories have been among the most…"
     },
     {
       "title": "Physicists use light to 'see' an atom, without actually illuminating it",
