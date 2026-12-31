@@ -1,6 +1,30 @@
 {
-  "generated_ts": 1798692572,
+  "generated_ts": 1798724943,
   "items": [
+    {
+      "title": "French National Quantum Update: December 2026",
+      "link": "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 31 Dec 2026 10:01:14 +0000",
+      "published_ts": 1798711274,
+      "summary": "Executive Summary France’s quantum sector closed 2026 on a strong note, with French companies announcing €163 million in new financing in December and the government committing another €108 million to the development of quantum computers. The month also saw France raise its ambitions for domestic qu…"
+    },
+    {
+      "title": "Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network",
+      "link": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 31 Dec 2026 09:48:45 +0000",
+      "published_ts": 1798710525,
+      "summary": "Insider Brief Hong Kong Polytechnic University (PolyU) established a 150-kilometer quantum chip-based encryption network spanning eastern and western Hong Kong in collaboration with China Mobile Hong Kong and Hong Kong Broadband Network. Powered by 6.7 GHz quantum chips, the network integrates quant…"
+    },
+    {
+      "title": "U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography",
+      "link": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+      "source": "The Quantum Insider",
+      "published": "Thu, 31 Dec 2026 09:36:35 +0000",
+      "published_ts": 1798709795,
+      "summary": "Insider Brief The U.S. government issued updated guidance urging the private sector to accelerate migration to post-quantum cryptography (PQC) following mathematical discoveries at U.S. frontier SI labs that threaten some traditional public-key encryption methods. Officials identified DSA, deprecate…"
+    },
     {
       "title": "The Quantum Insider’s Seven Predictions for 2027",
       "link": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
@@ -72,30 +96,6 @@
       "published": "Mon, 28 Dec 2026 09:12:11 +0000",
       "published_ts": 1798449131,
       "summary": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design, testing, post-quantum security operations in…"
-    },
-    {
-      "title": "Where Is Quantum Headed in 2027? We Asked the Experts",
-      "link": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 28 Dec 2026 08:57:07 +0000",
-      "published_ts": 1798448227,
-      "summary": "One of our end&#8211;of-year traditions at The Quantum Insider is to gather quantum-related predictions about the upcoming year from experts around the world. The list has grown from just a few &#8212; that were gathered primarily through a combination of groveling and multiple emails &#8212; to thi…"
-    },
-    {
-      "title": "Guest Post: Quantum Computing Predictions for 2027",
-      "link": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 28 Dec 2026 08:00:00 +0000",
-      "published_ts": 1798444800,
-      "summary": "Guest Post By Dr Ellen Devereux, Chief Quantum Strategist at Fsas Technologies, a Fujitsu Company. For years, quantum computing (QC) has been discussed in extremes. Either it is portrayed as a revolutionary force about to  transform industries overnight, or it is dismissed as a distant scientific ex…"
-    },
-    {
-      "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
-      "link": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
-      "source": "The Quantum Insider",
-      "published": "Sat, 26 Dec 2026 13:04:10 +0000",
-      "published_ts": 1798290250,
-      "summary": "Insider brief Scott Pakin, a computer scientist at Los Alamos National Laboratory and chief scientist on the Quantum Science Center’s leadership team, calls today’s quantum computers “interesting toys” and “physics experiments” in the latest episode of The Quantum Kid. He expects quantum computers a…"
     },
     {
       "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
