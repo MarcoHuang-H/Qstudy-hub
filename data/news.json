@@ -1,6 +1,14 @@
 {
-  "generated_ts": 1798864727,
+  "generated_ts": 1798894559,
   "items": [
+    {
+      "title": "Hybrid Quantum Sensor Improves Detection of Magnetic Field Strength And Direction",
+      "link": "https://thequantuminsider.com/2027/01/01/hybrid-quantum-sensor-improves-detection-of-magnetic-field-strength-and-direction/",
+      "source": "The Quantum Insider",
+      "published": "Fri, 01 Jan 2027 20:09:00 +0000",
+      "published_ts": 1798834140,
+      "summary": "Insider Brief Hebrew University of Jerusalem researchers developed a hybrid sensor combining diamond defects and rubidium vapor to improve measurements of magnetic field strength and direction. Laboratory tests showed the hybrid system roughly doubled sensitivity to magnetic field strength and tripl…"
+    },
     {
       "title": "French National Quantum Update: December 2026",
       "link": "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026/",
@@ -88,14 +96,6 @@
       "published": "Mon, 28 Dec 2026 06:40:01 EST",
       "published_ts": 1798458001,
       "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particl…"
-    },
-    {
-      "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
-      "link": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
-      "source": "The Quantum Insider",
-      "published": "Mon, 28 Dec 2026 09:12:11 +0000",
-      "published_ts": 1798449131,
-      "summary": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design, testing, post-quantum security operations in…"
     },
     {
       "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
